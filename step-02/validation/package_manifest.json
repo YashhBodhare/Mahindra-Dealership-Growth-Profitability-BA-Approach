@@ -1,0 +1,140 @@
+{
+  "revision": "BDM alignment 2.0 and BA Step 2 version 1.0",
+  "files": [
+    {
+      "path": "Mahindra_BA_Step_02_Current_State_Process_Analysis.docx",
+      "bytes": 368696,
+      "sha256": "6aac6994e073938ed18928843992ae9133fd8ec89e941a06b3c91cfd3ca46820"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3695,
+      "sha256": "ffe893ddec9ce6e1f4413188c62dfd2674575a12d856850e8d28edc6d4128ea9"
+    },
+    {
+      "path": "data/case_walkthroughs.json",
+      "bytes": 2690,
+      "sha256": "8d9eac2c5d2faad9339d9cfd0abb1810bc8646d92efbdea716bef7cea2a8f5f5"
+    },
+    {
+      "path": "data/process_model.json",
+      "bytes": 18133,
+      "sha256": "ddb615327ca5e5ba7d364816e796e6bb14e108d576242de77bb732414a26d4d8"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 2251,
+      "sha256": "b5f9186364c1655d9bec1fc65e79a10e4f323f2a9397e6e329f5b08565f353af"
+    },
+    {
+      "path": "diagrams/Mahindra_BA_Step_02_Process_Maps.drawio",
+      "bytes": 20173,
+      "sha256": "45a7a19b916a6750b7f65500ccb6a1fd9c7a0ee0889fb8858e8a790360d263d0"
+    },
+    {
+      "path": "diagrams/map_delivery.png",
+      "bytes": 168154,
+      "sha256": "4be843fdecb1921a86fccc536ef0c5851174295d9b3498340cb6b24f200a02bc"
+    },
+    {
+      "path": "diagrams/map_delivery.svg",
+      "bytes": 8935,
+      "sha256": "5f90e5d5cb41057ab39e116c38b21d6b756aa8f4c87408219a801ea4520c863c"
+    },
+    {
+      "path": "diagrams/map_enquiry.png",
+      "bytes": 192562,
+      "sha256": "d2f9a327f322a98d3f12ac6c1a1cc262661b112219c1af1a73ea6665d71a830e"
+    },
+    {
+      "path": "diagrams/map_enquiry.svg",
+      "bytes": 11473,
+      "sha256": "e08107f7a64db7ae832e506b96d7114d6b905bbaf322645dec28fa8428c3661a"
+    },
+    {
+      "path": "docs/current_state_process_analysis.md",
+      "bytes": 14800,
+      "sha256": "ec1f98cf95620cb392bec882ddeca507d7774f806ff3ed593dee535171cd1527"
+    },
+    {
+      "path": "docs/diagram_guide.md",
+      "bytes": 1580,
+      "sha256": "fcda0666a4e07446061035241ef722022022b6539c5fb4d382e3ae78426f9709"
+    },
+    {
+      "path": "registers/decision_log.csv",
+      "bytes": 910,
+      "sha256": "2d2444de3475d35b9e6244f87c0d9b2aa92c6d72c421682d27e9aa6ed30c3387"
+    },
+    {
+      "path": "registers/evidence_requests.csv",
+      "bytes": 2790,
+      "sha256": "a53b2af89af6f34d388eb3744109af405117aeebc15e6372306ec167beb53e05"
+    },
+    {
+      "path": "registers/gaps_and_hypotheses.csv",
+      "bytes": 1639,
+      "sha256": "abdada6f575f92b0b2506bed0d74870c27e764b93d8d0e4c9c3cdbff7c51410b"
+    },
+    {
+      "path": "registers/handoffs.csv",
+      "bytes": 2178,
+      "sha256": "b25b6bbe589ecb118ebb7cc0cc42b31ff7e8f7f0b5dbc5cee746bf894c11f14e"
+    },
+    {
+      "path": "registers/process_steps.csv",
+      "bytes": 5024,
+      "sha256": "b981c6880455af46e51458f83a6ad25252927c5a273e8e0c08a3f67ccc027b83"
+    },
+    {
+      "path": "registers/review_status.csv",
+      "bytes": 1118,
+      "sha256": "d7286c99a545f9a554dd6fd061105e26e6dbcf0b4ec7cf02b314e7fed789a262"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 1919,
+      "sha256": "af3a3ac156359833e4ad5c24576660a63306e244a22ebdc7dc887ff87c143287"
+    },
+    {
+      "path": "registers/validation_questions.csv",
+      "bytes": 3054,
+      "sha256": "b9e313a0b5bf267cd513f9c9fd6d2cf42052c16d67211ed72b9b87db1fcf96ef"
+    },
+    {
+      "path": "scripts/build_step_02.py",
+      "bytes": 62427,
+      "sha256": "d1d7b7a29f1c421c8d2145296211cdd6c329846bbcf9728788bf1816ad50730d"
+    },
+    {
+      "path": "scripts/validate_step_02.py",
+      "bytes": 9295,
+      "sha256": "a42237ae49495f962eb3db13b45387d6ed9f5588f82952068d0934bbd4979b6a"
+    },
+    {
+      "path": "templates/review_decisions.csv",
+      "bytes": 156,
+      "sha256": "b0dfdb4d3ac9fe9ec8c41649f1438f7bb65a9f71e18fae8dddc929cb7d468173"
+    },
+    {
+      "path": "templates/stakeholder_walkthrough.md",
+      "bytes": 1067,
+      "sha256": "f261296ed971b731c5b09ebd23bb326826c78e6fed875b0925b23a7ed2d56c96"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 459,
+      "sha256": "3371a7120089b5cf34cea93de5b93b079139c96bc4265bd0bf407f11bba35217"
+    },
+    {
+      "path": "validation/source_preservation.json",
+      "bytes": 280,
+      "sha256": "bde4ab9a3fa7a2a6f6f7e1d65354f942a90895ffda649d94d8224d164ead3e31"
+    },
+    {
+      "path": "validation/step_02_checks.json",
+      "bytes": 11728,
+      "sha256": "b0eacefd8cda127e19f4d80b458bf2360cb989ca68187f06b430da002fcb55fa"
+    }
+  ]
+}

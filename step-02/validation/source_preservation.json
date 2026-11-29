@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "protected_files_checked": 92,
+  "original_bdm_and_ba_step_01_sources": "Unchanged",
+  "changed_prior_project_files": [
+    "README.md",
+    "ba/README.md",
+    "data/package_scope.json",
+    "docs/reproduction.md",
+    "scripts/validate_project.py"
+  ]
+}

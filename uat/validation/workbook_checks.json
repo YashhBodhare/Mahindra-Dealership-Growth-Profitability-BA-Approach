@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "qa_checks": [
+    {
+      "name": "Initial planned and not-executed counts",
+      "pass": true
+    },
+    {
+      "name": "Initial pass rate is unavailable",
+      "pass": true
+    },
+    {
+      "name": "Initial entry evidence is incomplete",
+      "pass": true
+    },
+    {
+      "name": "A bare Pass does not become a recorded result",
+      "pass": true
+    },
+    {
+      "name": "A complete temporary Pass updates counts and coverage",
+      "pass": true
+    },
+    {
+      "name": "One recorded case does not satisfy entry evidence",
+      "pass": true
+    },
+    {
+      "name": "A failure needs its defect reference",
+      "pass": true
+    },
+    {
+      "name": "A complete temporary Fail is counted",
+      "pass": true
+    },
+    {
+      "name": "Readiness status alone cannot satisfy evidence",
+      "pass": true
+    },
+    {
+      "name": "Temporary execution inputs restored",
+      "pass": true
+    }
+  ],
+  "temporary_entries_restored": true,
+  "sheets": [
+    "UAT Summary",
+    "Execution",
+    "Test Design",
+    "Coverage",
+    "Readiness",
+    "Defects",
+    "Sign-off"
+  ],
+  "planned_cases": 32,
+  "not_executed": 32,
+  "passed": 0,
+  "failed": 0,
+  "entry_evidence": "Evidence incomplete",
+  "acceptance_decisions": 0,
+  "artifact": "Mahindra_Dealership_UAT_Test_Cases_and_Execution.xlsx",
+  "visual_review": "All seven sheets reviewed, including code guide, designs, readiness and blank actual records",
+  "formula_error_matches": 0,
+  "review_scope": "Tracker mechanics and template integrity; no business UAT executed"
+}

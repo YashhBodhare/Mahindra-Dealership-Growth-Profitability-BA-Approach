@@ -1,0 +1,981 @@
+{
+  "status": "PASS",
+  "checks_passed": 237,
+  "summary": {
+    "sample_as_of_ist": "2026-11-28T00:00:00",
+    "gaps": 5,
+    "issue_flags": 33,
+    "unique_affected_opportunities": 26,
+    "candidate_requirements": 14,
+    "requirement_types": {
+      "Business requirement": 3,
+      "Stakeholder requirement": 3,
+      "Functional requirement": 7,
+      "Nonfunctional requirement": 1
+    },
+    "working_rules": 8,
+    "draft_acceptance_examples": 10,
+    "acceptance_tests_executed": 0,
+    "open_questions": 20,
+    "data_analysis_requests": 5,
+    "completed_live_interviews": 0,
+    "approved_requirements": 0,
+    "future_process_status": "Not designed; evidence and requirements review pending"
+  },
+  "checks": [
+    {
+      "name": "Gap IDs preserved",
+      "pass": true
+    },
+    {
+      "name": "G01 count matches Step 2 and source diagnosis",
+      "pass": true
+    },
+    {
+      "name": "G01 retains process trace",
+      "pass": true
+    },
+    {
+      "name": "G01 cause and loss remain unverified",
+      "pass": true
+    },
+    {
+      "name": "G01 candidate and question links resolve",
+      "pass": true
+    },
+    {
+      "name": "G02 count matches Step 2 and source diagnosis",
+      "pass": true
+    },
+    {
+      "name": "G02 retains process trace",
+      "pass": true
+    },
+    {
+      "name": "G02 cause and loss remain unverified",
+      "pass": true
+    },
+    {
+      "name": "G02 candidate and question links resolve",
+      "pass": true
+    },
+    {
+      "name": "G03 count matches Step 2 and source diagnosis",
+      "pass": true
+    },
+    {
+      "name": "G03 retains process trace",
+      "pass": true
+    },
+    {
+      "name": "G03 cause and loss remain unverified",
+      "pass": true
+    },
+    {
+      "name": "G03 candidate and question links resolve",
+      "pass": true
+    },
+    {
+      "name": "G04 count matches Step 2 and source diagnosis",
+      "pass": true
+    },
+    {
+      "name": "G04 retains process trace",
+      "pass": true
+    },
+    {
+      "name": "G04 cause and loss remain unverified",
+      "pass": true
+    },
+    {
+      "name": "G04 candidate and question links resolve",
+      "pass": true
+    },
+    {
+      "name": "G05 count matches Step 2 and source diagnosis",
+      "pass": true
+    },
+    {
+      "name": "G05 retains process trace",
+      "pass": true
+    },
+    {
+      "name": "G05 cause and loss remain unverified",
+      "pass": true
+    },
+    {
+      "name": "G05 candidate and question links resolve",
+      "pass": true
+    },
+    {
+      "name": "Overlapping flags remain distinct from customers",
+      "pass": true
+    },
+    {
+      "name": "Original contribution remains independent",
+      "pass": true
+    },
+    {
+      "name": "Fourteen candidate requirements with unique IDs",
+      "pass": true
+    },
+    {
+      "name": "Requirement classification is explicit",
+      "pass": true,
+      "detail": {
+        "Business requirement": 3,
+        "Stakeholder requirement": 3,
+        "Functional requirement": 7,
+        "Nonfunctional requirement": 1
+      }
+    },
+    {
+      "name": "BR01 not approved",
+      "pass": true
+    },
+    {
+      "name": "BR01 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "BR01 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR01 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 not approved",
+      "pass": true
+    },
+    {
+      "name": "BR02 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "BR02 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 not approved",
+      "pass": true
+    },
+    {
+      "name": "BR03 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "BR03 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 not approved",
+      "pass": true
+    },
+    {
+      "name": "SR01 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "SR01 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 not approved",
+      "pass": true
+    },
+    {
+      "name": "SR02 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "SR02 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 not approved",
+      "pass": true
+    },
+    {
+      "name": "SR03 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "SR03 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR01 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR01 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR02 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR02 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR03 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR03 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR04 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR04 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR05 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR05 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR06 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR06 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 not approved",
+      "pass": true
+    },
+    {
+      "name": "FR07 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "FR07 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 not approved",
+      "pass": true
+    },
+    {
+      "name": "NFR01 has rationale owner origin and discovery priority",
+      "pass": true
+    },
+    {
+      "name": "NFR01 gap process source question and example links resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 parents resolve",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR03/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path SR03/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/SR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR01/SR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/SR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/SR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR02/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/SR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/SR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR03/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR04",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR04/SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR04/SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR04/SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR04/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05/SR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05/SR03/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05/SR03/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR05/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR06",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR06/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR06/SR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR06/SR02/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR07",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR07/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR07/SR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR07/SR03/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path FR07/SR03/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR01/BR01",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/BR02",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR03/BR03",
+      "pass": true
+    },
+    {
+      "name": "Acyclic requirement parent path NFR01/SR03/BR01",
+      "pass": true
+    },
+    {
+      "name": "Supporting controls do not invent observed defects",
+      "pass": true
+    },
+    {
+      "name": "Eight working rules are explicitly unapproved",
+      "pass": true
+    },
+    {
+      "name": "RULE01 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE02 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE03 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE04 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE05 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE06 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE07 links resolve",
+      "pass": true
+    },
+    {
+      "name": "RULE08 links resolve",
+      "pass": true
+    },
+    {
+      "name": "Ten draft acceptance examples are unexecuted",
+      "pass": true
+    },
+    {
+      "name": "AC01 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC02 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC03 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC04 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC05 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC06 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC07 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC08 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC09 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "AC10 contains observable conditions and valid links",
+      "pass": true
+    },
+    {
+      "name": "Twenty questions are unique and open",
+      "pass": true
+    },
+    {
+      "name": "Q01 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q02 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q03 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q04 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q05 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q06 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q07 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q08 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q09 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q10 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q11 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Q12 original wording and evidence preserved",
+      "pass": true
+    },
+    {
+      "name": "Detailed analysis work stays pending in Data Analysis",
+      "pass": true
+    },
+    {
+      "name": "DA04 is the detailed financial comparison request",
+      "pass": true
+    },
+    {
+      "name": "DA01 sources and questions resolve",
+      "pass": true
+    },
+    {
+      "name": "DA02 sources and questions resolve",
+      "pass": true
+    },
+    {
+      "name": "DA03 sources and questions resolve",
+      "pass": true
+    },
+    {
+      "name": "DA04 sources and questions resolve",
+      "pass": true
+    },
+    {
+      "name": "DA05 sources and questions resolve",
+      "pass": true
+    },
+    {
+      "name": "E01 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E02 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E03 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E04 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E05 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E06 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E07 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E08 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E09 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E10 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E11 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E12 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E13 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E14 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E15 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E16 source path exists",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged data/shared_business_context.json",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-01/docs/initiation_and_scope.md",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-03/data/stages.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-03/docs/bdm_operating_playbook.md",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-03/data/crm_sample.json",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-04/data/diagnosis.json",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-03/docs/metric_definitions.md",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged bdm/step-04/docs/role_handoff.md",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-01/registers/open_questions.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged data/official_price_register.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-01/registers/stakeholder_register.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-02/registers/process_steps.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-02/registers/gaps_and_hypotheses.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-02/registers/validation_questions.csv",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-02/docs/current_state_process_analysis.md",
+      "pass": true
+    },
+    {
+      "name": "Input source unchanged ba/step-03/docs/workstream_decision.md",
+      "pass": true
+    },
+    {
+      "name": "stakeholder_findings.csv remains blank",
+      "pass": true
+    },
+    {
+      "name": "requirement_review.csv remains blank",
+      "pass": true
+    },
+    {
+      "name": "No invented interviews approvals or test results",
+      "pass": true
+    },
+    {
+      "name": "Worked cases retain original facts",
+      "pass": true
+    },
+    {
+      "name": "Word explains Problem statement",
+      "pass": true
+    },
+    {
+      "name": "Word explains Business objective",
+      "pass": true
+    },
+    {
+      "name": "Word explains Objective of the analysis",
+      "pass": true
+    },
+    {
+      "name": "Word explains OPP and P",
+      "pass": true
+    },
+    {
+      "name": "Word explains G01",
+      "pass": true
+    },
+    {
+      "name": "Word explains FR03",
+      "pass": true
+    },
+    {
+      "name": "Word explains NFR01",
+      "pass": true
+    },
+    {
+      "name": "Word explains AC03",
+      "pass": true
+    },
+    {
+      "name": "Word explains Data Analysis",
+      "pass": true
+    },
+    {
+      "name": "Word explains 26.7%",
+      "pass": true
+    },
+    {
+      "name": "Word explains Campaign design and future-process design are outside the scope of this analysis",
+      "pass": true
+    },
+    {
+      "name": "Word explains all 20 questions remain open",
+      "pass": true
+    },
+    {
+      "name": "Word explains Not executed",
+      "pass": true
+    },
+    {
+      "name": "Report excludes conversation history and lesson numbering",
+      "pass": true
+    },
+    {
+      "name": "Word has no paragraph border residue",
+      "pass": true
+    },
+    {
+      "name": "The BA document does not repeat detailed model-price rows",
+      "pass": true
+    }
+  ]
+}

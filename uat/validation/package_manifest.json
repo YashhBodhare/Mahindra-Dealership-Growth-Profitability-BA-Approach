@@ -1,0 +1,140 @@
+{
+  "revision": "User Acceptance Testing preparation 1.0; no executed business results",
+  "files": [
+    {
+      "path": "Mahindra_Dealership_UAT_Test_Cases_and_Execution.xlsx",
+      "bytes": 41520,
+      "sha256": "3455c3a92b07b9a844ab16f049c7c4f53e571a5b80cf48522a614975e7a47053"
+    },
+    {
+      "path": "Mahindra_Dealership_User_Acceptance_Testing_Plan.docx",
+      "bytes": 47880,
+      "sha256": "e5a27bfb0ca976a74aff8dd145d04fd15f95b726588e442bf46718af628f190e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2333,
+      "sha256": "1d2edf2b155f1d8c4fb8f7c4e67d23be948c9d2389a8c079f51b4a811a9a5b75"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 10360,
+      "sha256": "e9ca3a767bfb198efcba7688dfd649730eedf7c4c74a23db245953f91fd2e887"
+    },
+    {
+      "path": "data/uat_status.json",
+      "bytes": 875,
+      "sha256": "665b6f7d48115420fe6d378b6f42c36514b4235bf2aca1f87f3018fdd4451452"
+    },
+    {
+      "path": "data/workbook_data.json",
+      "bytes": 144506,
+      "sha256": "5f5b26bd63b8f2eecbed36016f6031aed430d0c6f4bb1a16e8cd612562f975cc"
+    },
+    {
+      "path": "docs/user_acceptance_testing_plan.md",
+      "bytes": 21053,
+      "sha256": "c74927d78d9e45177441286d62d0544deae420e04ec833f91930d75931adfd1f"
+    },
+    {
+      "path": "registers/business_acceptance_coverage.csv",
+      "bytes": 2723,
+      "sha256": "b99493d63007047288756416d12c64b173a9c6383c4cb9b30c9e19c349e69a51"
+    },
+    {
+      "path": "registers/entry_readiness.csv",
+      "bytes": 2216,
+      "sha256": "a2d5fb10ebdadc69180d9d76cbf5a4f82a211442a4d1ecda171c038dffff4fb5"
+    },
+    {
+      "path": "registers/requirements_traceability.csv",
+      "bytes": 12753,
+      "sha256": "f4fdd3ebd9b2916f99dd750500ddb8a0021a0be3c0dddc0bbb87bca09548f940"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 11341,
+      "sha256": "9f485f719af915de039e7aeea3dccf2044f5b7a29ac93ca3934e7948d101dfd1"
+    },
+    {
+      "path": "registers/system_uat_coverage.csv",
+      "bytes": 18416,
+      "sha256": "5cf32ffacb486d5d18387e9fa3a724b920f8ad0889fd1737d49b322a3743c225"
+    },
+    {
+      "path": "registers/technical_prerequisites.csv",
+      "bytes": 944,
+      "sha256": "fa946c9001cfa91d02272a639e1673beb5245dba4b81d70c65d9d879e49f4d49"
+    },
+    {
+      "path": "registers/test_fixtures.csv",
+      "bytes": 1857,
+      "sha256": "23f212e77e14f67e2a949167e8aae8a238375e091ba9fa69c936cf775b4b2ff3"
+    },
+    {
+      "path": "registers/test_steps.csv",
+      "bytes": 15570,
+      "sha256": "5767de07ec17605be3821c1f325d4b3f34769abef84e4781e9f529382a59382e"
+    },
+    {
+      "path": "registers/uat_test_cases.csv",
+      "bytes": 24991,
+      "sha256": "0a2b03ae6795909f9d097b32ed0f7a28437b5a4ef7835660c2a4d9106ea6d9cc"
+    },
+    {
+      "path": "scripts/build_uat.py",
+      "bytes": 32337,
+      "sha256": "ce336d1aa9cf1ee4c29908899115b5d9532f44ea080dc02b6bb9d2f398d79e52"
+    },
+    {
+      "path": "scripts/build_uat_workbook.mjs",
+      "bytes": 18725,
+      "sha256": "a9bdb6e5ab334029b5982b5df7394de00b676f8372b88a3c6dea38f7b5216c2b"
+    },
+    {
+      "path": "scripts/case_design.py",
+      "bytes": 22792,
+      "sha256": "52ac4e954e0e2d0c4c7cfd591a10a42927128a6c3cc11efae1d11668eea61641"
+    },
+    {
+      "path": "scripts/docx_layout.py",
+      "bytes": 8684,
+      "sha256": "5148e97ca25ebf2fe18f8c8e25b2e7e09fbad772bc48c4986ad6d691080c53f4"
+    },
+    {
+      "path": "scripts/validate_uat.py",
+      "bytes": 12562,
+      "sha256": "e15043094c54854725b731f65d9e5536d9d6e3ebf1005e090a980f830fc1b77b"
+    },
+    {
+      "path": "templates/acceptance_record.csv",
+      "bytes": 208,
+      "sha256": "fc6284b7f233fabd8035cced40d91640c8803d98c1abaf37f075c06c56716fc9"
+    },
+    {
+      "path": "templates/defect_register.csv",
+      "bytes": 242,
+      "sha256": "52d39bb52a9e00cbc1061e3a85810daa1c2eb1a1a003ea0089e0ce260b1f84d7"
+    },
+    {
+      "path": "templates/execution_register.csv",
+      "bytes": 1110,
+      "sha256": "063a967542d348aaf34154c16031fbc1971067cea0e1a3f7e648160995d54abc"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 1984,
+      "sha256": "0c8131261576931bfd16b701434b27a4a66fc4a4e580690e4fe605113c46a110"
+    },
+    {
+      "path": "validation/uat_checks.json",
+      "bytes": 4446,
+      "sha256": "9413888c0be2d2bba245ca8ed95c7fdd8627ee919039d7050a36c16e9bb4b799"
+    },
+    {
+      "path": "validation/workbook_checks.json",
+      "bytes": 1577,
+      "sha256": "3e0313bd6047c7fe42e098f727f9b8e51767007c40355776721979590db8db73"
+    }
+  ]
+}

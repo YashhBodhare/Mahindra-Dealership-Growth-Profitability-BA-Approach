@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "status": "Prepared for review; execution not started",
+  "planned_uat_cases": 32,
+  "test_steps": 96,
+  "conditional_rule_cases": [
+    "UAT17",
+    "UAT21"
+  ],
+  "conditional_quality_cases": [
+    "UAT31"
+  ],
+  "entry_readiness_conditions": 12,
+  "technical_prerequisites": 6,
+  "test_fixtures": 9,
+  "source_requirements": 14,
+  "system_requirements": 30,
+  "business_acceptance_conditions": 7,
+  "selected_implementation_option": null,
+  "readiness": "Not assessed",
+  "completed_live_interviews": 0,
+  "approved_requirements": 0,
+  "acceptance_tests_executed": 0,
+  "passed_tests": 0,
+  "failed_tests": 0,
+  "actual_results_recorded": 0,
+  "defects_logged": 0,
+  "acceptance_decisions_recorded": 0,
+  "implementation_completed": false,
+  "measured_benefit": false,
+  "budget_status": "Not agreed",
+  "execution_schedule_status": "Not agreed"
+}

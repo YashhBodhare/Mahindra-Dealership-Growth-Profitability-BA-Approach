@@ -1,0 +1,10 @@
+﻿fixture_id,fixture_type,source_or_test_identity,setup_and_reset_rule,readiness_status,prepared_by,prepared_date
+FIX-BASE,Exact source baseline,All 80 source opportunities and linked records,Restore the retained snapshot and cutoff before every baseline count or financial test; use no prior case mutations.,Preparation not confirmed,,
+FIX-007,Source opportunity copy,OPP007,Retain its original missing designated next action and expired current quote.,Preparation not confirmed,,
+FIX-005,Source booking copy,OPP005,"Retain Approved finance, Allocated stock and no recorded actual handover.",Preparation not confirmed,,
+FIX-004,Source booking copy,OPP004,"Retain Documents pending, Allocation pending and the original delivery promise.",Preparation not confirmed,,
+FIX-016,Source opportunity copy,OPP016,Retain its future task and absence of an actual first attempt at the cutoff.,Preparation not confirmed,,
+FIX-NEW,Constructed test setup,UAT-CUST-001; UAT-OPP-001; UAT-EVT-001,Use isolated synthetic identifiers and reviewed source-like quotation and order values. Keep additions outside baseline count tests.,Preparation not confirmed,,
+FIX-DEL,Source delivered-order copy,ORD001 / OPP001,"Clone a delivered source transaction. Preserve the original and use separate copies for unknown, zero, reversal and handover/finance variants.",Preparation not confirmed,,
+FIX-ROLE,Constructed role setup,Authorized and unauthorized test accounts; account identities pending,Apply agreed scoped role grants to copied records. Never use an administrator account as a substitute for a business role.,Preparation not confirmed,,
+FIX-TIME,Constructed timing setup,Enquiry and task events derived from the agreed time rules,"Use the agreed target, staffed calendar, timezone and precision for exact-boundary and next-unit cases.",Preparation not confirmed,,

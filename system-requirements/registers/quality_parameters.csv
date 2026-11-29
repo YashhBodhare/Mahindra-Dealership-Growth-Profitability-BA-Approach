@@ -1,0 +1,7 @@
+﻿quality_parameter_id,parameter,definition_to_agree,review_role_ids,decision_ids,threshold_or_policy,measured_result,status,agreed_by,agreement_date
+QP01,Role and record access,"Agree the exact role, record, field, correction and export permissions.",ST02;ST05;ST07,SD04,Not agreed,Not measured,Open,,
+QP02,Operation and report response,"Agree operation set, percentile, response limit, data volume and workload.",ST02;ST07,SD06,Not agreed,Not measured,Open,,
+QP03,Availability and recovery,"Agree operating window, availability measure, recovery time and acceptable data-loss point.",ST01;ST05;ST07,SD06,Not agreed,Not measured,Open,,
+QP04,Capacity and concurrent work,"Agree data volumes, concurrent users, peak activity and conflict handling.",ST02;ST07,SD03;SD06,Not agreed,Not measured,Open,,
+QP05,History retention and retrieval,"Agree history retention, retrieval expectations and authorized review scope.",ST05;ST07,SD04;SD06,Not agreed,Not measured,Open,,
+QP06,Usability and access needs,"Agree representative tasks, supported devices, accessibility needs and measurable completion criteria.",ST02;ST03;ST06;ST07,SD06,Not agreed,Not measured,Open,,

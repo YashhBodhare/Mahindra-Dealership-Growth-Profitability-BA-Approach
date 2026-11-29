@@ -1,0 +1,13 @@
+﻿criterion_id,criterion,evidence_needed,proposed_review_role_ids,status,evidence_reference,reviewer_name,review_date,decision_reference
+RC01,Business scope and requirement baseline,"Confirm selected scope, requirement versions, business acceptance conditions and a reviewable solution baseline.",ST01;ST02,Not assessed,,,,
+RC02,Open rules and conditional designs,"Resolve the applicable Booked, Delivered, cancellation and financial rule decisions; baseline UAT17 and UAT21 expected outcomes.",ST02;ST05;ST06;ST08,Not assessed,,,,
+RC03,Working test solution,"Identify the configured build, isolated environment, available features and controlled change process.",ST07,Not assessed,,,,
+RC04,Earlier technical testing,Review system and integration test evidence and relevant known defects before business execution.,ST07;ST02,Not assessed,,,,
+RC05,Quality prerequisite evidence,"Agree QP criteria and review the applicable technical evidence PE01 to PE06, including accepted exceptions.",ST07;ST05;ST02,Not assessed,,,,
+RC06,Business reviewers and accounts,Name the business testers and decision authority; confirm scoped role accounts and permissions.,ST01;ST02;ST05;ST06;ST07,Not assessed,,,,
+RC07,Isolated data and reset,"Prepare source copies and constructed fixtures, validate the fixed baseline and prove reset between independent cases.",ST07;ST08,Not assessed,,,,
+RC08,Reviewed cases and expected results,"Review all selected case versions and expected results, including QP06 criteria and UAT31.",ST02;ST05;ST06,Not assessed,,,,
+RC09,Defect and exception process,"Agree severity, triage, fix/retest, blocked-case and accepted-exception handling.",ST02;ST05;ST07,Not assessed,,,,
+RC10,Run context and evidence capture,"Record run, build, environment and baseline identifiers and the method for storing accessible evidence.",ST02;ST07,Not assessed,,,,
+RC11,Time and reporting conventions,"Agree staffed calendar, target, validity precision, cohort boundaries and report revision treatment.",ST02;ST05;ST07;ST08,Not assessed,,,,
+RC12,Exit and acceptance authority,"Agree exit criteria, in-scope case selection and who may accept outcomes and residual issues.",ST01;ST02;ST05;ST06,Not assessed,,,,

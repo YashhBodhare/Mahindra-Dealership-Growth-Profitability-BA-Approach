@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "document_version": "1.0",
+  "pages": 9,
+  "visual_review": "All nine final pages reviewed; two process maps have readable decision labels and explicit arrowheads; cancellation branch is separated from the normal path.",
+  "black_title_and_headings": true,
+  "title_border_absent": true,
+  "editable_maps": 2,
+  "stakeholder_validation": "Pending; reference maps only",
+  "original_business_and_sample_figures": "Retained unchanged"
+}

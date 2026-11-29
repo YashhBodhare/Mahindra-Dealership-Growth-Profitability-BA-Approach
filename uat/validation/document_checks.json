@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "artifact": "Mahindra_Dealership_User_Acceptance_Testing_Plan.docx",
+  "sha256": "e5a27bfb0ca976a74aff8dd145d04fd15f95b726588e442bf46718af628f190e",
+  "pages": 11,
+  "page_reviews": [
+    {
+      "page": 1,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 2,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 3,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 4,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 5,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 6,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 7,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 8,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 9,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 10,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    },
+    {
+      "page": 11,
+      "visual_review": "Reviewed; readable text and tables, no clipping or overlaps",
+      "text_blocks_within_page": true
+    }
+  ],
+  "review_scope": "Document content and layout; no business UAT executed"
+}

@@ -1,0 +1,904 @@
+{
+  "notation": "Simple activity and decision flow; not a formally validated BPMN model",
+  "maps": [
+    {
+      "id": "map_enquiry",
+      "name": "Enquiry to booking",
+      "width": 820,
+      "height": 915,
+      "source_ids": [
+        "E03",
+        "E04",
+        "E05"
+      ],
+      "validation_status": "Reference sequence awaiting stakeholder confirmation",
+      "nodes": [
+        {
+          "id": "a1",
+          "shape": "box",
+          "x": 240,
+          "y": 15,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales",
+            "P01 Record enquiry and intent",
+            "Assign an accountable owner"
+          ],
+          "process_ids": "P01"
+        },
+        {
+          "id": "restricted",
+          "shape": "box",
+          "x": 615,
+          "y": 15,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "Restrict follow up",
+            "when permission",
+            "does not allow it"
+          ],
+          "process_ids": "P01"
+        },
+        {
+          "id": "a2",
+          "shape": "box",
+          "x": 240,
+          "y": 115,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales",
+            "P02 Log the first attempt",
+            "Record any conversation separately"
+          ],
+          "process_ids": "P02"
+        },
+        {
+          "id": "contact",
+          "shape": "diamond",
+          "x": 340,
+          "y": 205,
+          "w": 140,
+          "h": 84,
+          "lines": [
+            "Two way",
+            "contact?"
+          ],
+          "process_ids": "P02"
+        },
+        {
+          "id": "retry",
+          "shape": "box",
+          "x": 15,
+          "y": 200,
+          "w": 190,
+          "h": 95,
+          "lines": [
+            "Sales",
+            "Record outcome",
+            "and the next",
+            "permitted attempt"
+          ],
+          "process_ids": "P02"
+        },
+        {
+          "id": "a3",
+          "shape": "box",
+          "x": 240,
+          "y": 315,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales and customer",
+            "P03 Confirm needs and timing",
+            "Capture qualification"
+          ],
+          "process_ids": "P03"
+        },
+        {
+          "id": "a4",
+          "shape": "box",
+          "x": 240,
+          "y": 510,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales and test drive coordinator",
+            "P04 Book drive and record",
+            "attendance and feedback"
+          ],
+          "process_ids": "P04"
+        },
+        {
+          "id": "a5",
+          "shape": "box",
+          "x": 240,
+          "y": 605,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales",
+            "P05 Issue a dated quote",
+            "Retain current terms and quote ID"
+          ],
+          "process_ids": "P05"
+        },
+        {
+          "id": "choice",
+          "shape": "diamond",
+          "x": 340,
+          "y": 705,
+          "w": 140,
+          "h": 84,
+          "lines": [
+            "P06 Customer",
+            "decision"
+          ],
+          "process_ids": "P06"
+        },
+        {
+          "id": "nurture",
+          "shape": "box",
+          "x": 15,
+          "y": 705,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "Nurture",
+            "Record later timing",
+            "and next contact"
+          ],
+          "process_ids": "P06"
+        },
+        {
+          "id": "lost",
+          "shape": "box",
+          "x": 615,
+          "y": 705,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "Lost",
+            "Record date",
+            "and reason"
+          ],
+          "process_ids": "P06"
+        },
+        {
+          "id": "a7",
+          "shape": "box",
+          "x": 240,
+          "y": 820,
+          "w": 340,
+          "h": 75,
+          "lines": [
+            "Sales",
+            "P07 Record booking and promise",
+            "Continue to the delivery map"
+          ],
+          "process_ids": "P07"
+        },
+        {
+          "id": "qualify",
+          "shape": "diamond",
+          "x": 340,
+          "y": 405,
+          "w": 140,
+          "h": 84,
+          "lines": [
+            "Timing and",
+            "vehicle fit?"
+          ],
+          "process_ids": "P03"
+        }
+      ],
+      "edges": [
+        {
+          "id": "ae1",
+          "from": "a1",
+          "to": "a2",
+          "points": [
+            [
+              410,
+              85
+            ],
+            [
+              410,
+              115
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae2",
+          "from": "a1",
+          "to": "restricted",
+          "points": [
+            [
+              580,
+              50
+            ],
+            [
+              615,
+              50
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae3",
+          "from": "a2",
+          "to": "contact",
+          "points": [
+            [
+              410,
+              185
+            ],
+            [
+              410,
+              205
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae4",
+          "from": "contact",
+          "to": "retry",
+          "points": [
+            [
+              340,
+              247
+            ],
+            [
+              205,
+              247
+            ]
+          ],
+          "label": "No",
+          "label_x": 260,
+          "label_y": 237
+        },
+        {
+          "id": "ae5",
+          "from": "retry",
+          "to": "a2",
+          "points": [
+            [
+              110,
+              200
+            ],
+            [
+              110,
+              150
+            ],
+            [
+              240,
+              150
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae6",
+          "from": "contact",
+          "to": "a3",
+          "points": [
+            [
+              410,
+              289
+            ],
+            [
+              410,
+              315
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 433,
+          "label_y": 308
+        },
+        {
+          "id": "ae8",
+          "from": "a4",
+          "to": "a5",
+          "points": [
+            [
+              410,
+              580
+            ],
+            [
+              410,
+              605
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae9",
+          "from": "a5",
+          "to": "choice",
+          "points": [
+            [
+              410,
+              675
+            ],
+            [
+              410,
+              705
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "ae10",
+          "from": "choice",
+          "to": "nurture",
+          "points": [
+            [
+              340,
+              747
+            ],
+            [
+              205,
+              747
+            ]
+          ],
+          "label": "Later",
+          "label_x": 266,
+          "label_y": 736
+        },
+        {
+          "id": "ae11",
+          "from": "choice",
+          "to": "lost",
+          "points": [
+            [
+              480,
+              747
+            ],
+            [
+              615,
+              747
+            ]
+          ],
+          "label": "Decline",
+          "label_x": 544,
+          "label_y": 736
+        },
+        {
+          "id": "ae12",
+          "from": "choice",
+          "to": "a7",
+          "points": [
+            [
+              410,
+              789
+            ],
+            [
+              410,
+              820
+            ]
+          ],
+          "label": "Book",
+          "label_x": 438,
+          "label_y": 808
+        },
+        {
+          "id": "aq1",
+          "from": "a3",
+          "to": "qualify",
+          "points": [
+            [
+              410,
+              385
+            ],
+            [
+              410,
+              405
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "aq2",
+          "from": "qualify",
+          "to": "a4",
+          "points": [
+            [
+              410,
+              489
+            ],
+            [
+              410,
+              510
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 506
+        },
+        {
+          "id": "aq3",
+          "from": "qualify",
+          "to": "nurture",
+          "points": [
+            [
+              340,
+              447
+            ],
+            [
+              110,
+              447
+            ],
+            [
+              110,
+              705
+            ]
+          ],
+          "label": "Later",
+          "label_x": 260,
+          "label_y": 435
+        },
+        {
+          "id": "aq4",
+          "from": "qualify",
+          "to": "lost",
+          "points": [
+            [
+              480,
+              447
+            ],
+            [
+              710,
+              447
+            ],
+            [
+              710,
+              705
+            ]
+          ],
+          "label": "No fit",
+          "label_x": 555,
+          "label_y": 435
+        }
+      ]
+    },
+    {
+      "id": "map_delivery",
+      "name": "Booking to delivery",
+      "width": 820,
+      "height": 795,
+      "source_ids": [
+        "E03",
+        "E04",
+        "E05",
+        "E08"
+      ],
+      "validation_status": "Reference sequence awaiting stakeholder confirmation",
+      "nodes": [
+        {
+          "id": "b0",
+          "shape": "box",
+          "x": 240,
+          "y": 15,
+          "w": 340,
+          "h": 75,
+          "lines": [
+            "Sales",
+            "Booked order",
+            "Continue the same opportunity"
+          ],
+          "process_ids": "P07"
+        },
+        {
+          "id": "cancel",
+          "shape": "box",
+          "x": 15,
+          "y": 15,
+          "w": 190,
+          "h": 95,
+          "lines": [
+            "If customer cancels",
+            "Order Cancelled",
+            "Opportunity Lost",
+            "Keep date and reason"
+          ],
+          "process_ids": "P07;P11"
+        },
+        {
+          "id": "b8",
+          "shape": "box",
+          "x": 35,
+          "y": 140,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Finance coordinator",
+            "P08 Check funding or payment",
+            "Record pending items and evidence"
+          ],
+          "process_ids": "P08"
+        },
+        {
+          "id": "b9",
+          "shape": "box",
+          "x": 445,
+          "y": 140,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Inventory and delivery coordinator",
+            "P09 Check allocation",
+            "and vehicle readiness"
+          ],
+          "process_ids": "P09"
+        },
+        {
+          "id": "ready",
+          "shape": "diamond",
+          "x": 335,
+          "y": 270,
+          "w": 150,
+          "h": 88,
+          "lines": [
+            "Required items",
+            "ready?"
+          ],
+          "process_ids": "P08;P09"
+        },
+        {
+          "id": "pending",
+          "shape": "box",
+          "x": 610,
+          "y": 267,
+          "w": 195,
+          "h": 100,
+          "lines": [
+            "Sales and owners",
+            "Confirm the blocker",
+            "owner and",
+            "next decision date"
+          ],
+          "process_ids": "P08;P09"
+        },
+        {
+          "id": "b10",
+          "shape": "box",
+          "x": 240,
+          "y": 390,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Delivery coordinator and customer",
+            "P10 Complete actual handover",
+            "Retain delivery evidence"
+          ],
+          "process_ids": "P10"
+        },
+        {
+          "id": "handover",
+          "shape": "diamond",
+          "x": 335,
+          "y": 525,
+          "w": 150,
+          "h": 88,
+          "lines": [
+            "Handover",
+            "confirmed?"
+          ],
+          "process_ids": "P10"
+        },
+        {
+          "id": "status",
+          "shape": "box",
+          "x": 15,
+          "y": 520,
+          "w": 190,
+          "h": 100,
+          "lines": [
+            "Sales and delivery",
+            "Keep Booked",
+            "Check actual status",
+            "and the next action"
+          ],
+          "process_ids": "P10"
+        },
+        {
+          "id": "b11",
+          "shape": "box",
+          "x": 240,
+          "y": 665,
+          "w": 340,
+          "h": 90,
+          "lines": [
+            "Sales and finance",
+            "P11 Record Delivered",
+            "Reconcile transaction contribution"
+          ],
+          "process_ids": "P11"
+        }
+      ],
+      "edges": [
+        {
+          "id": "be1",
+          "from": "b0",
+          "to": "cancel",
+          "points": [
+            [
+              240,
+              52
+            ],
+            [
+              205,
+              52
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be2",
+          "from": "b0",
+          "to": "b8",
+          "points": [
+            [
+              410,
+              90
+            ],
+            [
+              410,
+              125
+            ],
+            [
+              205,
+              125
+            ],
+            [
+              205,
+              140
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be3",
+          "from": "b0",
+          "to": "b9",
+          "points": [
+            [
+              410,
+              90
+            ],
+            [
+              410,
+              125
+            ],
+            [
+              615,
+              125
+            ],
+            [
+              615,
+              140
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be4",
+          "from": "b8",
+          "to": "ready",
+          "points": [
+            [
+              205,
+              220
+            ],
+            [
+              205,
+              245
+            ],
+            [
+              410,
+              245
+            ],
+            [
+              410,
+              270
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be5",
+          "from": "b9",
+          "to": "ready",
+          "points": [
+            [
+              615,
+              220
+            ],
+            [
+              615,
+              245
+            ],
+            [
+              410,
+              245
+            ],
+            [
+              410,
+              270
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be6",
+          "from": "ready",
+          "to": "pending",
+          "points": [
+            [
+              485,
+              314
+            ],
+            [
+              610,
+              314
+            ]
+          ],
+          "label": "No",
+          "label_x": 540,
+          "label_y": 302
+        },
+        {
+          "id": "be7",
+          "from": "pending",
+          "to": "b0",
+          "points": [
+            [
+              805,
+              317
+            ],
+            [
+              815,
+              317
+            ],
+            [
+              815,
+              52
+            ],
+            [
+              580,
+              52
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be8",
+          "from": "ready",
+          "to": "b10",
+          "points": [
+            [
+              410,
+              358
+            ],
+            [
+              410,
+              390
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 380
+        },
+        {
+          "id": "be9",
+          "from": "b10",
+          "to": "handover",
+          "points": [
+            [
+              410,
+              470
+            ],
+            [
+              410,
+              525
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be10",
+          "from": "handover",
+          "to": "status",
+          "points": [
+            [
+              335,
+              569
+            ],
+            [
+              205,
+              569
+            ]
+          ],
+          "label": "No",
+          "label_x": 265,
+          "label_y": 557
+        },
+        {
+          "id": "be11",
+          "from": "status",
+          "to": "b10",
+          "points": [
+            [
+              110,
+              520
+            ],
+            [
+              110,
+              430
+            ],
+            [
+              240,
+              430
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "be12",
+          "from": "handover",
+          "to": "b11",
+          "points": [
+            [
+              410,
+              613
+            ],
+            [
+              410,
+              665
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 647
+        }
+      ]
+    }
+  ]
+}

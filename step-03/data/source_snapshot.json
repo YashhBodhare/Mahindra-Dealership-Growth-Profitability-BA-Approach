@@ -1,0 +1,86 @@
+{
+  "purpose": "Input evidence snapshot for gap analysis version 1.1",
+  "files": [
+    {
+      "source_id": "E01",
+      "path": "data/shared_business_context.json",
+      "sha256": "16262fbeeeeffb7811803a0c58b221d4b88d15c890b981c4290f1f28ce395406"
+    },
+    {
+      "source_id": "E02",
+      "path": "ba/step-01/docs/initiation_and_scope.md",
+      "sha256": "53c613721b488641e846d372a457e4df44b7f9b38378dbe624772b237bf8316b"
+    },
+    {
+      "source_id": "E03",
+      "path": "bdm/step-03/data/stages.csv",
+      "sha256": "8e666d9aa7d53bff266af8f6a15f9ce3c0c7d2c59b0e5d0692516fea9c0a170b"
+    },
+    {
+      "source_id": "E04",
+      "path": "bdm/step-03/docs/bdm_operating_playbook.md",
+      "sha256": "5a7d5c65f9cfc59339497447560e4dce58d0f5974260f96ca5fa376db7cc2866"
+    },
+    {
+      "source_id": "E05",
+      "path": "bdm/step-03/data/crm_sample.json",
+      "sha256": "7b0bdc23eebcddeddf9048824aacb8799e04608e799d250665c8c99b44db2e3f"
+    },
+    {
+      "source_id": "E06",
+      "path": "bdm/step-04/data/diagnosis.json",
+      "sha256": "4670902c74bb96355d916b0c7117dc4e9f84ee3578b1dcad9a775dea8a88b79a"
+    },
+    {
+      "source_id": "E07",
+      "path": "bdm/step-03/docs/metric_definitions.md",
+      "sha256": "1271961fb87056ec9296981cb89dc1f8a644162ce51afd1b8abd597a365b086a"
+    },
+    {
+      "source_id": "E08",
+      "path": "bdm/step-04/docs/role_handoff.md",
+      "sha256": "032fd4f7855dc2b8f3aa0993d5e62c5c4ae1fb5539df1efa32e54bd7a14a8c62"
+    },
+    {
+      "source_id": "E09",
+      "path": "ba/step-01/registers/open_questions.csv",
+      "sha256": "ede9ea8582bd3dd74052024861fc61ff03f51c23bce81feb3d4d18f13fb13b6d"
+    },
+    {
+      "source_id": "E10",
+      "path": "data/official_price_register.csv",
+      "sha256": "bc9abb91910619ebf9899e2a2e5d7f34ea6c70b82407765c83a6fe4199c1e7ab"
+    },
+    {
+      "source_id": "E11",
+      "path": "ba/step-01/registers/stakeholder_register.csv",
+      "sha256": "d7fc9b5b1ccf313b38e973e2fb10b850841c44620427e10082a9d61ff773c918"
+    },
+    {
+      "source_id": "E12",
+      "path": "ba/step-02/registers/process_steps.csv",
+      "sha256": "b981c6880455af46e51458f83a6ad25252927c5a273e8e0c08a3f67ccc027b83"
+    },
+    {
+      "source_id": "E13",
+      "path": "ba/step-02/registers/gaps_and_hypotheses.csv",
+      "sha256": "abdada6f575f92b0b2506bed0d74870c27e764b93d8d0e4c9c3cdbff7c51410b"
+    },
+    {
+      "source_id": "E14",
+      "path": "ba/step-02/registers/validation_questions.csv",
+      "sha256": "b9e313a0b5bf267cd513f9c9fd6d2cf42052c16d67211ed72b9b87db1fcf96ef"
+    },
+    {
+      "source_id": "E15",
+      "path": "ba/step-02/docs/current_state_process_analysis.md",
+      "sha256": "ec1f98cf95620cb392bec882ddeca507d7774f806ff3ed593dee535171cd1527"
+    },
+    {
+      "source_id": "E16",
+      "path": "ba/step-03/docs/workstream_decision.md",
+      "sha256": "78c0b77cc363c68ade646b7c7821dcb171273f91fa50afc2689919490772fd3e"
+    }
+  ],
+  "revision_note": "E16 updated to a standalone workstream scope statement; all commercial and current-process source hashes retained."
+}

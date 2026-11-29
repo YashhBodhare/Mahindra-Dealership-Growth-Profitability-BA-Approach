@@ -1,0 +1,7 @@
+﻿prerequisite_id,system_quality_id,quality_parameter_id,verification_id,evidence_needed,proposed_review_role_ids,related_uat_case_ids,status,evidence_reference,reviewer_name,review_date,exception_or_decision_reference
+PE01,QUAL01,QP01,VER25,Role and record access matrix and allow/deny evidence,ST07;ST02;ST05,UAT29;UAT30,Not assessed,,,,
+PE02,QUAL02,QP02,VER26,Agreed response distribution under the stated workload and volume,ST07,,Not assessed,,,,
+PE03,QUAL03,QP03,VER27,"Agreed availability window, recovery-time and data-loss-point evidence",ST07,,Not assessed,,,,
+PE04,QUAL04,QP04,VER28,"Agreed capacity, concurrent update and duplicate-event evidence",ST07,,Not assessed,,,,
+PE05,QUAL05,QP05,VER29,"Agreed history retention, retrieval and protected review evidence",ST07;ST05,,Not assessed,,,,
+PE06,QUAL06,QP06,VER30,"Agreed usability task set, users, devices and measurable criteria",ST02;ST03;ST06;ST07,UAT31,Not assessed,,,,

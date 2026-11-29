@@ -1,0 +1,530 @@
+{
+  "status": "PASS",
+  "checks_passed": 124,
+  "summary": {
+    "as_of_ist": "2026-11-28T00:00:00",
+    "sample_enquiries": 80,
+    "mature_enquiries": 60,
+    "delivered_in_window": 16,
+    "delivered_conversion": 0.26666666666666666,
+    "sample_contribution_inr": 920000,
+    "sample_mean_inr": 57500,
+    "flag_counts": {
+      "late_booking": 5,
+      "no_first_attempt": 4,
+      "missing_action": 7,
+      "overdue_action": 12,
+      "expired_quote": 5
+    },
+    "distinct_affected_opportunities": 26,
+    "issue_flags": 33,
+    "process_steps": 11,
+    "handoffs": 8,
+    "planned_review_sessions": 5,
+    "completed_live_review_sessions": 0,
+    "current_process_business_signoff": "Pending"
+  },
+  "checks": [
+    {
+      "name": "Reproduced late_booking",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "Reproduced no_first_attempt",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "Reproduced missing_action",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "Reproduced overdue_action",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "Reproduced expired_quote",
+      "pass": true,
+      "detail": 5
+    },
+    {
+      "name": "Follow-up union is 19",
+      "pass": true
+    },
+    {
+      "name": "All issue flags union is 26",
+      "pass": true
+    },
+    {
+      "name": "33 overlapping flags are not 33 opportunities",
+      "pass": true
+    },
+    {
+      "name": "Original sample cohort is preserved",
+      "pass": true
+    },
+    {
+      "name": "Original sample contribution is preserved",
+      "pass": true
+    },
+    {
+      "name": "Eleven process steps have unique IDs",
+      "pass": true
+    },
+    {
+      "name": "Twelve Step 1 questions retained and open",
+      "pass": true
+    },
+    {
+      "name": "E01 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E02 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E03 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E04 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E05 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E06 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E07 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E08 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E09 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E10 source path exists",
+      "pass": true
+    },
+    {
+      "name": "E11 source path exists",
+      "pass": true
+    },
+    {
+      "name": "P01 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P01 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P02 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P02 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P03 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P03 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P04 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P04 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P05 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P05 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P06 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P06 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P07 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P07 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P08 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P08 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P09 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P09 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P10 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P10 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "P11 traceable sources and questions",
+      "pass": true
+    },
+    {
+      "name": "P11 live validation remains pending",
+      "pass": true
+    },
+    {
+      "name": "H01 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H02 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H03 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H04 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H05 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H06 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H07 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "H08 links valid process steps",
+      "pass": true
+    },
+    {
+      "name": "G01 is a hypothesis rather than a confirmed cause",
+      "pass": true
+    },
+    {
+      "name": "G02 is a hypothesis rather than a confirmed cause",
+      "pass": true
+    },
+    {
+      "name": "G03 is a hypothesis rather than a confirmed cause",
+      "pass": true
+    },
+    {
+      "name": "G04 is a hypothesis rather than a confirmed cause",
+      "pass": true
+    },
+    {
+      "name": "G05 is a hypothesis rather than a confirmed cause",
+      "pass": true
+    },
+    {
+      "name": "Five review sessions planned without fabricated dates or decisions",
+      "pass": true
+    },
+    {
+      "name": "Review decision template is empty",
+      "pass": true
+    },
+    {
+      "name": "Four joined worked cases",
+      "pass": true
+    },
+    {
+      "name": "OPP004 stage matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP004 finance_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP004 stock_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP004 current_quote_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP004 next_action_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 stage matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 finance_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 stock_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 current_quote_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 next_action_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP007 stage matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP007 finance_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP007 stock_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP007 current_quote_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP007 next_action_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP016 stage matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP016 finance_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP016 stock_status matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP016 current_quote_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP016 next_action_id matches original",
+      "pass": true
+    },
+    {
+      "name": "OPP005 needs handover rather than an assumed stock problem",
+      "pass": true
+    },
+    {
+      "name": "OPP007 retains both expired terms and missing task",
+      "pass": true
+    },
+    {
+      "name": "OPP016 has no first attempt despite a future task",
+      "pass": true
+    },
+    {
+      "name": "Two editable diagram pages",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry node IDs unique",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry connector references resolve",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry source register links resolve",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry editable nodes match source model",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry editable connector targets resolve",
+      "pass": true
+    },
+    {
+      "name": "map_enquiry vector diagram and Word figure exist",
+      "pass": true
+    },
+    {
+      "name": "map_delivery node IDs unique",
+      "pass": true
+    },
+    {
+      "name": "map_delivery connector references resolve",
+      "pass": true
+    },
+    {
+      "name": "map_delivery source register links resolve",
+      "pass": true
+    },
+    {
+      "name": "map_delivery editable nodes match source model",
+      "pass": true
+    },
+    {
+      "name": "map_delivery editable connector targets resolve",
+      "pass": true
+    },
+    {
+      "name": "map_delivery vector diagram and Word figure exist",
+      "pass": true
+    },
+    {
+      "name": "All eleven process steps appear on the diagrams",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged data/shared_business_context.json",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged ba/step-01/docs/initiation_and_scope.md",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-03/data/stages.csv",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-03/docs/bdm_operating_playbook.md",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-03/data/crm_sample.json",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-04/data/diagnosis.json",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-03/docs/metric_definitions.md",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged bdm/step-04/docs/role_handoff.md",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged ba/step-01/registers/open_questions.csv",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged data/official_price_register.csv",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged ba/step-01/registers/stakeholder_register.csv",
+      "pass": true
+    },
+    {
+      "name": "Source snapshot unchanged ba/step-01/Mahindra_BA_Step_01_Project_Initiation_and_Scope.docx",
+      "pass": true
+    },
+    {
+      "name": "Word content includes Problem statement",
+      "pass": true
+    },
+    {
+      "name": "Word content includes Business objective",
+      "pass": true
+    },
+    {
+      "name": "Word content includes Objective of this BA step",
+      "pass": true
+    },
+    {
+      "name": "Word content includes OPP005",
+      "pass": true
+    },
+    {
+      "name": "Word content includes OPP007",
+      "pass": true
+    },
+    {
+      "name": "Word content includes OPP016",
+      "pass": true
+    },
+    {
+      "name": "Word content includes \u20b99,99,900",
+      "pass": true
+    },
+    {
+      "name": "Word content includes \u20b965,000",
+      "pass": true
+    },
+    {
+      "name": "Word content includes 3.60",
+      "pass": true
+    },
+    {
+      "name": "Word content includes \u20b957,500",
+      "pass": true
+    },
+    {
+      "name": "Word content includes 16 \u00f7 60 = 26.7%",
+      "pass": true
+    },
+    {
+      "name": "Word content includes staff confirmation",
+      "pass": true
+    },
+    {
+      "name": "Word content includes No stakeholder sign-off",
+      "pass": true
+    },
+    {
+      "name": "No title or paragraph border residue",
+      "pass": true
+    }
+  ]
+}

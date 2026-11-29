@@ -1,0 +1,6 @@
+﻿review_id,session_purpose,proposed_participants,step_01_question_ids,evidence_request_ids,expected_output,status,scheduled_date,completed_date,decision,confirmed_by
+VR01,Scope and actual business baseline,Dealer sponsor and data analyst,Q01;Q09;Q10;Q11,ER01;ER02;ER10,Named unit evidence access scope and target basis,Planned only,,,,
+VR02,Enquiry through quote walkthrough,Sales manager sales consultants and CRM administrator,Q02;Q03;Q04;Q07,ER02;ER03;ER04;ER05,Corrected first map actual routing task and quote rules,Planned only,,,,
+VR03,Booking and handover walkthrough,Finance coordinator and inventory delivery coordinator,Q05;Q06,ER06;ER07,Corrected second map and reconciled ready and pending cases,Planned only,,,,
+VR04,Contribution and profit reconciliation,Finance controller and data analyst,Q08;Q09;Q12,ER08;ER09,Agreed financial definitions missing-input treatment and periods,Planned only,,,,
+VR05,Combined current-process review,Sponsor process owners and Business Analyst,Q01;Q04;Q05;Q09,ER01;ER04;ER06;ER10,Reviewed maps unresolved differences and recorded review decision,Planned only,,,,

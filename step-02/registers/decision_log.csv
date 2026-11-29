@@ -1,0 +1,5 @@
+﻿decision_id,date,decision,basis,status,business_approval
+BA2D01,2026-11-28,Prepare BA Step 2 current-state process analysis,User requested the next BA step after BDM alignment; BA Step 1 names current-process validation as next,Artifact preparation authorized,Not recorded
+BA2D02,2026-11-28,Use two source-based reference maps with exception paths,Separate enquiry-to-booking work from finance allocation and actual handover,Prepared for review,Stakeholder validation pending
+BA2D03,2026-11-28,Retain existing finance figures and original CRM records,Preserve consistency and source reproducibility; no new volume margin or uplift assumptions,Applied in preparation,Actual business baseline unverified
+BA2D04,2026-11-28,Keep final current-state baseline open until owners review it,A draft based on teaching records cannot establish actual dealership practice,Open business review,No sign-off recorded

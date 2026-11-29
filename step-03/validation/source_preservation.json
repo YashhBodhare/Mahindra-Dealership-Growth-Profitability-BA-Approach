@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "basis": "SHA-256 comparison with the package before the language revision",
+  "protected_original_files": 121,
+  "protected_source_changes": [],
+  "earlier_bdm_and_ba_source_files_unchanged": true,
+  "evidence_snapshot_unchanged": true,
+  "updated_scope_source": "E16 retains its ID and now defines workstream responsibilities without conversation history"
+}

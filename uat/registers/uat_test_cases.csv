@@ -1,0 +1,161 @@
+﻿test_case_id,title,proposed_business_role_ids,fixture_id,preconditions,system_requirement_ids,business_acceptance_ids,system_decision_ids,design_status,case_version,proposed_test_priority,functional_specification_ids,solution_ids,verification_ids,source_requirement_ids,steps,expected_results
+UAT01,Repeat contact for the same purchase intent,ST03,FIX-NEW,One customer and purchase intent already exist in a fresh test copy.,SYS01,BC02,SD03,Draft for review,1.0,Not agreed,FS01,SOL01,VER01,BR01;BR02;BR03;SR01;SR02;SR03;FR01;NFR01,"1. Open the retained customer and opportunity and record their IDs, original enquiry time and source.
+2. Record another contact about that same buying intent and link it to the retained opportunity.
+3. Review the enquiry count and original record after saving.","1. The original identity, timestamp and source are visible.
+2. The contact becomes another activity under the same opportunity.
+3. No additional purchase enquiry is counted and original provenance remains unchanged."
+UAT02,Shared phone number with a different buying intent,ST03,FIX-NEW,Approved intent-matching rules and separate test purchase intents are available.,SYS01,BC02,SD03,Draft for review,1.0,Not agreed,FS01,SOL01,VER01,BR01;BR02;BR03;SR01;SR02;SR03;FR01;NFR01,"1. Prepare a second test buying intent that shares a contact number with the first.
+2. Submit the second intent through the agreed enquiry route.
+3. Inspect both links and the matching or correction history.","1. The two distinct intentions and matching evidence are available for review.
+2. A phone match alone does not silently merge different purchase intents.
+3. The approved matching decision and retained source links are reviewable."
+UAT03,Enquiry without an available sales owner,ST02,FIX-NEW,The agreed assignment and substitute-owner rules are configured in the test environment.,SYS02,BC02,SD04,Draft for review,1.0,Not agreed,FS01;FS04,SOL01,VER02,BR01;BR02;BR03;SR01;SR02;SR03;FR01;FR03;NFR01,"1. Create a test enquiry when the intended owner is unavailable.
+2. Open the assignment review and apply the agreed substitute or pending-assignment route.
+3. Review the management workload and retained ownership history.","1. The enquiry is retained instead of being dropped.
+2. An accountable owner or explicit assignment exception is recorded.
+3. Unassigned work remains visible until resolved through the agreed ownership process."
+UAT04,Restricted contact and internal permission review,ST03,FIX-ROLE,A test opportunity has unknown or restricted routine-contact permission.,SYS02;SYS03,BC02;BC07,SD04,Draft for review,1.0,Not agreed,FS01;FS04;FS13,SOL01,VER02;VER03,BR01;BR02;BR03;SR01;SR02;SR03;FR01;FR03;NFR01,"1. Open the test record and inspect its contact-permission basis.
+2. Attempt routine outreach through the test solution using the sales role.
+3. Create an internal permission-review task and inspect the opportunity.","1. The unknown or restricted status is visible.
+2. The restricted action is prevented under the agreed permission rule.
+3. Internal review remains possible without creating an outbound customer contact or a false Lost outcome."
+UAT05,A future task does not establish attempted contact,ST03,FIX-016,A fresh copy of OPP016 has its future task and no actual first attempt at the source cutoff.,SYS05;SYS06,BC03,SD05,Draft for review,1.0,Not agreed,FS02;FS03;FS12,SOL02,VER05;VER06,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. Open OPP016 at the retained cutoff and inspect activity and task records.
+2. Save or reschedule a permitted future task without logging an attempt.
+3. Refresh the response and customer-stage views.","1. The future task is visible and no actual first-attempt event is present.
+2. The task remains planned work, not attempted contact.
+3. The no-attempt condition remains; a conversation or Contacted event is not fabricated."
+UAT06,No-answer attempt remains separate from conversation,ST03,FIX-016,Permission and actual-attempt definitions are agreed; use a fresh test copy.,SYS05;SYS07,BC03,SD05,Draft for review,1.0,Not agreed,FS02;FS03,SOL02,VER05;VER07,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;NFR01,"1. Record a simulated actual attempt with timestamp, channel, actor and a no-answer outcome.
+2. Inspect conversation and qualification evidence.
+3. Review the first-attempt measure and a permitted next task.","1. The actual attempt and its outcome are retained.
+2. No substantive conversation or completed qualification is inferred from no answer.
+3. Response uses the actual attempt time; the next task remains a separate record."
+UAT07,Staffed response threshold and calendar boundaries,ST02,FIX-TIME,"The staffed calendar, target, timezone and timestamp precision have been agreed.",SYS06,BC03,SD05,Draft for review,1.0,Not agreed,FS02;FS12,SOL02,VER06,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. On a fresh timing fixture, record the first attempt exactly at the agreed staffed-time target.
+2. On another fresh timing fixture, record the attempt one agreed precision unit beyond the target.
+3. Check an enquiry received outside staffed hours across the next agreed staffed interval.","1. The attempt is within target at the exact boundary.
+2. The attempt is reported as beyond target.
+3. Only staffed time is counted, using the agreed holidays, timezone and rule version."
+UAT08,Missed test drive and authorized skip evidence,ST03,FIX-NEW,Drive-attendance and permitted-skip rules are agreed.,SYS07,BC04,SD05,Draft for review,1.0,Not agreed,FS03,SOL02,VER07,BR01;BR02;SR01;SR02;FR03;FR04,"1. Record a test-drive appointment and then a missed attendance outcome.
+2. Record rebooking or the agreed authorized skip and its supporting reason.
+3. Review qualification and next action.","1. The appointment is retained without a completed-drive event.
+2. The actual decision and required skip evidence are retained.
+3. Progress follows the approved rule without fabricated attendance or customer reasons."
+UAT09,A relevant designated next action,ST03,FIX-007,"Task eligibility, ownership and due-time conventions are agreed.",SYS08,BC04,SD05,Draft for review,1.0,Not agreed,FS04,SOL03,VER08,BR01;BR02;BR03;SR01;SR02;SR03;FR03;NFR01,"1. Open OPP007 and review the missing designated task.
+2. Create and designate one relevant open task with purpose, owner and due timestamp.
+3. Review the work view and task history.","1. The missing-action condition is visible.
+2. The task is linked to OPP007 and the intended next customer decision.
+3. The missing-action condition resolves while unrelated opportunity conditions remain independently evaluated."
+UAT10,Closed or unrelated work cannot cover the next action,ST03,FIX-007,Fresh OPP007 and separate unrelated or completed test tasks are available.,SYS08,BC04,SD05,Draft for review,1.0,Not agreed,FS04,SOL03,VER08,BR01;BR02;BR03;SR01;SR02;SR03;FR03;NFR01,"1. Attempt to use an unrelated opportunity task as OPP007 designated next action.
+2. Attempt to use a completed task as the designated open next action.
+3. Inspect the exception view and actionable validation feedback.","1. The unrelated link cannot satisfy the next-action requirement.
+2. Completed work does not cover the next open decision.
+3. Missing relevant work remains visible and the user can identify the correction needed."
+UAT11,Due-date changes preserve overdue history,ST02,FIX-TIME,A fresh test opportunity has an eligible designated task due before the chosen cutoff.,SYS08;SYS04,BC04;BC07,SD05,Draft for review,1.0,Not agreed,FS04;FS13,SOL01;SOL03,VER04;VER08,BR01;BR02;BR03;SR01;SR02;SR03;FR03;NFR01,"1. Review its current overdue condition and retain the original due timestamp.
+2. Change the due date with authorized reason and review the current workload.
+3. Inspect historical due dates and review evidence.","1. The task is overdue under the agreed cutoff rule.
+2. Current work reflects the revised due date and retained reason.
+3. The original due date and earlier overdue condition remain reviewable."
+UAT12,Task resolution leaves independent quotation expiry,ST02,FIX-007,Fresh OPP007 retains no designated task and its expired current quotation.,SYS08;SYS10;SYS20;SYS21,BC02;BC04,SD05,Draft for review,1.0,Not agreed,FS04;FS05;FS06;FS11,SOL03;SOL04;SOL07,VER08;VER10;VER20;VER21,BR01;BR02;BR03;SR01;SR02;SR03;FR03;FR04;FR05;FR06;NFR01,"1. Review OPP007 before change and record both issue conditions.
+2. Assign a valid relevant open task without changing the quotation.
+3. Refresh all flags and primary workload.","1. Missing next action and expired quotation are independently visible.
+2. The missing-action condition resolves, while the quotation remains expired.
+3. The remaining quotation issue stays visible and OPP007 is counted once in primary work."
+UAT13,Expired or mismatched quotation at booking,ST03,FIX-007,Approved current-quote and proposed booking checks are available in the reviewed baseline.,SYS09;SYS10,BC04;BC05,SD01;SD05,Draft for review,1.0,Not agreed,FS05;FS06,SOL04,VER09;VER10,BR01;BR02;BR03;SR01;SR03;FR04;FR05;NFR01,"1. Attempt to rely on the expired quote, then a quote for another configuration, for the test buying decision.
+2. Obtain and link approved current terms for the same intent and exact configuration.
+3. Recheck booking eligibility without erasing prior offers.","1. Neither is treated as a current matched authorized offer.
+2. The matched quote, validity convention and authorization evidence are recorded.
+3. The approved current-term gate is satisfied only by supported matched terms; prior versions remain."
+UAT14,Quotation versions and itemized price basis,ST03,FIX-NEW,"Use a copied source quotation and agreed charge, discount and rounding conventions.",SYS09;SYS04,BC04;BC07,SD03;SD05,Draft for review,1.0,Not agreed,FS05;FS13,SOL01;SOL04,VER04;VER09,BR01;BR02;BR03;SR01;SR03;FR04;NFR01,"1. Inspect the copied quotation configuration, price components, written total, currency and validity.
+2. Create an authorized revised quote with a recorded reason and current-version reference.
+3. Review earlier and current versions and their history.","1. The customer price basis is visible and distinct from dealer contribution.
+2. A new supported version becomes current without replacing prior terms.
+3. Both versions, authorization and relevant changes are reviewable on their stated price basis."
+UAT15,Repeated booking event does not create another sale,ST03,FIX-NEW,A stable test source event ID and approved booking evidence are available.,SYS11,BC02;BC05,SD03,Draft for review,1.0,Not agreed,FS06,SOL05,VER11,BR01;BR02;BR03;SR01;SR03;FR05;NFR01,"1. Submit a valid test booking event with order, opportunity and quote links.
+2. Replay that same identified source event through the test intake route.
+3. Review the order count and processing receipt.","1. One linked booking is retained.
+2. It is recognized without a second booking or enquiry.
+3. The count remains one for that business event and the duplicate processing outcome is reviewable."
+UAT16,Original and revised delivery promises,ST02,FIX-004,The commitment and correction authorities and evidence requirements are agreed.,SYS12;SYS04,BC05;BC07,SD01,Draft for review,1.0,Not agreed,FS06;FS07;FS13,SOL01;SOL05,VER04;VER12,BR01;BR02;BR03;SR01;SR02;SR03;FR05;FR06;NFR01,"1. Open OPP004 and record the original promised date and past-promise condition.
+2. Record a supported revised promise, reason, responsible role and customer communication.
+3. Review original promise history and historical breach reporting.","1. The retained original commitment is visible.
+2. The current commitment reflects the evidenced revision.
+3. The earlier promise and its breach are not erased by the revision."
+UAT17,Booking with an unsupported delivery date,ST02,FIX-NEW,SD01 must be resolved and this case expected outcome baselined before execution.,SYS11;SYS12,BC05,SD01,Pending rule decision,1.0,Not agreed,FS06;FS07,SOL05,VER11;VER12,BR01;BR02;BR03;SR01;SR02;SR03;FR05;FR06;NFR01,"1. Prepare booking evidence where no delivery date is yet supportable.
+2. Apply the booking action selected in the approved SD01 rule.
+3. Inspect the resulting status, work assignment and rule evidence.","1. The absence of a supportable promise is explicit; no date is invented.
+2. If a date remains mandatory, Booked entry is prevented; if a pending-commitment route is approved, that route is used with a visible unresolved commitment.
+3. The observed branch matches the recorded SD01 decision; the unselected branch is removed from the execution baseline."
+UAT18,Independent finance and inventory dependencies,ST04;ST06,FIX-004,Dependency ownership and review fields are agreed; use fresh OPP004.,SYS13,BC05,SD01;SD02,Draft for review,1.0,Not agreed,FS07,SOL05,VER13,BR01;BR02;BR03;SR02;SR03;FR05;FR06,"1. Review OPP004 finance documents and allocation states.
+2. Resolve one supported dependency in the test copy and retain the other with its owner.
+3. Review the delivery work view and customer commitment.","1. Documents pending and Allocation pending remain separate dependencies.
+2. Only the supported dependency changes.
+3. The remaining dependency stays visible and no handover is inferred."
+UAT19,Ready finance and stock do not prove handover,ST06,FIX-005,Fresh OPP005 retains ready finance and stock with no actual handover evidence.,SYS13;SYS14,BC05,SD02,Draft for review,1.0,Not agreed,FS07;FS08,SOL05,VER13;VER14,BR01;BR02;BR03;SR01;SR02;SR03;FR05;FR06;NFR01,"1. Review OPP005 finance, allocation and actual handover evidence.
+2. Attempt to record a delivered outcome without required handover evidence.
+3. Review order status and the required next investigation.","1. Approved finance and Allocated stock are visible; handover remains unconfirmed.
+2. Readiness alone does not satisfy the delivery condition.
+3. Booked remains until handover is established; an unevidenced delay cause is not assigned."
+UAT20,Evidenced handover and late data entry,ST06,FIX-005,"Handover evidence, authority and the approved status rule are available in the test copy.",SYS14;SYS15;SYS04,BC05;BC07,SD02;SD04,Draft for review,1.0,Not agreed,FS06;FS08;FS13,SOL01;SOL05,VER04;VER14;VER15,BR01;BR02;BR03;SR01;SR03;FR05;NFR01,"1. Record supported actual handover with an earlier event time and later entry time.
+2. Apply the authorized delivery or stale-status correction under the agreed rule.
+3. Attempt a future completed-event timestamp and inspect the response.","1. Both actual event time and entry time are retained with the evidence reference.
+2. The supported outcome and original and revised values are retained without another sale.
+3. A future timestamp cannot silently establish a completed handover; corrective feedback and original history remain."
+UAT21,Handover with incomplete financial inputs,ST05;ST06,FIX-DEL,A06 and SD02 must be resolved and this case expected status and reporting outcome baselined.,SYS16;SYS17,BC05;BC06,SD02,Pending rule decision,1.0,Not agreed,FS08;FS09,SOL05;SOL06,VER16;VER17,BR01;BR02;BR03;SR01;SR03;FR05;FR07;NFR01,"1. Use a copied evidenced handover with one required financial amount unknown.
+2. Apply the agreed SD02 delivery and financial-completeness rule.
+3. Review the delivered count, incomplete-finance work and retained history.","1. Physical event evidence and the unknown financial input are distinct.
+2. If the separation proposal is approved, factual delivery is retained with incomplete finance; any alternative approved gate must be explicitly specified before this case runs.
+3. Observed status and reporting match the approved SD02 branch without erasing actual handover evidence or zero-filling the unknown."
+UAT22,Unknown amount and genuine zero,ST05,FIX-DEL,"Finance has agreed required fields, currency, sign and recognition conventions.",SYS17;SYS18,BC06,SD02;SD03,Draft for review,1.0,Not agreed,FS09;FS12,SOL06,VER17;VER18,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. On one fresh delivered fixture, make a required acquisition amount unknown.
+2. On another fresh fixture, record a supported genuine zero for an applicable amount.
+3. Review financial completeness, contribution and reconciliation work.","1. The amount remains unknown and financial completeness is not falsely established.
+2. Zero remains a known supported value rather than a missing input.
+3. Incomplete records are disclosed separately; automatic zero-fill does not create complete contribution."
+UAT23,Contribution total and complete-record coverage,ST05;ST08,FIX-BASE,Restore the exact source sample and use the reviewed sample population and contribution definition.,SYS18;SYS24,BC01;BC06,SD02;SD03,Draft for review,1.0,Not agreed,FS09;FS12;FS13,SOL06;SOL08,VER18;VER24,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. Review the source delivered population and required financial fields.
+2. Reconcile the contribution report against the retained transaction basis.
+3. Review report labels, completeness and any shared expenses.","1. The defined source population contains 16 delivered transactions with complete sample inputs.
+2. Total contribution is INR 920000 and mean contribution is INR 57500 for that population.
+3. Contribution is distinct from vehicle selling price and dealership profit; no future earnings uplift is implied."
+UAT24,Cancellation before handover,ST03;ST05,FIX-NEW,An evidenced test booking exists without actual handover and cancellation authority is agreed.,SYS19;SYS23,BC05;BC06,SD02,Draft for review,1.0,Not agreed,FS10;FS12,SOL06;SOL08,VER19;VER23,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07,"1. Record a supported cancellation before handover on the fresh booking fixture.
+2. Review enquiry, booking and delivered records.
+3. Review the original enquiry cohort and any financial reversal.","1. The cancellation date, reason and order relationship are retained.
+2. The original booking and enquiry remain; no delivered event is created.
+3. Cohort membership is retained and any applicable reversal follows the agreed finance rule."
+UAT25,Post-handover reversal preserves delivery history,ST05,FIX-DEL,A copied delivered order and the reviewed return or reversal event policy are available.,SYS19;SYS04,BC06;BC07,SD02,Draft for review,1.0,Not agreed,FS10;FS13,SOL01;SOL06,VER04;VER19,BR01;BR02;BR03;SR01;SR02;SR03;FR03;FR05;FR07;NFR01,"1. Record an authorized post-handover financial reversal with its evidence and reason.
+2. Inspect original handover, order and contribution history.
+3. Review the finance report on its agreed recognition basis.","1. The reversal is retained as a separate reviewed event.
+2. Actual handover and the original event history are not deleted or relabeled as a pre-handover cancellation.
+3. The correction is identifiable and its financial effect follows the stated policy."
+UAT26,Independent flags and one primary assignment,ST02,FIX-BASE,Restore the exact 80-record source sample and reviewed issue and assignment rules.,SYS20;SYS21,BC02,SD05,Draft for review,1.0,Not agreed,FS11,SOL07,VER20;VER21,BR01;BR02;BR03;SR01;SR02;SR03;FR06;NFR01,"1. Evaluate the five defined gap categories at the retained source cutoff.
+2. Reconcile all flags and the primary opportunity workload.
+3. Inspect an overlapping case and its assigned primary action.","1. Counts are G01 5, G02 4, G03 7, G04 12 and G05 5.
+2. There are 33 issue flags across 26 distinct opportunities, counted once in primary work.
+3. All applicable flags remain visible and primary assignment follows the agreed rule rather than a profit score."
+UAT27,Mature cohort conversion and recent exclusions,ST08,FIX-BASE,"Restore the source snapshot, fixed cutoff and reviewed observation-window boundaries.",SYS23;SYS24,BC01;BC06,SD05,Draft for review,1.0,Not agreed,FS12;FS13,SOL06;SOL08,VER23;VER24,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. Review the 80 distinct enquiries against the full 30-day observation window.
+2. Reconcile deliveries within the mature observation window.
+3. Inspect lost, cancelled and recent record treatment and report basis.","1. There are 60 mature and 20 recent enquiries at the source cutoff.
+2. The numerator is 16 and conversion is 16 divided by 60, displayed as 26.7 percent.
+3. Lost and cancelled enquiries retain their original cohort; the 20 recent enquiries are excluded from that denominator."
+UAT28,Corrected data creates an identified report revision,ST08,FIX-BASE,"The report snapshot, effective cutoff, extraction time and correction convention are agreed.",SYS22,BC01;BC06,SD05,Draft for review,1.0,Not agreed,FS12,SOL08,VER22,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07,"1. Produce a report from the retained snapshot and record its identifiers and definitions.
+2. Reproduce it from unchanged inputs, then make an authorized test correction and issue a revised report.
+3. Inspect both versions and the correction evidence.","1. The cutoff, extraction time, source revision and rule version are visible.
+2. Unchanged inputs reproduce the same result; the correction creates an identified revised result.
+3. The earlier released report remains available and the change is not a silent overwrite."
+UAT29,Unauthorized correction and authorized audit history,ST05;ST07,FIX-ROLE,Approved role grants and separate unauthorized and authorized test accounts are available.,SYS03;SYS04;QUAL01,BC07,SD04,Draft for review,1.0,Not agreed,FS13,SOL01;SOL08,VER03;VER04;VER25,BR01;BR02;BR03;SR01;SR03;NFR01,"1. Attempt a controlled financial correction using the account without the agreed authority.
+2. Use the authorized account to record a supported correction.
+3. Review protected history with an authorized reviewer.","1. The action is denied without exposing unauthorized records or changing the business record.
+2. The permitted correction follows the agreed record and field scope.
+3. Actor, entry time, record, original and revised values and reason are reviewable."
+UAT30,Authorized report and export scope,ST02;ST08,FIX-ROLE,"Agreed role, operating-unit and field export permissions are available.",SYS03;SYS24;QUAL01,BC07,SD04,Draft for review,1.0,Not agreed,FS12;FS13,SOL01;SOL08,VER03;VER24;VER25,BR01;BR02;BR03;SR01;SR02;SR03;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. Open the defined report using a scoped business or analyst account.
+2. Export the permitted view and attempt a disallowed export or field request.
+3. Inspect measure labels, units, filters, snapshot and financial basis in the export.","1. Only the agreed record and field scope is visible and any constrained population is identified.
+2. The permitted export follows the same scope; the disallowed action is denied.
+3. The export states its basis and preserves distinctions among bookings, delivered conversion, contribution and profit."
+UAT31,Business usability against agreed task criteria,ST02;ST03;ST06,FIX-ROLE,"QP06 tasks, representative users, supported devices, access needs and measurable criteria must be agreed first.",QUAL06,BC07,SD06,Pending quality criteria,1.0,Not agreed,FS04;FS11;FS13,SOL08,VER30,BR01;BR02;BR03;SR01;SR02;SR03;FR03;FR06;NFR01,"1. Ask the named representative users to perform the agreed sales, exception and delivery-review task set.
+2. Capture agreed completion, misunderstanding and assistance evidence against the selected criteria.
+3. Review results against the recorded QP06 criteria with the authorized business reviewer.","1. The task and user context match the approved QP06 design.
+2. Actual observations and assistance needs are retained for comparison with the reviewed criteria.
+3. The decision follows agreed measurable criteria; no usability pass is assigned while those criteria remain unspecified."
+UAT32,Complete enquiry-to-delivery business journey,ST02;ST03;ST05;ST06,FIX-NEW,"A reviewed baseline, working build, roles, isolated new-intent fixture and approved delivery and finance rules are available.",SYS01;SYS05;SYS07;SYS08;SYS09;SYS10;SYS11;SYS12;SYS13;SYS14;SYS16;SYS17;SYS18;SYS24,BC01;BC02;BC03;BC04;BC05;BC06,SD01;SD02;SD03;SD04;SD05,Draft for review,1.0,Not agreed,FS01;FS02;FS03;FS04;FS05;FS06;FS07;FS08;FS09;FS12;FS13,SOL01;SOL02;SOL03;SOL04;SOL05;SOL06;SOL08,VER01;VER05;VER07;VER08;VER09;VER10;VER11;VER12;VER13;VER14;VER16;VER17;VER18;VER24,BR01;BR02;BR03;SR01;SR02;SR03;FR01;FR02;FR03;FR04;FR05;FR06;FR07;NFR01,"1. Record the new buying intent, actual permitted contact, needs, current matched quotation and relevant next action.
+2. Record supported booking and promises, reconcile funding and vehicle readiness, then record evidenced actual handover.
+3. Reconcile finance and management reporting using the authorized roles.","1. Identity, actual activity, current terms and accountable work remain linked.
+2. Booking, commitment, readiness and handover follow the approved rules with retained history.
+3. The complete journey is traceable and reported on the approved event, population, currency and completeness bases."

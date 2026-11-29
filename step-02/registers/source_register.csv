@@ -1,0 +1,12 @@
+﻿source_id,source_name,project_path,use_in_step_02,evidence_status
+E01,Shared business context,data/shared_business_context.json,Public price inputs and illustrative group earnings; original sample kept separate,Project scenario and calculation source
+E02,BA Step 1 initiation and scope,ba/step-01/docs/initiation_and_scope.md,Proposed XUV 3XO pilot boundary and current-process next action,Preparation complete; business agreement pending
+E03,BDM reference stage rules,bdm/step-03/data/stages.csv,Stage names and proposed evidence gates,Proposed operating design; actual practice unconfirmed
+E04,BDM operating playbook,bdm/step-03/docs/bdm_operating_playbook.md,"Reference sequence, ownership, follow-up and exception rules",Proposed operating design; actual practice unconfirmed
+E05,Original operational records,bdm/step-03/data/crm_sample.json,Linked customers opportunities activities quotes and orders,SYNTHETIC_OPERATIONS; source record facts only
+E06,BDM diagnosis,bdm/step-04/data/diagnosis.json,Overlapping case flags and selected case IDs,Derived from the same synthetic records
+E07,Sales metric contract,bdm/step-03/docs/metric_definitions.md,"Enquiry cohorts, staffed time and delivered contribution",Proposed definitions applied to the sample
+E08,BDM role handoff,bdm/step-04/docs/role_handoff.md,Business behavior and acceptance examples to validate,Prepared handoff; not approved system requirements
+E09,Step 1 open questions,ba/step-01/registers/open_questions.csv,Q01 to Q12 remain the question baseline,Open; named role owners need confirmation
+E10,Official price register,data/official_price_register.csv,Named manufacturer ex-showroom prices checked 2026-11-28,Public reference; local on-road quotes uncollected
+E11,Step 1 stakeholder register,ba/step-01/registers/stakeholder_register.csv,ST01 to ST10 roles and evidence responsibilities,Proposed roles; author Yash Bodhare confirmed

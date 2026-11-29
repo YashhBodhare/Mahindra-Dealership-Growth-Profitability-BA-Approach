@@ -1,0 +1,1 @@
+﻿defect_id,test_case_id,run_id,build_reference,summary,severity,expected_result,actual_result,reproduction_steps,evidence_reference,status,assigned_to,resolution_reference,retest_case_id,retest_result,reviewer,accepted_exception_reference

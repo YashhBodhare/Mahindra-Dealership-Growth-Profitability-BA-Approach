@@ -1,0 +1,125 @@
+{
+  "revision": "Gap Analysis and Requirements Discovery version 1.1",
+  "files": [
+    {
+      "path": "Mahindra_BA_Step_03_Gap_Analysis_and_Requirements_Discovery.docx",
+      "bytes": 47369,
+      "sha256": "12edf2015af63a7255fda3658449047fd3a4696a26de18925c93d421d7efe88b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3939,
+      "sha256": "3b6c4d14c0cbbc0b5ed317d5f0e90dd90e6727ac77f69dbcaac1257144cddcd8"
+    },
+    {
+      "path": "data/discovery_model.json",
+      "bytes": 969,
+      "sha256": "12d05022cc5c9bd4236732005e6b516f022f41bc724f9a3f6d992306ff6183c5"
+    },
+    {
+      "path": "data/evidence_snapshot.json",
+      "bytes": 3528,
+      "sha256": "482d7d27f496b3d0ebeea38886b6954c0c14c2e16e81574656607edbc30e61b1"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 3070,
+      "sha256": "a61dcff2d8949161b4858b8a01e0c8100ddf08aec7f762a52b4b5aac77226066"
+    },
+    {
+      "path": "docs/elicitation_guide.md",
+      "bytes": 2045,
+      "sha256": "0cf5af50875cdcd8f88e0955c4bf03432441ef879512b9de26f6a3e86ee5a46d"
+    },
+    {
+      "path": "docs/gap_analysis_and_requirements_discovery.md",
+      "bytes": 19080,
+      "sha256": "a542b2a2905d1c6e62591ba83382c361491e08d202a5cfcda41b299e9f257760"
+    },
+    {
+      "path": "docs/workstream_decision.md",
+      "bytes": 943,
+      "sha256": "78c0b77cc363c68ade646b7c7821dcb171273f91fa50afc2689919490772fd3e"
+    },
+    {
+      "path": "docs/workstream_handoff.md",
+      "bytes": 1852,
+      "sha256": "601944d2aea189373c370cea8bf9979bfbd33ca176f95f336614f23d38f1bf3d"
+    },
+    {
+      "path": "registers/acceptance_examples.csv",
+      "bytes": 4021,
+      "sha256": "1bcae36c7b620057781dbbb41fcc87ebcb3dc6f4aeff9502d63649658968fbf8"
+    },
+    {
+      "path": "registers/analysis_requests.csv",
+      "bytes": 2835,
+      "sha256": "e6b136161d82daa4acc3da73ab596abf13ccb3b4b0ab6d130101222a17b6e773"
+    },
+    {
+      "path": "registers/business_rules.csv",
+      "bytes": 2611,
+      "sha256": "16ebcca5080eff18527b4b43a103b0a97e4c01683de2612d0233678d37942335"
+    },
+    {
+      "path": "registers/candidate_requirements.csv",
+      "bytes": 7794,
+      "sha256": "abf280068b1b0abbcbd97dd73e1282d8ec5e9d94b70437c836b4481f97a75785"
+    },
+    {
+      "path": "registers/decision_log.csv",
+      "bytes": 834,
+      "sha256": "1d2a1cedb44591d2abe6e983fe0f8026430d8afa4c8ab56d6ed9d6594a536ee4"
+    },
+    {
+      "path": "registers/gap_analysis.csv",
+      "bytes": 2445,
+      "sha256": "003552799f1c39bcffd6d3b76a7db4c79deb135fe5d505643eac0fa3107c5766"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 2801,
+      "sha256": "44cc158f1dcf647a35a245a39d070011ac2407cce620aa61aee055b2c849f855"
+    },
+    {
+      "path": "registers/validation_questions.csv",
+      "bytes": 6080,
+      "sha256": "397e0833072057affd03d571ecaf2313af0874a13c1b64a4d56816780cd36a23"
+    },
+    {
+      "path": "scripts/build_step_03.py",
+      "bytes": 65457,
+      "sha256": "a8b149a689528f284a52f79595e77774f53982cbf88caacab9990fd2924c7580"
+    },
+    {
+      "path": "scripts/validate_step_03.py",
+      "bytes": 9428,
+      "sha256": "de755aa3a720dff2ec602f2d630ac7af394aae7647ed76bb7a9e7329cdfbd41f"
+    },
+    {
+      "path": "templates/requirement_review.csv",
+      "bytes": 165,
+      "sha256": "82a20843ec7c768e8793dd586f6ed54075ada8ad477c417760bed204dea6e707"
+    },
+    {
+      "path": "templates/stakeholder_findings.csv",
+      "bytes": 200,
+      "sha256": "d09c59542cfb83fc390cdddd8dbfc1cb934d73e500a5ca91fb7cf47bea9c2952"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 673,
+      "sha256": "677432cb7ffc50c27f0f0e3a1449c782cc12000e9b004b7cc724b10d8ad5039a"
+    },
+    {
+      "path": "validation/source_preservation.json",
+      "bytes": 384,
+      "sha256": "b54f4712a741c06a6460d6f2695eddea7023473e18ab7deff19cde14b8f1c3e4"
+    },
+    {
+      "path": "validation/step_03_checks.json",
+      "bytes": 22057,
+      "sha256": "a8a821df1f0f0f053dc67d4ddd783063c4c858f34aa9cfb2bdeeb75edcef0d5c"
+    }
+  ]
+}

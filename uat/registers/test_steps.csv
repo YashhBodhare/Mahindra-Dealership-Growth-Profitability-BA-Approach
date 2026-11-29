@@ -1,0 +1,97 @@
+﻿test_case_id,step_number,test_action,expected_result
+UAT01,1,"Open the retained customer and opportunity and record their IDs, original enquiry time and source.","The original identity, timestamp and source are visible."
+UAT01,2,Record another contact about that same buying intent and link it to the retained opportunity.,The contact becomes another activity under the same opportunity.
+UAT01,3,Review the enquiry count and original record after saving.,No additional purchase enquiry is counted and original provenance remains unchanged.
+UAT02,1,Prepare a second test buying intent that shares a contact number with the first.,The two distinct intentions and matching evidence are available for review.
+UAT02,2,Submit the second intent through the agreed enquiry route.,A phone match alone does not silently merge different purchase intents.
+UAT02,3,Inspect both links and the matching or correction history.,The approved matching decision and retained source links are reviewable.
+UAT03,1,Create a test enquiry when the intended owner is unavailable.,The enquiry is retained instead of being dropped.
+UAT03,2,Open the assignment review and apply the agreed substitute or pending-assignment route.,An accountable owner or explicit assignment exception is recorded.
+UAT03,3,Review the management workload and retained ownership history.,Unassigned work remains visible until resolved through the agreed ownership process.
+UAT04,1,Open the test record and inspect its contact-permission basis.,The unknown or restricted status is visible.
+UAT04,2,Attempt routine outreach through the test solution using the sales role.,The restricted action is prevented under the agreed permission rule.
+UAT04,3,Create an internal permission-review task and inspect the opportunity.,Internal review remains possible without creating an outbound customer contact or a false Lost outcome.
+UAT05,1,Open OPP016 at the retained cutoff and inspect activity and task records.,The future task is visible and no actual first-attempt event is present.
+UAT05,2,Save or reschedule a permitted future task without logging an attempt.,"The task remains planned work, not attempted contact."
+UAT05,3,Refresh the response and customer-stage views.,The no-attempt condition remains; a conversation or Contacted event is not fabricated.
+UAT06,1,"Record a simulated actual attempt with timestamp, channel, actor and a no-answer outcome.",The actual attempt and its outcome are retained.
+UAT06,2,Inspect conversation and qualification evidence.,No substantive conversation or completed qualification is inferred from no answer.
+UAT06,3,Review the first-attempt measure and a permitted next task.,Response uses the actual attempt time; the next task remains a separate record.
+UAT07,1,"On a fresh timing fixture, record the first attempt exactly at the agreed staffed-time target.",The attempt is within target at the exact boundary.
+UAT07,2,"On another fresh timing fixture, record the attempt one agreed precision unit beyond the target.",The attempt is reported as beyond target.
+UAT07,3,Check an enquiry received outside staffed hours across the next agreed staffed interval.,"Only staffed time is counted, using the agreed holidays, timezone and rule version."
+UAT08,1,Record a test-drive appointment and then a missed attendance outcome.,The appointment is retained without a completed-drive event.
+UAT08,2,Record rebooking or the agreed authorized skip and its supporting reason.,The actual decision and required skip evidence are retained.
+UAT08,3,Review qualification and next action.,Progress follows the approved rule without fabricated attendance or customer reasons.
+UAT09,1,Open OPP007 and review the missing designated task.,The missing-action condition is visible.
+UAT09,2,"Create and designate one relevant open task with purpose, owner and due timestamp.",The task is linked to OPP007 and the intended next customer decision.
+UAT09,3,Review the work view and task history.,The missing-action condition resolves while unrelated opportunity conditions remain independently evaluated.
+UAT10,1,Attempt to use an unrelated opportunity task as OPP007 designated next action.,The unrelated link cannot satisfy the next-action requirement.
+UAT10,2,Attempt to use a completed task as the designated open next action.,Completed work does not cover the next open decision.
+UAT10,3,Inspect the exception view and actionable validation feedback.,Missing relevant work remains visible and the user can identify the correction needed.
+UAT11,1,Review its current overdue condition and retain the original due timestamp.,The task is overdue under the agreed cutoff rule.
+UAT11,2,Change the due date with authorized reason and review the current workload.,Current work reflects the revised due date and retained reason.
+UAT11,3,Inspect historical due dates and review evidence.,The original due date and earlier overdue condition remain reviewable.
+UAT12,1,Review OPP007 before change and record both issue conditions.,Missing next action and expired quotation are independently visible.
+UAT12,2,Assign a valid relevant open task without changing the quotation.,"The missing-action condition resolves, while the quotation remains expired."
+UAT12,3,Refresh all flags and primary workload.,The remaining quotation issue stays visible and OPP007 is counted once in primary work.
+UAT13,1,"Attempt to rely on the expired quote, then a quote for another configuration, for the test buying decision.",Neither is treated as a current matched authorized offer.
+UAT13,2,Obtain and link approved current terms for the same intent and exact configuration.,"The matched quote, validity convention and authorization evidence are recorded."
+UAT13,3,Recheck booking eligibility without erasing prior offers.,The approved current-term gate is satisfied only by supported matched terms; prior versions remain.
+UAT14,1,"Inspect the copied quotation configuration, price components, written total, currency and validity.",The customer price basis is visible and distinct from dealer contribution.
+UAT14,2,Create an authorized revised quote with a recorded reason and current-version reference.,A new supported version becomes current without replacing prior terms.
+UAT14,3,Review earlier and current versions and their history.,"Both versions, authorization and relevant changes are reviewable on their stated price basis."
+UAT15,1,"Submit a valid test booking event with order, opportunity and quote links.",One linked booking is retained.
+UAT15,2,Replay that same identified source event through the test intake route.,It is recognized without a second booking or enquiry.
+UAT15,3,Review the order count and processing receipt.,The count remains one for that business event and the duplicate processing outcome is reviewable.
+UAT16,1,Open OPP004 and record the original promised date and past-promise condition.,The retained original commitment is visible.
+UAT16,2,"Record a supported revised promise, reason, responsible role and customer communication.",The current commitment reflects the evidenced revision.
+UAT16,3,Review original promise history and historical breach reporting.,The earlier promise and its breach are not erased by the revision.
+UAT17,1,Prepare booking evidence where no delivery date is yet supportable.,The absence of a supportable promise is explicit; no date is invented.
+UAT17,2,Apply the booking action selected in the approved SD01 rule.,"If a date remains mandatory, Booked entry is prevented; if a pending-commitment route is approved, that route is used with a visible unresolved commitment."
+UAT17,3,"Inspect the resulting status, work assignment and rule evidence.",The observed branch matches the recorded SD01 decision; the unselected branch is removed from the execution baseline.
+UAT18,1,Review OPP004 finance documents and allocation states.,Documents pending and Allocation pending remain separate dependencies.
+UAT18,2,Resolve one supported dependency in the test copy and retain the other with its owner.,Only the supported dependency changes.
+UAT18,3,Review the delivery work view and customer commitment.,The remaining dependency stays visible and no handover is inferred.
+UAT19,1,"Review OPP005 finance, allocation and actual handover evidence.",Approved finance and Allocated stock are visible; handover remains unconfirmed.
+UAT19,2,Attempt to record a delivered outcome without required handover evidence.,Readiness alone does not satisfy the delivery condition.
+UAT19,3,Review order status and the required next investigation.,Booked remains until handover is established; an unevidenced delay cause is not assigned.
+UAT20,1,Record supported actual handover with an earlier event time and later entry time.,Both actual event time and entry time are retained with the evidence reference.
+UAT20,2,Apply the authorized delivery or stale-status correction under the agreed rule.,The supported outcome and original and revised values are retained without another sale.
+UAT20,3,Attempt a future completed-event timestamp and inspect the response.,A future timestamp cannot silently establish a completed handover; corrective feedback and original history remain.
+UAT21,1,Use a copied evidenced handover with one required financial amount unknown.,Physical event evidence and the unknown financial input are distinct.
+UAT21,2,Apply the agreed SD02 delivery and financial-completeness rule.,"If the separation proposal is approved, factual delivery is retained with incomplete finance; any alternative approved gate must be explicitly specified before this case runs."
+UAT21,3,"Review the delivered count, incomplete-finance work and retained history.",Observed status and reporting match the approved SD02 branch without erasing actual handover evidence or zero-filling the unknown.
+UAT22,1,"On one fresh delivered fixture, make a required acquisition amount unknown.",The amount remains unknown and financial completeness is not falsely established.
+UAT22,2,"On another fresh fixture, record a supported genuine zero for an applicable amount.",Zero remains a known supported value rather than a missing input.
+UAT22,3,"Review financial completeness, contribution and reconciliation work.",Incomplete records are disclosed separately; automatic zero-fill does not create complete contribution.
+UAT23,1,Review the source delivered population and required financial fields.,The defined source population contains 16 delivered transactions with complete sample inputs.
+UAT23,2,Reconcile the contribution report against the retained transaction basis.,Total contribution is INR 920000 and mean contribution is INR 57500 for that population.
+UAT23,3,"Review report labels, completeness and any shared expenses.",Contribution is distinct from vehicle selling price and dealership profit; no future earnings uplift is implied.
+UAT24,1,Record a supported cancellation before handover on the fresh booking fixture.,"The cancellation date, reason and order relationship are retained."
+UAT24,2,"Review enquiry, booking and delivered records.",The original booking and enquiry remain; no delivered event is created.
+UAT24,3,Review the original enquiry cohort and any financial reversal.,Cohort membership is retained and any applicable reversal follows the agreed finance rule.
+UAT25,1,Record an authorized post-handover financial reversal with its evidence and reason.,The reversal is retained as a separate reviewed event.
+UAT25,2,"Inspect original handover, order and contribution history.",Actual handover and the original event history are not deleted or relabeled as a pre-handover cancellation.
+UAT25,3,Review the finance report on its agreed recognition basis.,The correction is identifiable and its financial effect follows the stated policy.
+UAT26,1,Evaluate the five defined gap categories at the retained source cutoff.,"Counts are G01 5, G02 4, G03 7, G04 12 and G05 5."
+UAT26,2,Reconcile all flags and the primary opportunity workload.,"There are 33 issue flags across 26 distinct opportunities, counted once in primary work."
+UAT26,3,Inspect an overlapping case and its assigned primary action.,All applicable flags remain visible and primary assignment follows the agreed rule rather than a profit score.
+UAT27,1,Review the 80 distinct enquiries against the full 30-day observation window.,There are 60 mature and 20 recent enquiries at the source cutoff.
+UAT27,2,Reconcile deliveries within the mature observation window.,"The numerator is 16 and conversion is 16 divided by 60, displayed as 26.7 percent."
+UAT27,3,"Inspect lost, cancelled and recent record treatment and report basis.",Lost and cancelled enquiries retain their original cohort; the 20 recent enquiries are excluded from that denominator.
+UAT28,1,Produce a report from the retained snapshot and record its identifiers and definitions.,"The cutoff, extraction time, source revision and rule version are visible."
+UAT28,2,"Reproduce it from unchanged inputs, then make an authorized test correction and issue a revised report.",Unchanged inputs reproduce the same result; the correction creates an identified revised result.
+UAT28,3,Inspect both versions and the correction evidence.,The earlier released report remains available and the change is not a silent overwrite.
+UAT29,1,Attempt a controlled financial correction using the account without the agreed authority.,The action is denied without exposing unauthorized records or changing the business record.
+UAT29,2,Use the authorized account to record a supported correction.,The permitted correction follows the agreed record and field scope.
+UAT29,3,Review protected history with an authorized reviewer.,"Actor, entry time, record, original and revised values and reason are reviewable."
+UAT30,1,Open the defined report using a scoped business or analyst account.,Only the agreed record and field scope is visible and any constrained population is identified.
+UAT30,2,Export the permitted view and attempt a disallowed export or field request.,The permitted export follows the same scope; the disallowed action is denied.
+UAT30,3,"Inspect measure labels, units, filters, snapshot and financial basis in the export.","The export states its basis and preserves distinctions among bookings, delivered conversion, contribution and profit."
+UAT31,1,"Ask the named representative users to perform the agreed sales, exception and delivery-review task set.",The task and user context match the approved QP06 design.
+UAT31,2,"Capture agreed completion, misunderstanding and assistance evidence against the selected criteria.",Actual observations and assistance needs are retained for comparison with the reviewed criteria.
+UAT31,3,Review results against the recorded QP06 criteria with the authorized business reviewer.,The decision follows agreed measurable criteria; no usability pass is assigned while those criteria remain unspecified.
+UAT32,1,"Record the new buying intent, actual permitted contact, needs, current matched quotation and relevant next action.","Identity, actual activity, current terms and accountable work remain linked."
+UAT32,2,"Record supported booking and promises, reconcile funding and vehicle readiness, then record evidenced actual handover.","Booking, commitment, readiness and handover follow the approved rules with retained history."
+UAT32,3,Reconcile finance and management reporting using the authorized roles.,"The complete journey is traceable and reported on the approved event, population, currency and completeness bases."

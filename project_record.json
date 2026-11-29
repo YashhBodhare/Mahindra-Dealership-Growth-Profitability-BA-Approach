@@ -1,0 +1,246 @@
+{
+  "project": "Mahindra Dealership Growth and Profitability",
+  "mode": "Professional case study documentation",
+  "current_activity": "User Acceptance Testing Preparation",
+  "date": "2026-11-28",
+  "preparation_status": "UAT plan, 32 proposed business cases, 96 actions and expected results, isolated fixtures, readiness, prerequisite evidence, coverage and blank run records prepared",
+  "business_validation_status": "Pending; no stakeholder sign-off recorded",
+  "prior_baseline": {
+    "bdm_alignment_revision": "2.0",
+    "ba_step_01_version": "1.2",
+    "operational_sample": "Original 80-record synthetic sample; independent of group scenario",
+    "ba_step_02_version": "1.0",
+    "ba_step_03_version": "1.1",
+    "ba_future_state_version": "1.0",
+    "functional_specification_version": "1.0",
+    "system_specification_version": "1.0",
+    "solution_mapping_version": "1.0"
+  },
+  "scope": {
+    "group_context": "Four hypothetical Mumbai–Thane outlets over one illustrative three-month period",
+    "detailed_process": "XUV 3XO enquiries through booking and delivery in one pilot operating unit"
+  },
+  "confirmed_project_facts": [
+    "The same commercial context and original 80-record synthetic sample are preserved",
+    "Fourteen requirements are candidates; none is an approved business baseline",
+    "Five gap IDs reconcile to 33 issue flags across 26 distinct opportunities",
+    "Detailed model and cost comparison is assigned to Data Analysis; marketing proposals depend on validated findings"
+  ],
+  "stakeholder_statements": [],
+  "completed_live_interviews": 0,
+  "approved_requirements": [],
+  "deliverables": [
+    {
+      "name": "current-state process analysis",
+      "version": "1.0",
+      "path": "step-02/Mahindra_BA_Step_02_Current_State_Process_Analysis.docx",
+      "approval": "Prepared for review"
+    },
+    {
+      "name": "Two editable reference process maps",
+      "version": "1.0",
+      "path": "step-02/diagrams/Mahindra_BA_Step_02_Process_Maps.drawio",
+      "approval": "Stakeholder validation pending"
+    },
+    {
+      "name": "Process handoff evidence question and review registers",
+      "version": "1.0",
+      "path": "step-02/registers",
+      "approval": "Prepared; open questions retained"
+    },
+    {
+      "name": "gap analysis and requirements discovery",
+      "version": "1.1",
+      "path": "step-03/Mahindra_BA_Step_03_Gap_Analysis_and_Requirements_Discovery.docx",
+      "approval": "Prepared for review; candidate requirements unapproved"
+    },
+    {
+      "name": "linked discovery registers and blank review templates",
+      "version": "1.1",
+      "path": "step-03/registers",
+      "approval": "Prepared; 20 questions open and ten acceptance examples unexecuted"
+    },
+    {
+      "name": "Five analytical requests and workstream handoff",
+      "version": "1.1",
+      "path": "step-03/docs/workstream_handoff.md",
+      "approval": "Scope recorded; analysis and campaign design not performed"
+    },
+    {
+      "name": "Future State Process Design",
+      "version": "1.0",
+      "path": "future-state/Mahindra_Dealership_Future_State_Process_Design.docx",
+      "approval": "Proposed for business review"
+    },
+    {
+      "name": "Two editable future-process maps",
+      "version": "1.0",
+      "path": "future-state/diagrams/Mahindra_Dealership_Future_State_Process_Maps.drawio",
+      "approval": "Proposed activity and decision flow"
+    },
+    {
+      "name": "Future operating controls and review registers",
+      "version": "1.0",
+      "path": "future-state/registers",
+      "approval": "Proposed controls and measurement plan; no executed acceptance results"
+    },
+    {
+      "name": "Business Requirements Document",
+      "version": "1.0",
+      "path": "business-requirements/Mahindra_Dealership_Business_Requirements_Document.docx",
+      "approval": "Proposed for business review"
+    },
+    {
+      "name": "Requirements traceability",
+      "version": "1.0",
+      "path": "business-requirements/registers/requirements_traceability.csv",
+      "approval": "Links 14 candidate requirements to source needs, gaps, process activities, rules, acceptance and review roles"
+    },
+    {
+      "name": "Business acceptance and requirements review record",
+      "version": "1.0",
+      "path": "business-requirements/registers/business_acceptance.csv",
+      "approval": "Seven proposed conditions; no recorded approval or executed acceptance test"
+    },
+    {
+      "name": "Functional Requirements Specification",
+      "version": "1.0",
+      "path": "functional-requirements/Mahindra_Dealership_Functional_Requirements_Specification.docx",
+      "approval": "Proposed for business and feasibility review"
+    },
+    {
+      "name": "Functional traceability and review registers",
+      "version": "1.0",
+      "path": "functional-requirements/registers",
+      "approval": "13 proposed capabilities, eight open clarifications and 16 unexecuted review scenarios"
+    },
+    {
+      "name": "System Requirements Specification",
+      "version": "1.0",
+      "path": "system-requirements/Mahindra_Dealership_System_Requirements_Specification.docx",
+      "approval": "Proposed for business and technical review"
+    },
+    {
+      "name": "System requirements and verification registers",
+      "version": "1.0",
+      "path": "system-requirements/registers",
+      "approval": "30 proposed requirements, six open system decision topics and 30 unexecuted verification conditions"
+    },
+    {
+      "name": "Solution Mapping and Evaluation",
+      "version": "1.0",
+      "path": "solution-mapping/Mahindra_Dealership_Solution_Mapping_and_Evaluation.docx",
+      "approval": "Proposed for solution and feasibility review"
+    },
+    {
+      "name": "Solution alternatives coverage and dependency registers",
+      "version": "1.0",
+      "path": "solution-mapping/registers",
+      "approval": "Eight proposed changes, four unselected alternatives, eight open dependencies and four unexecuted cases"
+    },
+    {
+      "name": "User Acceptance Testing Plan",
+      "version": "1.0",
+      "path": "uat/Mahindra_Dealership_User_Acceptance_Testing_Plan.docx",
+      "approval": "Prepared for review; execution not started"
+    },
+    {
+      "name": "UAT Test Cases and Execution Workbook",
+      "version": "1.0",
+      "path": "uat/Mahindra_Dealership_UAT_Test_Cases_and_Execution.xlsx",
+      "approval": "32 proposed cases; all Not executed; actuals, defects and sign-off blank"
+    },
+    {
+      "name": "UAT coverage readiness and evidence registers",
+      "version": "1.0",
+      "path": "uat/registers",
+      "approval": "12 entry conditions and six technical prerequisite records Not assessed; existing source statuses preserved"
+    }
+  ],
+  "open_questions": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q15",
+    "Q16",
+    "Q17",
+    "Q18",
+    "Q19",
+    "Q20"
+  ],
+  "active_risks": [
+    "Sample gaps may differ from actual practice",
+    "Incomplete contact or handover logging may resemble service failure",
+    "Response calendar task policy and quote rules remain proposals",
+    "Authorized evidence access participants and actual finance inputs remain unconfirmed",
+    "Candidate requirements may change after process-owner and customer evidence review",
+    "The single-model demonstration cannot establish other models’ conversion, performance causes or campaign needs"
+  ],
+  "pending_change_requests": [],
+  "pending_review": "UAT scope, case versions and expected results, entry and exit criteria, business review authority and technical prerequisites; existing questions, assumptions, rule decisions and quality criteria remain open",
+  "next_action": "Resolve applicable decisions and baseline the selected cases; confirm a working test build, earlier technical evidence, business-role accounts and isolated data before recording an entry decision and executing UAT",
+  "candidate_requirement_count": 14,
+  "acceptance_tests_executed": 0,
+  "workstream_boundary": {
+    "Business Analysis": "Business need, process evidence, gaps, candidate requirements and acceptance definitions",
+    "Data Analysis": "Detailed model and cost comparison, progression, customer reasons and availability analysis",
+    "Marketing": "Campaign proposals based on validated customer and analytical findings"
+  },
+  "current_deliverable": "User Acceptance Testing Preparation",
+  "design_assumptions": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07"
+  ],
+  "design_review_dependency": "A06: agree physical handover and financial-completeness separation and its effect on the reference Delivered entry rule",
+  "implementation_completed": false,
+  "benefit_measured": false,
+  "business_acceptance_count": 7,
+  "working_rule_count": 8,
+  "success_measure_count": 6,
+  "budget_status": "Not agreed",
+  "delivery_schedule_status": "Not agreed",
+  "functional_capability_count": 13,
+  "functional_review_scenario_count": 16,
+  "functional_clarification_count": 8,
+  "repository_focus": "Business Analysis",
+  "combined_summary_status": "Deferred until separate repository URLs and summaries are available",
+  "system_behavior_count": 24,
+  "system_quality_count": 6,
+  "system_requirement_count": 30,
+  "system_interface_count": 6,
+  "system_quality_parameter_count": 6,
+  "system_decision_count": 6,
+  "system_verification_condition_count": 30,
+  "proposed_solution_count": 8,
+  "implementation_option_count": 4,
+  "solution_dependency_count": 8,
+  "solution_worked_case_count": 4,
+  "selected_implementation_option": null,
+  "solution_cost_status": "Not estimated",
+  "uat_case_count": 32,
+  "uat_test_action_count": 96,
+  "uat_entry_condition_count": 12,
+  "uat_technical_prerequisite_count": 6,
+  "uat_fixture_count": 9,
+  "uat_readiness": "Not assessed",
+  "uat_actual_results_recorded": 0,
+  "uat_defects_logged": 0,
+  "uat_acceptance_decisions_recorded": 0,
+  "uat_execution_schedule_status": "Not agreed"
+}

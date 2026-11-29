@@ -1,0 +1,10 @@
+﻿source_id,project_relative_path,source_title,use,evidence_status
+S1,bdm/step-04/docs/role_handoff.md,BDM role handoff,Proposed responsibilities and acceptance examples,Prepared recommendation; not agreed requirements
+S2,bdm/step-04/docs/bdm_recommendation.md,BDM recommendation,Business need and worked cases,SYNTHETIC_OPERATIONS; causes and effects unvalidated
+S3,bdm/step-03/docs/metric_definitions.md; bdm/step-03/validation/source_metrics.json,Metric definitions and source metrics,80 enquiries; 60 mature; 16 deliveries; 26.7 percent; contribution basis,SYNTHETIC_OPERATIONS; sample definition only
+S4,bdm/step-04/data/diagnosis.json,BDM diagnosis,5 overdue bookings; 4 missing attempts; 19 follow up gaps; 5 expired quotes; 26 unique,SYNTHETIC_OPERATIONS; overlapping categories
+S5,bdm/step-03/docs/data_dictionary.csv,CRM field dictionary,Initial data inventory for validation,Reference schema; live system unconfirmed
+S6,bdm/step-04/docs/pilot_brief.md,BDM pilot brief,Proposed test and dependencies,Design prepared; no launch or results
+S7,ba/step-01/data/illustrative_business_scenario.json; ba/step-01/data/model_sales_and_contribution.csv; ba/step-01/data/profit_calculation.csv,Mixed public price and illustrative operations baseline,900 assumed deliveries; listed vehicle value 137.387016 crore; assumed contribution 8.19 crore; illustrative profit before tax 3.60 crore,Public car prices separately sourced; quantities and dealer earnings assumptions; independent of CRM extract
+S8,ba/step-01/docs/reference_structure.md,Earlier showroom presentation reference,Business overview and model comparison structure only,Reference structure; no presentation numbers reused
+S9,ba/step-01/data/official_price_register.csv,Official Mahindra Indian price sources,P1 to P5 named variants with ex showroom prices and URLs checked 28 November 2026,PUBLIC_MANUFACTURER_PRICE; indicative list prices; not local on road quotations

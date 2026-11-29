@@ -1,0 +1,935 @@
+{
+  "notation": "Activity and decision flow with role labels",
+  "status": "Proposed for business review",
+  "maps": [
+    {
+      "id": "future_enquiry",
+      "name": "Enquiry and customer decision",
+      "width": 820,
+      "height": 845,
+      "nodes": [
+        {
+          "id": "a1",
+          "shape": "box",
+          "x": 240,
+          "y": 10,
+          "w": 340,
+          "h": 65,
+          "lines": [
+            "Sales",
+            "F01 Match intent and assign owner",
+            "Retain source and original time"
+          ],
+          "future_process_ids": "F01"
+        },
+        {
+          "id": "permission",
+          "shape": "diamond",
+          "x": 320,
+          "y": 100,
+          "w": 180,
+          "h": 80,
+          "lines": [
+            "Contact",
+            "permitted?"
+          ],
+          "future_process_ids": "F01"
+        },
+        {
+          "id": "restricted",
+          "shape": "box",
+          "x": 615,
+          "y": 100,
+          "w": 190,
+          "h": 85,
+          "lines": [
+            "Sales manager",
+            "F13 Review permission",
+            "No routine contact"
+          ],
+          "future_process_ids": "F13"
+        },
+        {
+          "id": "a2",
+          "shape": "box",
+          "x": 240,
+          "y": 210,
+          "w": 340,
+          "h": 65,
+          "lines": [
+            "Sales",
+            "F02 Log actual first attempt",
+            "Record the outcome"
+          ],
+          "future_process_ids": "F02"
+        },
+        {
+          "id": "conversation",
+          "shape": "diamond",
+          "x": 320,
+          "y": 305,
+          "w": 180,
+          "h": 80,
+          "lines": [
+            "Substantive",
+            "contact?"
+          ],
+          "future_process_ids": "F02"
+        },
+        {
+          "id": "retry",
+          "shape": "box",
+          "x": 15,
+          "y": 300,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "F06 Agree next",
+            "permitted attempt"
+          ],
+          "future_process_ids": "F06"
+        },
+        {
+          "id": "a3",
+          "shape": "box",
+          "x": 240,
+          "y": 415,
+          "w": 340,
+          "h": 75,
+          "lines": [
+            "Sales and customer",
+            "F03 Qualify needs and timing",
+            "Drive outcome or permitted skip"
+          ],
+          "future_process_ids": "F03"
+        },
+        {
+          "id": "a4",
+          "shape": "box",
+          "x": 240,
+          "y": 520,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales and authorized reviewer",
+            "F04 Issue or reconfirm quote",
+            "Check configuration and validity"
+          ],
+          "future_process_ids": "F04"
+        },
+        {
+          "id": "reprice",
+          "shape": "box",
+          "x": 615,
+          "y": 515,
+          "w": 190,
+          "h": 85,
+          "lines": [
+            "Sales",
+            "Expired or changed",
+            "Reprice and review"
+          ],
+          "future_process_ids": "F04"
+        },
+        {
+          "id": "decision",
+          "shape": "diamond",
+          "x": 320,
+          "y": 620,
+          "w": 180,
+          "h": 90,
+          "lines": [
+            "F05 Customer",
+            "decision"
+          ],
+          "future_process_ids": "F05"
+        },
+        {
+          "id": "later",
+          "shape": "box",
+          "x": 15,
+          "y": 620,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "F06 Nurture",
+            "Permitted next date"
+          ],
+          "future_process_ids": "F05;F06"
+        },
+        {
+          "id": "lost",
+          "shape": "box",
+          "x": 615,
+          "y": 620,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "Sales",
+            "Lost",
+            "Date and reason"
+          ],
+          "future_process_ids": "F05"
+        },
+        {
+          "id": "a7",
+          "shape": "box",
+          "x": 240,
+          "y": 750,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales",
+            "F07 Record booking and promise",
+            "Continue to the delivery map"
+          ],
+          "future_process_ids": "F07"
+        }
+      ],
+      "edges": [
+        {
+          "id": "e_a01",
+          "from": "a1",
+          "to": "permission",
+          "points": [
+            [
+              410,
+              75
+            ],
+            [
+              410,
+              100
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a02",
+          "from": "permission",
+          "to": "restricted",
+          "points": [
+            [
+              500,
+              140
+            ],
+            [
+              615,
+              140
+            ]
+          ],
+          "label": "No",
+          "label_x": 550,
+          "label_y": 128
+        },
+        {
+          "id": "e_a03",
+          "from": "permission",
+          "to": "a2",
+          "points": [
+            [
+              410,
+              180
+            ],
+            [
+              410,
+              210
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 201
+        },
+        {
+          "id": "e_a04",
+          "from": "a2",
+          "to": "conversation",
+          "points": [
+            [
+              410,
+              275
+            ],
+            [
+              410,
+              305
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a05",
+          "from": "conversation",
+          "to": "retry",
+          "points": [
+            [
+              320,
+              345
+            ],
+            [
+              205,
+              345
+            ]
+          ],
+          "label": "No",
+          "label_x": 270,
+          "label_y": 332
+        },
+        {
+          "id": "e_a06",
+          "from": "retry",
+          "to": "a2",
+          "points": [
+            [
+              110,
+              300
+            ],
+            [
+              110,
+              242
+            ],
+            [
+              240,
+              242
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a07",
+          "from": "conversation",
+          "to": "a3",
+          "points": [
+            [
+              410,
+              385
+            ],
+            [
+              410,
+              415
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 407
+        },
+        {
+          "id": "e_a08",
+          "from": "a3",
+          "to": "a4",
+          "points": [
+            [
+              410,
+              490
+            ],
+            [
+              410,
+              520
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a09",
+          "from": "a4",
+          "to": "reprice",
+          "points": [
+            [
+              580,
+              555
+            ],
+            [
+              615,
+              555
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a10",
+          "from": "reprice",
+          "to": "a4",
+          "points": [
+            [
+              710,
+              515
+            ],
+            [
+              710,
+              503
+            ],
+            [
+              580,
+              503
+            ],
+            [
+              580,
+              535
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_a11",
+          "from": "a4",
+          "to": "decision",
+          "points": [
+            [
+              410,
+              590
+            ],
+            [
+              410,
+              620
+            ]
+          ],
+          "label": "Current",
+          "label_x": 454,
+          "label_y": 609
+        },
+        {
+          "id": "e_a12",
+          "from": "decision",
+          "to": "later",
+          "points": [
+            [
+              320,
+              665
+            ],
+            [
+              205,
+              665
+            ]
+          ],
+          "label": "Later",
+          "label_x": 270,
+          "label_y": 653
+        },
+        {
+          "id": "e_a13",
+          "from": "decision",
+          "to": "lost",
+          "points": [
+            [
+              500,
+              665
+            ],
+            [
+              615,
+              665
+            ]
+          ],
+          "label": "Decline",
+          "label_x": 550,
+          "label_y": 653
+        },
+        {
+          "id": "e_a14",
+          "from": "decision",
+          "to": "a7",
+          "points": [
+            [
+              410,
+              710
+            ],
+            [
+              410,
+              750
+            ]
+          ],
+          "label": "Book",
+          "label_x": 436,
+          "label_y": 737
+        }
+      ]
+    },
+    {
+      "id": "future_delivery",
+      "name": "Booking and confirmed delivery",
+      "width": 820,
+      "height": 840,
+      "nodes": [
+        {
+          "id": "b7",
+          "shape": "box",
+          "x": 240,
+          "y": 10,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Sales",
+            "F07 Booked order and promise",
+            "Keep the same opportunity"
+          ],
+          "future_process_ids": "F07"
+        },
+        {
+          "id": "cancel",
+          "shape": "box",
+          "x": 15,
+          "y": 10,
+          "w": 190,
+          "h": 90,
+          "lines": [
+            "If customer cancels",
+            "Order Cancelled",
+            "Opportunity Lost",
+            "Keep date and reason"
+          ],
+          "future_process_ids": "F05;F07;F12"
+        },
+        {
+          "id": "b8",
+          "shape": "box",
+          "x": 35,
+          "y": 135,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Finance coordinator",
+            "F08 Confirm funding or payment",
+            "Keep pending items and evidence"
+          ],
+          "future_process_ids": "F08"
+        },
+        {
+          "id": "b9",
+          "shape": "box",
+          "x": 445,
+          "y": 135,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Inventory and delivery coordinator",
+            "F09 Confirm allocation",
+            "Vehicle readiness and documents"
+          ],
+          "future_process_ids": "F09"
+        },
+        {
+          "id": "ready",
+          "shape": "diamond",
+          "x": 320,
+          "y": 260,
+          "w": 180,
+          "h": 90,
+          "lines": [
+            "F10 Required",
+            "items ready?"
+          ],
+          "future_process_ids": "F10"
+        },
+        {
+          "id": "blockers",
+          "shape": "box",
+          "x": 615,
+          "y": 255,
+          "w": 190,
+          "h": 105,
+          "lines": [
+            "Sales and owners",
+            "Review every blocker",
+            "Owner and next date",
+            "Preserve promise"
+          ],
+          "future_process_ids": "F10;F06"
+        },
+        {
+          "id": "b11",
+          "shape": "box",
+          "x": 240,
+          "y": 390,
+          "w": 340,
+          "h": 80,
+          "lines": [
+            "Delivery coordinator and customer",
+            "F11 Complete actual handover",
+            "Retain dated evidence"
+          ],
+          "future_process_ids": "F11"
+        },
+        {
+          "id": "handover",
+          "shape": "diamond",
+          "x": 320,
+          "y": 505,
+          "w": 180,
+          "h": 85,
+          "lines": [
+            "Handover",
+            "confirmed?"
+          ],
+          "future_process_ids": "F11"
+        },
+        {
+          "id": "booked",
+          "shape": "box",
+          "x": 15,
+          "y": 500,
+          "w": 190,
+          "h": 100,
+          "lines": [
+            "Sales and delivery",
+            "Keep Booked",
+            "F06 Next action",
+            "Check actual status"
+          ],
+          "future_process_ids": "F06;F10"
+        },
+        {
+          "id": "delivered",
+          "shape": "box",
+          "x": 240,
+          "y": 630,
+          "w": 340,
+          "h": 70,
+          "lines": [
+            "Authorized sales and delivery roles",
+            "F11 Record Delivered",
+            "From actual handover evidence"
+          ],
+          "future_process_ids": "F11"
+        },
+        {
+          "id": "b12",
+          "shape": "box",
+          "x": 240,
+          "y": 740,
+          "w": 340,
+          "h": 75,
+          "lines": [
+            "Finance controller",
+            "F12 Reconcile financial inputs",
+            "Retain cancellations and reversals"
+          ],
+          "future_process_ids": "F12"
+        },
+        {
+          "id": "missing",
+          "shape": "box",
+          "x": 615,
+          "y": 740,
+          "w": 190,
+          "h": 85,
+          "lines": [
+            "Finance",
+            "Missing input",
+            "Owner and due date",
+            "Keep actual delivery"
+          ],
+          "future_process_ids": "F12"
+        }
+      ],
+      "edges": [
+        {
+          "id": "e_b01",
+          "from": "b7",
+          "to": "cancel",
+          "points": [
+            [
+              240,
+              45
+            ],
+            [
+              205,
+              45
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b02",
+          "from": "b7",
+          "to": "b8",
+          "points": [
+            [
+              410,
+              80
+            ],
+            [
+              410,
+              110
+            ],
+            [
+              205,
+              110
+            ],
+            [
+              205,
+              135
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b03",
+          "from": "b7",
+          "to": "b9",
+          "points": [
+            [
+              410,
+              80
+            ],
+            [
+              410,
+              110
+            ],
+            [
+              615,
+              110
+            ],
+            [
+              615,
+              135
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b04",
+          "from": "b8",
+          "to": "ready",
+          "points": [
+            [
+              205,
+              215
+            ],
+            [
+              205,
+              240
+            ],
+            [
+              410,
+              240
+            ],
+            [
+              410,
+              260
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b05",
+          "from": "b9",
+          "to": "ready",
+          "points": [
+            [
+              615,
+              215
+            ],
+            [
+              615,
+              240
+            ],
+            [
+              410,
+              240
+            ],
+            [
+              410,
+              260
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b06",
+          "from": "ready",
+          "to": "blockers",
+          "points": [
+            [
+              500,
+              305
+            ],
+            [
+              615,
+              305
+            ]
+          ],
+          "label": "No",
+          "label_x": 550,
+          "label_y": 293
+        },
+        {
+          "id": "e_b07",
+          "from": "blockers",
+          "to": "b7",
+          "points": [
+            [
+              805,
+              305
+            ],
+            [
+              815,
+              305
+            ],
+            [
+              815,
+              45
+            ],
+            [
+              580,
+              45
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b08",
+          "from": "ready",
+          "to": "b11",
+          "points": [
+            [
+              410,
+              350
+            ],
+            [
+              410,
+              390
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 377
+        },
+        {
+          "id": "e_b09",
+          "from": "b11",
+          "to": "handover",
+          "points": [
+            [
+              410,
+              470
+            ],
+            [
+              410,
+              505
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b10",
+          "from": "handover",
+          "to": "booked",
+          "points": [
+            [
+              320,
+              547
+            ],
+            [
+              205,
+              547
+            ]
+          ],
+          "label": "No",
+          "label_x": 270,
+          "label_y": 535
+        },
+        {
+          "id": "e_b11_return",
+          "from": "booked",
+          "to": "ready",
+          "points": [
+            [
+              110,
+              500
+            ],
+            [
+              110,
+              305
+            ],
+            [
+              320,
+              305
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b12",
+          "from": "handover",
+          "to": "delivered",
+          "points": [
+            [
+              410,
+              590
+            ],
+            [
+              410,
+              630
+            ]
+          ],
+          "label": "Yes",
+          "label_x": 435,
+          "label_y": 617
+        },
+        {
+          "id": "e_b13",
+          "from": "delivered",
+          "to": "b12",
+          "points": [
+            [
+              410,
+              700
+            ],
+            [
+              410,
+              740
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        },
+        {
+          "id": "e_b14",
+          "from": "b12",
+          "to": "missing",
+          "points": [
+            [
+              580,
+              778
+            ],
+            [
+              615,
+              778
+            ]
+          ],
+          "label": "",
+          "label_x": null,
+          "label_y": null
+        }
+      ]
+    }
+  ]
+}

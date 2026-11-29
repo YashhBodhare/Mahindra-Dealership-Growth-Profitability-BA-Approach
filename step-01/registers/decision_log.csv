@@ -1,0 +1,9 @@
+﻿decision_id,date,decision,status,basis,decision_owner,conditions_or_related_items
+D01,2026-11-28,Prepare BA Step 1 initiation artifacts,Recorded,User task instruction,Yash Bodhare,Preparation does not constitute dealership approval
+D02,,Confirm one operating unit and XUV 3XO scope,Proposed awaiting review,Initial boundary for focused validation,Dealer sponsor,Q01
+D03,,Confirm response target and staffed calendar,Awaiting validation,BDM 30 minute target is an assumption,Sales manager,Q03
+D04,,Confirm process owner representatives and evidence access,Awaiting confirmation,Required for actual validation,Dealer sponsor,Q02 Q04 Q10
+D05,,Agree measures baseline and target setting method,Proposed awaiting review,Actual baseline must precede improvement commitments,Sponsor finance controller and data analyst,Q08 Q09
+D06,,Choose CRM changes or authorize pilot launch,Later decision,Requires validated process requirements capacity and economics,Dealer sponsor,Not authorized by this initiation document
+D07,2026-11-28,Add a larger illustrative management scenario and explain OPP codes before use,Recorded in version 1.1; pricing superseded by D08,User requested clearer business context and invented larger figures,Yash Bodhare,Operational quantities and earnings remain illustrative; car price assumptions replaced in version 1.2
+D08,2026-11-28,Use verified manufacturer car prices and separate them from assumed dealer earnings,Recorded for version 1.2,User requested real Indian market car prices,Yash Bodhare,Official indicative ex-showroom prices for named variants; no dealer margin verification claimed

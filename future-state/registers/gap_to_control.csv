@@ -1,0 +1,6 @@
+﻿control_id,gap_id,source_case_count,future_process_ids,proposed_control,candidate_requirement_ids,acceptance_example_ids,assumption_ids,status
+C01,G01,5,F07;F08;F09;F10;F11,"Separate funding, vehicle readiness, promise history and actual handover.",FR05;FR06,AC04;AC05,A05;A06,Proposed control; effectiveness unmeasured
+C02,G02,4,F01;F02;F13,"Use an actual first-attempt record; review routing, owner availability and staffed time.",FR02;FR06,AC02;AC10,A01;A02;A03,Proposed control; effectiveness unmeasured
+C03,G03,7,F05;F06;F13,"Maintain the designated open task with purpose, owner and due date.",FR03;FR06,AC03;AC06,A02;A03,Proposed control; effectiveness unmeasured
+C04,G04,12,F06;F13,Review overdue work and preserve task changes and actual completion evidence.,FR03;FR06,AC06;AC09,A02;A03,Proposed control; effectiveness unmeasured
+C05,G05,5,F04;F05;F13,Validate current offer terms independently of the next task; retain quote history.,FR04;FR06,AC03,A05,Proposed control; effectiveness unmeasured

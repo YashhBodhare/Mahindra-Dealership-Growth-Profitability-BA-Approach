@@ -1,0 +1,1315 @@
+{
+  "status": "PASS",
+  "checks_passed": 325,
+  "checks": [
+    {
+      "name": "Thirteen unique proposed capabilities",
+      "pass": true
+    },
+    {
+      "name": "Canonical requirement population retained",
+      "pass": true
+    },
+    {
+      "name": "FS01 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS01 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS01 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS01 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS01 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS01 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS01 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS02 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS02 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS02 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS02 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS02 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS02 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS02 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS03 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS03 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS03 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS03 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS03 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS03 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS03 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS04 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS04 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS04 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS04 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS04 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS04 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS04 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS05 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS05 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS05 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS05 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS05 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS05 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS05 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS06 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS06 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS06 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS06 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS06 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS06 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS06 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS07 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS07 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS07 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS07 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS07 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS07 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS07 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS08 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS08 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS08 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS08 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS08 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS08 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS08 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS09 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS09 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS09 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS09 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS09 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS09 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS09 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS10 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS10 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS10 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS10 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS10 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS10 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS10 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS11 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS11 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS11 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS11 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS11 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS11 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS11 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS12 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS12 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS12 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS12 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS12 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS12 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS12 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "FS13 parent_requirement_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 future_process_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 business_acceptance_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 business_rule_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 assumption_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 review_role_ids links resolve",
+      "pass": true
+    },
+    {
+      "name": "FS13 trigger present",
+      "pass": true
+    },
+    {
+      "name": "FS13 preconditions present",
+      "pass": true
+    },
+    {
+      "name": "FS13 proposed_normal_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS13 proposed_exception_behavior present",
+      "pass": true
+    },
+    {
+      "name": "FS13 observable_result present",
+      "pass": true
+    },
+    {
+      "name": "FS13 is proposed and priority unagreed",
+      "pass": true
+    },
+    {
+      "name": "All functional and quality parents directly elaborated",
+      "pass": true
+    },
+    {
+      "name": "Fourteen trace rows retain their requirement identity",
+      "pass": true
+    },
+    {
+      "name": "BR01 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR01 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR01 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR02 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR03 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR01 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR02 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR03 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR01 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR02 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR03 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR04 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR05 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR06 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR07 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 existing trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "NFR01 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 scenario links resolve",
+      "pass": true
+    },
+    {
+      "name": "Sixteen unique review scenarios",
+      "pass": true
+    },
+    {
+      "name": "SCN01 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN01 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN01 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN02 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN02 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN02 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN03 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN03 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN03 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN04 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN04 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN04 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN05 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN05 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN05 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN06 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN06 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN06 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN07 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN07 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN07 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN08 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN08 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN08 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN09 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN09 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN09 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN10 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN10 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN10 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN11 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN11 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN11 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN12 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN12 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN12 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN13 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN13 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN13 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN14 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN14 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN14 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN15 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN15 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN15 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "SCN16 specification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN16 requirements and acceptance resolve",
+      "pass": true
+    },
+    {
+      "name": "SCN16 no execution claimed",
+      "pass": true
+    },
+    {
+      "name": "Each functional capability has a draft scenario",
+      "pass": true
+    },
+    {
+      "name": "Eight clarifications remain open",
+      "pass": true
+    },
+    {
+      "name": "Twenty source questions remain open",
+      "pass": true
+    },
+    {
+      "name": "FC01 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC02 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC03 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC04 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC05 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC06 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC07 links resolve",
+      "pass": true
+    },
+    {
+      "name": "FC08 links resolve",
+      "pass": true
+    },
+    {
+      "name": "Delivery gate change is explicit in FC06",
+      "pass": true
+    },
+    {
+      "name": "Booking gate difference is explicit in FC05",
+      "pass": true
+    },
+    {
+      "name": "Seven logical data groups",
+      "pass": true
+    },
+    {
+      "name": "DG01 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG01 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG02 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG02 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG03 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG03 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG04 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG04 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG05 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG05 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG06 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG06 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "DG07 existing field references resolve",
+      "pass": true
+    },
+    {
+      "name": "DG07 functional links resolve",
+      "pass": true
+    },
+    {
+      "name": "Thirty-three unique sources retained",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E01 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E02 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E03 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E04 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E05 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E06 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E07 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E08 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E09 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E10 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E11 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E12 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E13 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E14 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E15 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E16 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E17 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E18 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E19 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E20 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E21 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E22 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E23 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E24 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E25 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E26 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E27 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E28 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E29 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E30 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E31 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E32 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E33 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Source register and snapshot paths agree",
+      "pass": true
+    },
+    {
+      "name": "Status counts agree",
+      "pass": true
+    },
+    {
+      "name": "Approvals execution implementation and benefits remain unclaimed",
+      "pass": true
+    },
+    {
+      "name": "Budget and schedule unagreed",
+      "pass": true
+    },
+    {
+      "name": "Blank functional review template",
+      "pass": true
+    },
+    {
+      "name": "Sample metric basis retained",
+      "pass": true
+    },
+    {
+      "name": "Word contains all functional IDs",
+      "pass": true
+    },
+    {
+      "name": "Word explains record identifiers early",
+      "pass": true
+    },
+    {
+      "name": "Word preserves financial distinctions",
+      "pass": true
+    },
+    {
+      "name": "Word contains unresolved delivery and booking gates",
+      "pass": true
+    },
+    {
+      "name": "Word has no conversational owner narrative",
+      "pass": true
+    },
+    {
+      "name": "Word has no paragraph borders",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "capabilities": 13,
+    "candidate_requirements": 14,
+    "draft_scenarios": 16,
+    "open_clarifications": 8,
+    "source_questions_open": 20,
+    "design_assumptions_open": 7,
+    "executed_acceptance_tests": 0
+  }
+}

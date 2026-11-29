@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "document": "Mahindra_Dealership_Functional_Requirements_Specification.docx",
+  "document_sha256": "8e3df380045ba4451faca4949727043272a9660a585cc57bc460b1cee325ffcd",
+  "page_count": 13,
+  "all_pages_visually_reviewed": true,
+  "layout": "US Letter portrait; Arial; black headings; readable comparison tables",
+  "review_scope": [
+    "No clipping, overlapping text or broken tables",
+    "All abbreviations explained and reviewer role codes mapped",
+    "Business scope and normal and exception behavior are clear",
+    "Vehicle price contribution and profit distinguished",
+    "Canonical requirement IDs and review statuses retained",
+    "Booked and Delivered gate decisions explicit",
+    "No lesson numbering or project-owner conversation narrative"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "body_bottom_pt": 630.7,
+      "page_sha256": "3c80e599123ad9fc0f4ea00bc5c11ebad99260f88e0167393ce7c2c3a715b2ef",
+      "review": "PASS",
+      "basis": "Final page visually reviewed"
+    },
+    {
+      "page": 2,
+      "body_bottom_pt": 578.9,
+      "page_sha256": "897a0c240bff044ae732df904c03b2056fba5611667b15511530c9856b3be37d",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 3,
+      "body_bottom_pt": 584.9,
+      "page_sha256": "4d1243154fcd3450ae70465d4eae16367312216772cd7153544950648f56524c",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 4,
+      "body_bottom_pt": 570.6,
+      "page_sha256": "feb33b80fe9390303530f9455ae2db3f474e7c85849ade11aed595e4a4476bdf",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 5,
+      "body_bottom_pt": 636.7,
+      "page_sha256": "6cb46081f127ee752fb2a6e75415467c6654d07c6828ca0cd85ff1e331a095e4",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 6,
+      "body_bottom_pt": 583.6,
+      "page_sha256": "98c8333cb53e03d8b9a40f1de97ec3c6e815c33ab965392610c4983ee1ef4a33",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 7,
+      "body_bottom_pt": 650.9,
+      "page_sha256": "135c7f2fce9e94a7540f85580a48deabd798533f7205119b0c8f55b8d39c78c8",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 8,
+      "body_bottom_pt": 570.6,
+      "page_sha256": "f0396374193395b32f5d37f193923e2998321b5ef45648963b23356fd0999604",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 9,
+      "body_bottom_pt": 631.6,
+      "page_sha256": "12877893d1f7d003af4e19f8a65e142c83580251a14c219ca76e2cfeff7a7779",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 10,
+      "body_bottom_pt": 570.6,
+      "page_sha256": "b873889c5e1ba04f14044220a8c064ce4c95fde68f33c5a40cad062729bcca28",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 11,
+      "body_bottom_pt": 625.7,
+      "page_sha256": "73e2275594a400ab4050c1bed1423d6f95b0554e38060589c98f19a8551b22ea",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 12,
+      "body_bottom_pt": 553.1,
+      "page_sha256": "327ce97d9d233ebcd94da61b04fc23d8d1de7836cf4b615981fe46e56ee73380",
+      "review": "PASS",
+      "basis": "Identical render to fully reviewed page"
+    },
+    {
+      "page": 13,
+      "body_bottom_pt": 542.7,
+      "page_sha256": "25f0d581ed222e7504fcf52c9fdcc662615545ed467a2c25ce4f5e2fe3bca20c",
+      "review": "PASS",
+      "basis": "Final page visually reviewed"
+    }
+  ]
+}

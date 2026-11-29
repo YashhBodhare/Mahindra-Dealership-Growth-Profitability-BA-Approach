@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "document": "Mahindra_Dealership_Future_State_Process_Design.docx",
+  "document_sha256": "4fff3549f6e918e8b7151c76e53d0c8bf86284d2fd5181c9157df4d87b3fcd53",
+  "page_count": 10,
+  "pages_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "visual_checks": "Legible text and figures, complete decision shapes, clear connectors, consistent tables and footers; no clipping, overlap or split header words",
+  "format": "Letter portrait; Arial body; black titles; navy table headers",
+  "review_type": "Artifact quality and consistency review; business review and acceptance execution pending"
+}

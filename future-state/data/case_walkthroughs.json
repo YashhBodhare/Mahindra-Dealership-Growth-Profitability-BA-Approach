@@ -1,0 +1,42 @@
+{
+  "as_of_ist": "2026-11-28T00:00:00",
+  "source_records_modified": false,
+  "cases": [
+    {
+      "opportunity_id": "OPP007",
+      "source_condition": "Quote sent, no designated next task, quote expired on 19 October",
+      "proposed_handling": "Confirm buying plans; assign a relevant task and independently obtain current authorized terms.",
+      "expected_distinction": "A valid task can clear G03 while G05 remains until current terms are established.",
+      "future_process_ids": "F04;F05;F06;F13",
+      "acceptance_example_ids": "AC03",
+      "status": "Illustrative design walkthrough; not executed"
+    },
+    {
+      "opportunity_id": "OPP005",
+      "source_condition": "Booked, finance Approved, stock Allocated, no actual handover date",
+      "proposed_handling": "Check actual handover evidence, other readiness work and customer availability; keep Booked until handover is established.",
+      "expected_distinction": "Readiness alone does not establish delivery; no stock or finance cause is assumed.",
+      "future_process_ids": "F10;F11;F06",
+      "acceptance_example_ids": "AC04",
+      "status": "Illustrative design walkthrough; not executed"
+    },
+    {
+      "opportunity_id": "OPP004",
+      "source_condition": "Booked, finance Documents pending and stock Allocation pending",
+      "proposed_handling": "Retain both dependencies and their owners, review feasibility and customer communication, and preserve the original promise.",
+      "expected_distinction": "A future task or revised promise does not make the earlier commitment satisfied.",
+      "future_process_ids": "F07;F08;F09;F10",
+      "acceptance_example_ids": "AC05",
+      "status": "Illustrative design walkthrough; not executed"
+    },
+    {
+      "opportunity_id": "OPP016",
+      "source_condition": "New, no first attempt at cutoff, future task at 11:00 on 28 November",
+      "proposed_handling": "Record a real permitted attempt when made and log its outcome separately from conversation and task status.",
+      "expected_distinction": "A future task is not an attempt; a later attempt resolves current work but does not erase the historical response breach.",
+      "future_process_ids": "F01;F02;F06;F13",
+      "acceptance_example_ids": "AC02;AC10",
+      "status": "Illustrative design walkthrough; not executed"
+    }
+  ]
+}

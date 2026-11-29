@@ -1,0 +1,13 @@
+﻿question_id,priority,question,proposed_owner,evidence_needed,status
+Q01,High,Which dealership unit product boundary and enquiry sources are covered?,Dealer sponsor,Named site and agreed boundaries,Open
+Q02,High,Which CRM is used and what source records and event history are available?,CRM administrator,System walkthrough and authorized record inventory,Open
+Q03,High,What counts as a first attempt and which staffing calendar and response target apply?,Sales manager,Agreed timing rule calendar holidays and absence cover,Open
+Q04,High,How are next actions assigned completed replaced and escalated?,Sales manager,Walkthrough of tasks and unavailable owner cases,Open
+Q05,High,Which evidence proves handover and who corrects stale Booked statuses?,Inventory and delivery coordinator,Order and handover reconciliation including OPP005 style cases,Open
+Q06,High,How are finance and stock dependencies tracked and communicated?,Finance and inventory coordinators,Dependency timelines including OPP004 style cases,Open
+Q07,Medium,How are current quotes selected refreshed and authorized?,Sales manager and finance controller,Quote versions validity and pricing approval rules,Open
+Q08,High,Which contribution inputs cost treatments and reversals are approved?,Finance controller,Finance definitions and delivered order reconciliation,Open
+Q09,High,Which actual baseline periods denominators and success targets will be agreed?,Data analyst and sponsor,Reviewed measure definitions baseline and target setting decision,Open
+Q10,High,What operational access and customer research permission can the business authorize?,Sponsor and CRM administrator,Authorized access and contact rules,Open
+Q11,High,Is the sales plan feasible and what evidence explains any delivery gap by model and outlet?,Dealer sponsor and data analyst,Actual model and outlet sales plus an agreed reporting period and target basis,Open
+Q12,High,How do actual sales revenue contribution overhead depreciation finance costs and profit reconcile?,Finance controller,Approved finance statement with consistent cost coverage and period,Open

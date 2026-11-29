@@ -1,0 +1,11 @@
+﻿stakeholder_id,role,name,responsibility,evidence_to_provide,confirmation_status
+ST01,Dealer commercial lead or sponsor,Name to confirm,Confirm scope resources process owner and success targets,Business decision and authorized access,Proposed role
+ST02,Sales manager,Name to confirm,Validate routing follow up staffing and escalation,Operating rules owner roster and walkthrough,Proposed process owner
+ST03,Sales consultants,Names to confirm,Explain actual sales work and customer conversations,Activities tasks quotes appointments and workload,Proposed participants
+ST04,Finance coordinator,Name to confirm,Validate customer finance stages and handoffs,Finance status timeline and pending documents,Proposed role
+ST05,Finance controller,Name to confirm,Validate contribution costs reversals and discounts,Approved finance definitions and reconciliation,Proposed role
+ST06,Inventory and delivery coordinator,Name to confirm,Validate allocation readiness promise and actual handover,Stock allocation order and handover evidence,Proposed role
+ST07,CRM administrator or IT representative,Name to confirm,Confirm current system access logging and feasibility,System overview permissions and event exports,Proposed role
+ST08,Data analyst,Name to confirm,Validate record links timing denominators and metrics,Reconciled baseline and measure definitions,Proposed role
+ST09,Customer representative and marketing lead,Names to confirm,Validate buying and communication needs,Authorized research and communication rules,Proposed participants
+ST10,Business Analyst,Yash Bodhare,Prepare initiation artifacts and organize validation,Scope document questions registers and review record,Artifact author confirmed; live engagement pending

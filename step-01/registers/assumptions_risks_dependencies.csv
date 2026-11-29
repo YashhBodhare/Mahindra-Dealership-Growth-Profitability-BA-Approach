@@ -1,0 +1,12 @@
+﻿item_id,type,statement,implication,response,proposed_owner,status
+AR01,Assumption,One operating unit and XUV 3XO are a manageable starting boundary,Scope changes may be needed,Confirm actual unit channels and product coverage,Sponsor,Open
+AR02,Risk,Sample record gaps may not describe actual practice,Requirements could solve the wrong problem,Review actual records and staff walkthroughs,Business Analyst,Open
+AR03,Risk,Unrecorded contact or handover may appear as failure,Wrong cause or staff attribution,Reconcile primary evidence before cause assignment,Sales and delivery owners,Open
+AR04,Assumption,30 staffed minutes and Monday to Saturday 10 to 19 are inherited proposals,Incorrect response measurement,Validate calendar holidays target and first attempt event,Sales manager,Open
+AR05,Dependency,Sponsor must arrange staff participation and authorized records,Validation may be delayed,Nominate representatives and agree access and dates,Sponsor,Pending
+AR06,Constraint,Implementation budget scope approval and schedule are unconfirmed,No justified implementation commitment,Record resource and cost decisions separately,Sponsor,Unconfirmed
+AR07,Risk,Additional reminders may exceed capacity or duplicate normal work,Extra cost with little benefit,Validate workload handoffs and operating rules before solution choice,Sales manager,Open
+AR08,Dependency,Contribution requires complete consistent finance inputs,Commercial effect may be misstated,Finance validates costs recognition and reversals,Finance controller,Pending
+AR09,Assumption,900 deliveries contribution per car and shared expenses are teaching inputs; public car prices are separately sourced,They cannot establish actual Mumbai Thane sales or profit,Replace the operating assumptions with authorized records before live decisions,Finance controller and sponsor,Mixed public prices and illustrative operating inputs
+AR10,Risk,The 80 record CRM sample and 900 unit management scenario describe separate evidence layers,Combining them could produce invalid conversion or profit claims,Keep dataset scope and reporting basis explicit; do not extrapolate or reconcile the two samples,Business Analyst and data analyst,Open
+AR11,Risk,Official list prices may change or differ from the exact local configuration and final invoice,A public benchmark could be mistaken for an on road customer offer,Obtain dated matched dealer quotes before live pricing decisions,Sales manager,Open

@@ -1,0 +1,851 @@
+{
+  "status": "PASS",
+  "checks_passed": 208,
+  "summary": {
+    "future_activities": 13,
+    "gap_controls": 5,
+    "candidate_requirements_mapped": 14,
+    "open_source_questions": 20,
+    "design_assumptions": 7,
+    "exception_decisions": 9,
+    "measures": 6,
+    "editable_maps": 2,
+    "acceptance_tests_executed": 0,
+    "implementation_completed": false,
+    "measured_benefit": false
+  },
+  "checks": [
+    {
+      "name": "Thirteen unique proposed activities",
+      "pass": true
+    },
+    {
+      "name": "Fourteen source requirements remain candidates",
+      "pass": true
+    },
+    {
+      "name": "F01 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F01 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F02 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F02 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F03 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F03 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F04 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F04 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F05 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F05 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F06 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F06 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F07 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F07 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F08 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F08 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F09 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F09 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F10 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F10 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F11 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F11 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F12 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F12 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "F13 has role trigger action evidence and proposed status",
+      "pass": true
+    },
+    {
+      "name": "F13 links to valid source activities needs and assumptions",
+      "pass": true
+    },
+    {
+      "name": "Seven design assumptions remain open",
+      "pass": true
+    },
+    {
+      "name": "A01 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A02 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A03 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A04 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A05 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A06 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "A07 retains open-question links",
+      "pass": true
+    },
+    {
+      "name": "All twenty source questions remain open",
+      "pass": true
+    },
+    {
+      "name": "Coverage maps every candidate once without approval",
+      "pass": true
+    },
+    {
+      "name": "BR01 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 proposed activities and acceptance links resolve",
+      "pass": true
+    },
+    {
+      "name": "Gap identities and counts preserved",
+      "pass": true
+    },
+    {
+      "name": "Overlapping flags do not inflate distinct opportunities",
+      "pass": true
+    },
+    {
+      "name": "C01 links resolve",
+      "pass": true
+    },
+    {
+      "name": "C02 links resolve",
+      "pass": true
+    },
+    {
+      "name": "C03 links resolve",
+      "pass": true
+    },
+    {
+      "name": "C04 links resolve",
+      "pass": true
+    },
+    {
+      "name": "C05 links resolve",
+      "pass": true
+    },
+    {
+      "name": "Nine unique proposed decision conditions",
+      "pass": true
+    },
+    {
+      "name": "DT01 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT02 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT03 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT04 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT05 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT06 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT07 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT08 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "DT09 trace resolves",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Sales consultant",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Sales consultant",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Sales manager",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Sales manager",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Finance coordinator and controller",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Finance coordinator and controller",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Inventory and delivery coordinator",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Inventory and delivery coordinator",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves CRM administrator",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve CRM administrator",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Sponsor and process owners",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Sponsor and process owners",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv process trace resolves Data analyst and marketing lead",
+      "pass": true
+    },
+    {
+      "name": "ownership_and_handoffs.csv assumptions resolve Data analyst and marketing lead",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Customer and opportunity",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Customer and opportunity",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Contact and task",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Contact and task",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Quotation",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Quotation",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Order and readiness",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Order and readiness",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Handover and finance",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Handover and finance",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv process trace resolves Exception review",
+      "pass": true
+    },
+    {
+      "name": "data_and_control_requirements.csv requirement trace resolves Exception review",
+      "pass": true
+    },
+    {
+      "name": "Six measures have no invented target or actual",
+      "pass": true
+    },
+    {
+      "name": "M01 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "M02 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "M03 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "M04 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "M05 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "M06 measure links resolve",
+      "pass": true
+    },
+    {
+      "name": "Cohort and contribution baseline unchanged",
+      "pass": true
+    },
+    {
+      "name": "Twenty one source references resolve",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E01",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E02",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E03",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E04",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E05",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E06",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E07",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E08",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E09",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E10",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E11",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E12",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E13",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E14",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E15",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E16",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E17",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E18",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E19",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E20",
+      "pass": true
+    },
+    {
+      "name": "Source hash unchanged E21",
+      "pass": true
+    },
+    {
+      "name": "Two proposed activity and decision maps",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry cell IDs are unique",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry a1 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry permission geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry restricted geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry a2 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry conversation geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry retry geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry a3 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry a4 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry reprice geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry decision geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry later geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry lost geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry a7 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a01 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a02 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a03 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a04 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a05 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a06 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a07 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a08 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a09 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a10 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a11 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a12 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a13 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry e_a14 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry every node is reachable from the start",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry svg exists",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry png exists",
+      "pass": true
+    },
+    {
+      "name": "future_delivery cell IDs are unique",
+      "pass": true
+    },
+    {
+      "name": "future_delivery b7 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery cancel geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery b8 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery b9 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery ready geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery blockers geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery b11 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery handover geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery booked geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery delivered geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery b12 geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery missing geometry and process trace",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b01 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b02 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b03 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b04 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b05 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b06 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b07 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b08 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b09 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b10 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b11_return valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b12 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b13 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery e_b14 valid endpoints and geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery every node is reachable from the start",
+      "pass": true
+    },
+    {
+      "name": "future_delivery svg exists",
+      "pass": true
+    },
+    {
+      "name": "future_delivery png exists",
+      "pass": true
+    },
+    {
+      "name": "Editable map contains both diagrams",
+      "pass": true
+    },
+    {
+      "name": "future_enquiry editable IDs match geometry",
+      "pass": true
+    },
+    {
+      "name": "future_delivery editable IDs match geometry",
+      "pass": true
+    },
+    {
+      "name": "Walkthroughs are proposed and source records not edited",
+      "pass": true
+    },
+    {
+      "name": "No fabricated agreement implementation or results",
+      "pass": true
+    },
+    {
+      "name": "Blank review template remains blank",
+      "pass": true
+    },
+    {
+      "name": "Word retains Problem statement",
+      "pass": true
+    },
+    {
+      "name": "Word retains Business objective",
+      "pass": true
+    },
+    {
+      "name": "Word retains OPP007",
+      "pass": true
+    },
+    {
+      "name": "Word retains F01",
+      "pass": true
+    },
+    {
+      "name": "Word retains A06",
+      "pass": true
+    },
+    {
+      "name": "Word retains 26.7%",
+      "pass": true
+    },
+    {
+      "name": "Word retains 33 issue flags",
+      "pass": true
+    },
+    {
+      "name": "Word retains 26 distinct opportunities",
+      "pass": true
+    },
+    {
+      "name": "Word retains reference stage rules combine",
+      "pass": true
+    },
+    {
+      "name": "Word retains proposed control change",
+      "pass": true
+    },
+    {
+      "name": "Word retains Not executed",
+      "pass": true
+    },
+    {
+      "name": "Report excludes personal conversation and lesson numbering",
+      "pass": true
+    },
+    {
+      "name": "Word contains two figures",
+      "pass": true
+    },
+    {
+      "name": "Word has no paragraph borders",
+      "pass": true
+    },
+    {
+      "name": "A06 identifies the reference-gate change",
+      "pass": true
+    }
+  ]
+}

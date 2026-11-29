@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "basis": "SHA-256 comparison against the saved package before the proposed future-state work",
+  "protected_original_files": 146,
+  "protected_source_changes": [],
+  "earlier_commercial_and_ba_files_unchanged": true,
+  "operational_sample_modified": false,
+  "candidate_requirements_modified": false
+}

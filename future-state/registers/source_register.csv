@@ -1,0 +1,22 @@
+﻿source_id,source_name,project_path,evidence_status,use_in_future_state
+E01,Shared business context,data/shared_business_context.json,Project scenario and calculation source,Public price inputs and illustrative group earnings; original sample kept separate
+E02,initiation and scope,ba/step-01/docs/initiation_and_scope.md,Preparation complete; business agreement pending,Proposed XUV 3XO pilot boundary and current-process next action
+E03,BDM reference stage rules,bdm/step-03/data/stages.csv,Proposed operating design; actual practice unconfirmed,Stage names and proposed evidence gates
+E04,BDM operating playbook,bdm/step-03/docs/bdm_operating_playbook.md,Proposed operating design; actual practice unconfirmed,"Reference sequence, ownership, follow-up and exception rules"
+E05,Original operational records,bdm/step-03/data/crm_sample.json,SYNTHETIC_OPERATIONS; source record facts only,Linked customers opportunities activities quotes and orders
+E06,BDM diagnosis,bdm/step-04/data/diagnosis.json,Derived from the same synthetic records,Overlapping case flags and selected case IDs
+E07,Sales metric contract,bdm/step-03/docs/metric_definitions.md,Proposed definitions applied to the sample,"Enquiry cohorts, staffed time and delivered contribution"
+E08,BDM role handoff,bdm/step-04/docs/role_handoff.md,Prepared handoff; not approved system requirements,Business behavior and acceptance examples to validate
+E09,open questions,ba/step-01/registers/open_questions.csv,Open; named role owners need confirmation,Q01 to Q12 remain the question baseline
+E10,Official price register,data/official_price_register.csv,Public reference; local on-road quotes uncollected,Named manufacturer ex-showroom prices checked 2026-11-28
+E11,stakeholder register,ba/step-01/registers/stakeholder_register.csv,Proposed roles; author Yash Bodhare confirmed,ST01 to ST10 roles and evidence responsibilities
+E12,Current-process register,ba/step-02/registers/process_steps.csv,Reference process awaiting confirmation,P01 to P11 activities and validation boundaries
+E13,Process gaps and hypotheses,ba/step-02/registers/gaps_and_hypotheses.csv,Synthetic observations; causes unverified,G01 to G05 record patterns and competing explanations
+E14,Current-process validation questions,ba/step-02/registers/validation_questions.csv,All open; no stakeholder answers,Carry Q01 to Q12 forward without closing them
+E15,Current-state process analysis,ba/step-02/docs/current_state_process_analysis.md,Prepared current-process review; no business baseline sign-off,Review criteria and worked cases for requirements discovery
+E16,Workstream responsibilities,ba/step-03/docs/workstream_decision.md,Documented scope; business review pending,Detailed model and cost analysis belongs to Data Analysis; campaigns follow evidence
+E17,Candidate requirements,ba/step-03/registers/candidate_requirements.csv,Candidate needs; business agreement pending,Preserve all 14 IDs and map proposed process coverage
+E18,Working rules,ba/step-03/registers/business_rules.csv,Source-defined rules; business confirmation pending,Identify operating conditions and unresolved parameters
+E19,Draft acceptance examples,ba/step-03/registers/acceptance_examples.csv,Ten draft examples; not executed,Link proposed behavior to observable review examples
+E20,Requirements validation questions,ba/step-03/registers/validation_questions.csv,Twenty open questions; no recorded answers,Retain the review dependencies and decision authority questions
+E21,Gap analysis and requirements discovery,ba/step-03/docs/gap_analysis_and_requirements_discovery.md,Version 1.1; requirements and causes under review,"Use the professional problem, scope and evidence interpretation"

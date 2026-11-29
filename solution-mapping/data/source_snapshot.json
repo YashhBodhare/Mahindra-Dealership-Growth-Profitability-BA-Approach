@@ -1,0 +1,240 @@
+{
+  "purpose": "Solution mapping version 1.0 input snapshot; intentional source refresh requires review",
+  "files": [
+    {
+      "source_id": "E01",
+      "path": "data/shared_business_context.json",
+      "sha256": "16262fbeeeeffb7811803a0c58b221d4b88d15c890b981c4290f1f28ce395406"
+    },
+    {
+      "source_id": "E02",
+      "path": "ba/step-01/docs/initiation_and_scope.md",
+      "sha256": "53c613721b488641e846d372a457e4df44b7f9b38378dbe624772b237bf8316b"
+    },
+    {
+      "source_id": "E03",
+      "path": "bdm/step-03/data/stages.csv",
+      "sha256": "8e666d9aa7d53bff266af8f6a15f9ce3c0c7d2c59b0e5d0692516fea9c0a170b"
+    },
+    {
+      "source_id": "E04",
+      "path": "bdm/step-03/docs/bdm_operating_playbook.md",
+      "sha256": "5a7d5c65f9cfc59339497447560e4dce58d0f5974260f96ca5fa376db7cc2866"
+    },
+    {
+      "source_id": "E05",
+      "path": "bdm/step-03/data/crm_sample.json",
+      "sha256": "7b0bdc23eebcddeddf9048824aacb8799e04608e799d250665c8c99b44db2e3f"
+    },
+    {
+      "source_id": "E06",
+      "path": "bdm/step-04/data/diagnosis.json",
+      "sha256": "4670902c74bb96355d916b0c7117dc4e9f84ee3578b1dcad9a775dea8a88b79a"
+    },
+    {
+      "source_id": "E07",
+      "path": "bdm/step-03/docs/metric_definitions.md",
+      "sha256": "1271961fb87056ec9296981cb89dc1f8a644162ce51afd1b8abd597a365b086a"
+    },
+    {
+      "source_id": "E08",
+      "path": "bdm/step-04/docs/role_handoff.md",
+      "sha256": "032fd4f7855dc2b8f3aa0993d5e62c5c4ae1fb5539df1efa32e54bd7a14a8c62"
+    },
+    {
+      "source_id": "E09",
+      "path": "ba/step-01/registers/open_questions.csv",
+      "sha256": "ede9ea8582bd3dd74052024861fc61ff03f51c23bce81feb3d4d18f13fb13b6d"
+    },
+    {
+      "source_id": "E10",
+      "path": "data/official_price_register.csv",
+      "sha256": "bc9abb91910619ebf9899e2a2e5d7f34ea6c70b82407765c83a6fe4199c1e7ab"
+    },
+    {
+      "source_id": "E11",
+      "path": "ba/step-01/registers/stakeholder_register.csv",
+      "sha256": "d7fc9b5b1ccf313b38e973e2fb10b850841c44620427e10082a9d61ff773c918"
+    },
+    {
+      "source_id": "E12",
+      "path": "ba/step-02/registers/process_steps.csv",
+      "sha256": "b981c6880455af46e51458f83a6ad25252927c5a273e8e0c08a3f67ccc027b83"
+    },
+    {
+      "source_id": "E13",
+      "path": "ba/step-02/registers/gaps_and_hypotheses.csv",
+      "sha256": "abdada6f575f92b0b2506bed0d74870c27e764b93d8d0e4c9c3cdbff7c51410b"
+    },
+    {
+      "source_id": "E14",
+      "path": "ba/step-02/registers/validation_questions.csv",
+      "sha256": "b9e313a0b5bf267cd513f9c9fd6d2cf42052c16d67211ed72b9b87db1fcf96ef"
+    },
+    {
+      "source_id": "E15",
+      "path": "ba/step-02/docs/current_state_process_analysis.md",
+      "sha256": "ec1f98cf95620cb392bec882ddeca507d7774f806ff3ed593dee535171cd1527"
+    },
+    {
+      "source_id": "E16",
+      "path": "ba/step-03/docs/workstream_decision.md",
+      "sha256": "78c0b77cc363c68ade646b7c7821dcb171273f91fa50afc2689919490772fd3e"
+    },
+    {
+      "source_id": "E17",
+      "path": "ba/step-03/registers/candidate_requirements.csv",
+      "sha256": "abf280068b1b0abbcbd97dd73e1282d8ec5e9d94b70437c836b4481f97a75785"
+    },
+    {
+      "source_id": "E18",
+      "path": "ba/step-03/registers/business_rules.csv",
+      "sha256": "16ebcca5080eff18527b4b43a103b0a97e4c01683de2612d0233678d37942335"
+    },
+    {
+      "source_id": "E19",
+      "path": "ba/step-03/registers/acceptance_examples.csv",
+      "sha256": "1bcae36c7b620057781dbbb41fcc87ebcb3dc6f4aeff9502d63649658968fbf8"
+    },
+    {
+      "source_id": "E20",
+      "path": "ba/step-03/registers/validation_questions.csv",
+      "sha256": "397e0833072057affd03d571ecaf2313af0874a13c1b64a4d56816780cd36a23"
+    },
+    {
+      "source_id": "E21",
+      "path": "ba/step-03/docs/gap_analysis_and_requirements_discovery.md",
+      "sha256": "a542b2a2905d1c6e62591ba83382c361491e08d202a5cfcda41b299e9f257760"
+    },
+    {
+      "source_id": "E22",
+      "path": "ba/future-state/registers/future_process.csv",
+      "sha256": "9b044a878f52a0de7e56227db070a5598e30508de6f6d204ff529b1110f505ce"
+    },
+    {
+      "source_id": "E23",
+      "path": "ba/future-state/registers/design_assumptions.csv",
+      "sha256": "3ba68ae97c844fff094ffa46236b959633a12fd9626f0e3d1ca072df928f41fd"
+    },
+    {
+      "source_id": "E24",
+      "path": "ba/future-state/registers/requirements_coverage.csv",
+      "sha256": "57471ba55d980d2dd34e9601fefa0a6843114615056d62002684ba868b49297c"
+    },
+    {
+      "source_id": "E25",
+      "path": "ba/future-state/registers/measurement_plan.csv",
+      "sha256": "5655bc35804e9a93c4235e97cfa3f0d7f8f3ea65754c7ac00f5464b31006b668"
+    },
+    {
+      "source_id": "E26",
+      "path": "ba/future-state/docs/future_state_process_design.md",
+      "sha256": "0a3ecb68c1e0c948d4213f37d948024e8afe101502a55541f7e1a64afcf9075c"
+    },
+    {
+      "source_id": "E27",
+      "path": "ba/future-state/registers/data_and_control_requirements.csv",
+      "sha256": "f7c54677462935e2d73b5056d6b76c983c4000894a13dbbb00d4df65ceed190b"
+    },
+    {
+      "source_id": "E28",
+      "path": "ba/future-state/registers/exception_decisions.csv",
+      "sha256": "94c6c884b4106b4a0e9aeaead50232815744940650018484ff0a1f77e1dc7066"
+    },
+    {
+      "source_id": "E29",
+      "path": "ba/business-requirements/docs/business_requirements_document.md",
+      "sha256": "9009973237f273bc6f6fdab4325d0a7e5cd55bf39ac5f5042f1c56bb0724dd62"
+    },
+    {
+      "source_id": "E30",
+      "path": "ba/business-requirements/registers/requirements_traceability.csv",
+      "sha256": "b21f21d16211622dc10512d381ddf593158d0ee71a214acf34ad9a2cc533e97e"
+    },
+    {
+      "source_id": "E31",
+      "path": "ba/business-requirements/registers/business_acceptance.csv",
+      "sha256": "b9705309c0ef7e9439a0595cc243dcaba2dbe4c3697e4da7d3e7f39671d84bc5"
+    },
+    {
+      "source_id": "E32",
+      "path": "ba/business-requirements/registers/success_measures.csv",
+      "sha256": "36caa759aeba66bce5deaa14e98c913905b8eee655160a1cc5ba0c26215fcc08"
+    },
+    {
+      "source_id": "E33",
+      "path": "ba/business-requirements/registers/scope_boundaries.csv",
+      "sha256": "4bbb4c7330886f3b730f6e82380af8ebb808bd5297f031d40127793dc2043630"
+    },
+    {
+      "source_id": "E34",
+      "path": "ba/functional-requirements/registers/functional_behaviors.csv",
+      "sha256": "a3404568a427b1d0820e8c8761268caade800f50a650f3d475fa9e80bdd50ff0"
+    },
+    {
+      "source_id": "E35",
+      "path": "ba/functional-requirements/registers/clarifications.csv",
+      "sha256": "e2c1cec27a62100a75f4d6b39513a0b161608b6a90c331d00d8b04d1c9cd7481"
+    },
+    {
+      "source_id": "E36",
+      "path": "ba/functional-requirements/registers/logical_data_requirements.csv",
+      "sha256": "7e5365bcb7da24888313ee526e1bb63b977f5d6d32c594740356a08e9ad44d4a"
+    },
+    {
+      "source_id": "E37",
+      "path": "ba/functional-requirements/registers/review_scenarios.csv",
+      "sha256": "f23b23ee8a33db2b1b0b677944b1726aeaf52e3c0b8bf154fff73b80d8ae77be"
+    },
+    {
+      "source_id": "E38",
+      "path": "ba/functional-requirements/docs/functional_requirements_specification.md",
+      "sha256": "89b7456f338602e486a16f566d8f3cfcebc8a2f3223165a4a21f83baf4ed9f32"
+    },
+    {
+      "source_id": "E39",
+      "path": "ba/functional-requirements/registers/requirements_traceability.csv",
+      "sha256": "d6fdcf885a26a3dc5f84d642c3af0afadd763524f98454da19e2c245dec98483"
+    },
+    {
+      "source_id": "E40",
+      "path": "ba/system-requirements/registers/system_requirements.csv",
+      "sha256": "5d13f2e5c871a083eb586118668a28ed582b6631c8067585e6f43eadd8a4102d"
+    },
+    {
+      "source_id": "E41",
+      "path": "ba/system-requirements/registers/interface_contracts.csv",
+      "sha256": "6c6323e534daca2d2d39facbe7378dc988e135f7d0d2352fb9fa85d16f8111f4"
+    },
+    {
+      "source_id": "E42",
+      "path": "ba/system-requirements/registers/proposed_access_model.csv",
+      "sha256": "64f7e2b9c512b74ca71c90877daac2051accde37580e6fb37f8a4500666f4c3b"
+    },
+    {
+      "source_id": "E43",
+      "path": "ba/system-requirements/registers/quality_parameters.csv",
+      "sha256": "4ac905a36503cdbfbd2c6c0d29692efe0f7403fb0981fd0164e7ab48a9bbac9b"
+    },
+    {
+      "source_id": "E44",
+      "path": "ba/system-requirements/registers/system_decisions.csv",
+      "sha256": "83d90ecbd2cbf98409bf0181833009cab6e4a698334f620430352157bcdf93c1"
+    },
+    {
+      "source_id": "E45",
+      "path": "ba/system-requirements/registers/verification_conditions.csv",
+      "sha256": "736244ef9cefbe2528f2597fee43c96be8cf3109d99d2b8b0528937d97b2234c"
+    },
+    {
+      "source_id": "E46",
+      "path": "ba/system-requirements/docs/system_requirements_specification.md",
+      "sha256": "962ed12885a6c868d94eabcc6a6caaef8c168701f0fe4cc37eb9142bec2f248e"
+    },
+    {
+      "source_id": "E47",
+      "path": "ba/system-requirements/registers/requirements_traceability.csv",
+      "sha256": "088049cd75b52b24dedfa4dd3084fc4e4c0bb155087cf25c06fe4b119aaf9393"
+    }
+  ]
+}

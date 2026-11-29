@@ -1,0 +1,9 @@
+﻿clarification_id,topic,decision_needed,specification_ids,assumption_ids,source_question_ids,review_role_ids,status,decision,decided_by,decision_date
+FC01,Purchase-intent matching,"Agree evidence for matching, separate buying intents and authorized correction; a phone number alone is insufficient.",FS01,A01;A03;A07,Q02;Q10,ST02;ST07,Open,,,
+FC02,Contact and calendar settings,"Agree permission states, holiday and staffing calendar, clock precision and response target; retain historical rule versions.",FS01;FS02;FS04;FS12,A02;A03,Q03;Q04;Q16,ST02;ST07,Open,,,
+FC03,Next-action eligibility and priority,"Agree eligible open stages, permitted internal tasks, review cadence, primary-action priority and escalation.",FS04;FS11,A01;A02;A03,Q04;Q13;Q15,ST02;ST03,Open,,,
+FC04,Quote validity and drive exceptions,"Agree validity precision, quotation authority, configuration matching and permitted drive skip evidence.",FS03;FS05,A04;A05,Q07;Q14,ST02;ST05,Open,,,
+FC05,Booking and commitment evidence,Agree mandatory booking evidence and treatment of an order with no supportable promise. The reference Booked gate requires a promised date.,FS06;FS07,A05,Q05;Q06;Q14,ST02;ST04;ST06,Open,,,
+FC06,Delivery and financial-completeness rule,"Resolve A06 before changing the reference Delivered gate, event definitions or conversion reporting.",FS08;FS09;FS10;FS12,A06,Q05;Q08;Q09;Q12;Q14,ST02;ST05;ST06;ST08,Open,,,
+FC07,Access quality and integration,"Agree role permissions, export authority, retention, expected volumes, availability, response and recovery needs, source systems and correction controls.",FS01;FS02;FS04;FS05;FS08;FS09;FS13,A07,Q10;Q14;Q16,ST05;ST07,Open,,,
+FC08,Cancellation and reversal treatment,"Agree authority, event types, financial recognition and post-handover reversal handling without erasing original events.",FS09;FS10;FS12,A05;A06,Q08;Q09;Q12;Q14,ST05;ST06;ST08,Open,,,

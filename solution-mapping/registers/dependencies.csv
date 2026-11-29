@@ -1,0 +1,9 @@
+﻿dependency_id,topic,closure_evidence_needed,system_decision_ids,functional_clarification_ids,review_role_ids,status,resolved_by,resolution_date,resolution_evidence
+DEP01,Operating scope roles and review ownership,"Confirm the pilot unit, accountable roles, assignment cover and decision authority.",SD04;SD06,FC05;FC07,ST01;ST02;ST05;ST06;ST07,Open,,,
+DEP02,Identity permission and source matching,"Agree purchase-intent matching, original-source retention, permission states and correction evidence.",SD03;SD04,FC01;FC02;FC07,ST02;ST07,Open,,,
+DEP03,Contact calendar next actions and escalation,"Agree actual-attempt definition, staffing calendar, target, task eligibility, due-date history and primary-action rules.",SD05,FC02;FC03,ST02;ST03;ST07,Open,,,
+DEP04,Quotation authority configuration and validity,"Agree current matched terms, authorization, version retention, date-only validity and applicable booking checks.",SD05,FC04;FC05,ST02;ST05;ST07,Open,,,
+DEP05,Booked gate and delivery commitments,Resolve the reference promised-date gate and treatment of an unsupported delivery promise; agree commitment evidence.,SD01,FC05,ST02;ST04;ST06,Open,,,
+DEP06,Handover finance cancellation and cohort rules,"Resolve A06 and the delivery/financial-completeness rule; agree cancellation, reversal, contribution and cohort interpretation.",SD02;SD05,FC06;FC08,ST02;ST05;ST06;ST08,Open,,,
+DEP07,Actual tools interfaces and event evidence,"Confirm source systems, capability fit, event identities, field ownership, logical exchanges, duplicate handling and correction/reconciliation.",SD03,FC01;FC07,ST02;ST05;ST06;ST07,Open,,,
+DEP08,Quality criteria feasibility and measurement,"Agree access and quality parameters, operating capacity, expected evidence, comparable measurement and attributable costs before a delivery or benefit claim.",SD04;SD06,FC07,ST01;ST02;ST05;ST07;ST08,Open,,,

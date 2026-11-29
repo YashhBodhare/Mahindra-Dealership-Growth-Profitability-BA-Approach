@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "status": "Proposed for business and feasibility review",
+  "specification_count": 13,
+  "canonical_requirement_count": 14,
+  "review_scenario_count": 16,
+  "open_clarification_count": 8,
+  "source_question_count": 20,
+  "design_assumption_count": 7,
+  "approved_requirements": 0,
+  "approved_specifications": 0,
+  "acceptance_tests_executed": 0,
+  "implementation_completed": false,
+  "measured_benefit": false,
+  "budget_status": "Not agreed",
+  "delivery_schedule_status": "Not agreed"
+}

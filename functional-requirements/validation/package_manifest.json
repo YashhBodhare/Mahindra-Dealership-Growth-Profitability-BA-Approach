@@ -1,0 +1,90 @@
+{
+  "revision": "Functional Requirements Specification 1.0; proposed for review",
+  "files": [
+    {
+      "path": "Mahindra_Dealership_Functional_Requirements_Specification.docx",
+      "bytes": 51057,
+      "sha256": "8e3df380045ba4451faca4949727043272a9660a585cc57bc460b1cee325ffcd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1861,
+      "sha256": "64852454204b5d1efa524db4fcc5dd0eb31718e8e18393eece128b1d13cab491"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 6222,
+      "sha256": "3eb0774c21dd87b07abdbc8a8b8ec246f6f1c02698a25ed6a744f9982ea14866"
+    },
+    {
+      "path": "data/specification_status.json",
+      "bytes": 515,
+      "sha256": "64484662949b059047564384daa811179f946277b1543ca23b86cedded849fe8"
+    },
+    {
+      "path": "docs/functional_requirements_specification.md",
+      "bytes": 30839,
+      "sha256": "89b7456f338602e486a16f566d8f3cfcebc8a2f3223165a4a21f83baf4ed9f32"
+    },
+    {
+      "path": "registers/clarifications.csv",
+      "bytes": 1907,
+      "sha256": "e2c1cec27a62100a75f4d6b39513a0b161608b6a90c331d00d8b04d1c9cd7481"
+    },
+    {
+      "path": "registers/functional_behaviors.csv",
+      "bytes": 12656,
+      "sha256": "a3404568a427b1d0820e8c8761268caade800f50a650f3d475fa9e80bdd50ff0"
+    },
+    {
+      "path": "registers/logical_data_requirements.csv",
+      "bytes": 2508,
+      "sha256": "7e5365bcb7da24888313ee526e1bb63b977f5d6d32c594740356a08e9ad44d4a"
+    },
+    {
+      "path": "registers/requirements_traceability.csv",
+      "bytes": 5410,
+      "sha256": "d6fdcf885a26a3dc5f84d642c3af0afadd763524f98454da19e2c245dec98483"
+    },
+    {
+      "path": "registers/review_scenarios.csv",
+      "bytes": 3972,
+      "sha256": "f23b23ee8a33db2b1b0b677944b1726aeaf52e3c0b8bf154fff73b80d8ae77be"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 6103,
+      "sha256": "2006476d272b8113850b14a3e6335344030d580aa35deced15d9bb9739040bf6"
+    },
+    {
+      "path": "scripts/build_functional_specification.py",
+      "bytes": 45574,
+      "sha256": "f0b51fabc245b1622ac68058a8a8bbb3e5dcada30e339c7163d44470862969f5"
+    },
+    {
+      "path": "scripts/docx_layout.py",
+      "bytes": 8707,
+      "sha256": "1af3e27bce612b74ed0468abbabf73a5d9749360f1c7d9ac3ef989371df30795"
+    },
+    {
+      "path": "scripts/validate_functional_specification.py",
+      "bytes": 9162,
+      "sha256": "7bfc459a59e37bbd4235dff6de596e6bcb82c3f3b66a9dd1aabf22493e8e8806"
+    },
+    {
+      "path": "templates/functional_review.csv",
+      "bytes": 166,
+      "sha256": "d69cc8ee3f6eefab131b24df82aae03bf57865bd3fc64ea869c4c11880d7c450"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 3788,
+      "sha256": "212ddc7bc20bdbadee2d09b763934721e8aeefa90423bfc6e35fb6308b82a83f"
+    },
+    {
+      "path": "validation/functional_checks.json",
+      "bytes": 27285,
+      "sha256": "e890c399885b17084e1a4cf49e5917636ef0b56e702f1c2ffdbc5d78401491ee"
+    }
+  ]
+}

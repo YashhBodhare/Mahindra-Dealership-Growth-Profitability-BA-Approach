@@ -1,0 +1,95 @@
+{
+  "revision": "Solution Mapping and Evaluation 1.0; proposed for solution and feasibility review",
+  "files": [
+    {
+      "path": "Mahindra_Dealership_Solution_Mapping_and_Evaluation.docx",
+      "bytes": 46856,
+      "sha256": "5278f9ac990b7e8c4d1b09b23e00349c023425d26f91323c86094ddcbe6f3c81"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1775,
+      "sha256": "6e3dc1ca2644b3634ad858fc62a6f1f258128151cdb0d5916c42aa6a931dde25"
+    },
+    {
+      "path": "data/solution_status.json",
+      "bytes": 870,
+      "sha256": "47bd4945a49e948115f33589bb23295d8d72c13051a73db1571ff596c56103e0"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 9025,
+      "sha256": "562c22831208a48ff9c2a2b5ac8f01a426aa326175c635234668fd12d1e685b2"
+    },
+    {
+      "path": "docs/solution_mapping_and_evaluation.md",
+      "bytes": 19365,
+      "sha256": "40107cc1b860c99438ff97af2b1cb5aa146dcf593c28d75a2640f76dbb7e576e"
+    },
+    {
+      "path": "registers/dependencies.csv",
+      "bytes": 1897,
+      "sha256": "20d822f0027b4dcef8d8896c5055045a813159bf22ecea416a7047163dfd322c"
+    },
+    {
+      "path": "registers/implementation_options.csv",
+      "bytes": 2579,
+      "sha256": "0961ea7ec6aa4f76aa373897dc142197ee54e727d5c08a440e1cace25d73550c"
+    },
+    {
+      "path": "registers/requirements_traceability.csv",
+      "bytes": 10423,
+      "sha256": "44fc8f50d5de2530b2de1efb757f1c838223007adcebad24dfa4162f8f4ef785"
+    },
+    {
+      "path": "registers/solution_mapping.csv",
+      "bytes": 6322,
+      "sha256": "46a9b047f8ac30bea8b61f873d42ba7d3de19a33e674a87febced47c625b69ae"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 9678,
+      "sha256": "dec6dfe66d062e8daceb32b26b8263accaecfef18f1fa6861e52ab5d5e9060b6"
+    },
+    {
+      "path": "registers/system_coverage.csv",
+      "bytes": 17788,
+      "sha256": "3d63f69d9b5f9fa6ca22b2d07173f9a8113cd302309dabae1e7c127a793ccb84"
+    },
+    {
+      "path": "registers/worked_cases.csv",
+      "bytes": 1570,
+      "sha256": "400682f8b940bb196ada60a30066b6e0575a98be473a7bdb9b939e1e4f25783b"
+    },
+    {
+      "path": "scripts/build_solution_mapping.py",
+      "bytes": 34496,
+      "sha256": "090e275cc96020d68a211c22fc5a9f185567081607f9bd6243a5fbdae90c1280"
+    },
+    {
+      "path": "scripts/docx_layout.py",
+      "bytes": 8673,
+      "sha256": "8bfe57177aa2999a2b551ecd0dd9e539173c0c96461a8fb16be77414d387cc70"
+    },
+    {
+      "path": "scripts/validate_solution_mapping.py",
+      "bytes": 11352,
+      "sha256": "214dffe9abe1cd0275043d92cd64cf477bd7b42cf43d1e55a3525694b285f385"
+    },
+    {
+      "path": "templates/solution_review.csv",
+      "bytes": 197,
+      "sha256": "40f26cb9d482b07c861355cf3d78f9747545bf0f8599b77a5521ad5009b09cd9"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 2497,
+      "sha256": "3037e619be13a2e0b04953f32754a0a54b6ef32a2e8e46bc9251d79d19f8f895"
+    },
+    {
+      "path": "validation/solution_checks.json",
+      "bytes": 23596,
+      "sha256": "2a4811943bcc5ef64638a156bb7bbef1db6b5da82e5f103b34679751a365415e"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "document": "Mahindra_Dealership_Business_Requirements_Document.docx",
+  "document_sha256": "a6d4a08970b3d40ad0a05b16de4e46f54b6d544b0844954fd68161a404a603a1",
+  "page_count": 12,
+  "all_pages_visually_reviewed": true,
+  "render_used_for_qa": "PDF and PNG page renders",
+  "page_size": "US Letter portrait",
+  "font": "Arial",
+  "checks": [
+    "All final pages visually reviewed",
+    "No clipped or overlapping text or tables",
+    "Headers and IDs are legible",
+    "No unintended blank pages",
+    "OPP and requirement references explained at the start",
+    "Vehicle price, contribution and profit distinguished",
+    "Requirements remain proposed with unrecorded approvals and unexecuted acceptance",
+    "No lesson numbering or project-owner conversation narrative"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "body_bottom_pt": 658.2,
+      "render_sha256": "47c35e157a8ac4fe06370223fff03b88986800c8ef5366ae3c97c1784a0a2166",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 2,
+      "body_bottom_pt": 613.3,
+      "render_sha256": "bd55b5f52f6134114bcb2ccce51f4f1be47e91598cfdd0d153e27dc2a2cbeeb6",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 3,
+      "body_bottom_pt": 533.1,
+      "render_sha256": "8606d23857692339a0612865c8b8c7c49dd8b488576e49c7becb48cc3529b2d9",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 4,
+      "body_bottom_pt": 611.0,
+      "render_sha256": "6be4be9114301d3c0e16c1f9feabbcb9f76ef8908f9dd8d1929855b4d1053c8f",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 5,
+      "body_bottom_pt": 524.3,
+      "render_sha256": "ec5f3f0a9c5646fa901f583027cd2feb2b4f3b646865bf4b897e141429cd9a56",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 6,
+      "body_bottom_pt": 573.4,
+      "render_sha256": "37c2c4139b223b9c9fa757722bc8092b007975cef982dec442035efc428f133f",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 7,
+      "body_bottom_pt": 549.2,
+      "render_sha256": "211f31eaea82e3cb5f3bc619545663829b1fea9ca9cec94cf033065464e89c10",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 8,
+      "body_bottom_pt": 527.0,
+      "render_sha256": "5ce1b4548dca83d4afda57c16ec5d0a80727a32b4149f4c668e3944737a46969",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 9,
+      "body_bottom_pt": 573.8,
+      "render_sha256": "0378430bb3406abd34828f5d8e11260f40d74572e3f04b477e9e6cfc4e2c7291",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 10,
+      "body_bottom_pt": 608.8,
+      "render_sha256": "85cdc09786d5ce2152e835a35892744ab47e5a78af4fbf90879184f1b5a9eac0",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 11,
+      "body_bottom_pt": 515.3,
+      "render_sha256": "83ec69ac9413b3fbe387d128ed1305b4fb06ed1c555af99764f77f9c22fadc79",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 12,
+      "body_bottom_pt": 582.9,
+      "render_sha256": "40aaf6e4175a3f0f36f3e5f66c5ed0f40cde476756046530e650d6a9d5394de6",
+      "visual_review": "PASS"
+    }
+  ]
+}

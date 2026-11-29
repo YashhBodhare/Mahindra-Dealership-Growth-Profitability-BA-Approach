@@ -1,0 +1,1067 @@
+{
+  "status": "PASS",
+  "checks_passed": 263,
+  "checks": [
+    {
+      "name": "Eight unique proposed changes",
+      "pass": true
+    },
+    {
+      "name": "SOL01 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL01 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL01 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL01 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL01 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL01 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL01 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL02 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL02 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL02 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL02 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL02 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL02 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL02 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL03 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL03 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL03 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL03 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL03 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL03 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL03 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL04 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL04 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL04 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL04 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL04 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL04 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL04 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL05 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL05 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL05 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL05 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL05 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL05 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL05 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL06 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL06 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL06 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL06 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL06 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL06 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL06 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL07 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL07 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL07 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL07 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL07 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL07 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL07 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "SOL08 system links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL08 gaps and dependencies resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL08 requirement functional measure and verification links resolve",
+      "pass": true
+    },
+    {
+      "name": "SOL08 functional links derive from system links",
+      "pass": true
+    },
+    {
+      "name": "SOL08 verification links derive from system coverage",
+      "pass": true
+    },
+    {
+      "name": "SOL08 has process change and observable result",
+      "pass": true
+    },
+    {
+      "name": "SOL08 remains proposed and unapproved",
+      "pass": true
+    },
+    {
+      "name": "All five observed gap IDs represented",
+      "pass": true
+    },
+    {
+      "name": "Supporting controls do not assert a new observed gap",
+      "pass": true
+    },
+    {
+      "name": "All thirty system requirements covered",
+      "pass": true
+    },
+    {
+      "name": "SYS01 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS01 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS01 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS02 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS02 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS02 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS03 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS03 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS03 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS04 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS04 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS04 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS05 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS05 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS05 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS06 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS06 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS06 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS07 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS07 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS07 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS08 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS08 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS08 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS09 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS09 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS09 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS10 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS10 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS10 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS11 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS11 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS11 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS12 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS12 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS12 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS13 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS13 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS13 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS14 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS14 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS14 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS15 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS15 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS15 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS16 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS16 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS16 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS17 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS17 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS17 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS18 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS18 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS18 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS19 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS19 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS19 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS20 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS20 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS20 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS21 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS21 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS21 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS22 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS22 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS22 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS23 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS23 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS23 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "SYS24 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "SYS24 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "SYS24 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL01 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL01 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL01 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL02 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL02 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL02 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL03 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL03 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL03 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL04 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL04 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL04 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL05 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL05 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL05 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "QUAL06 source statement and metadata preserved",
+      "pass": true
+    },
+    {
+      "name": "QUAL06 solution and verification links agree",
+      "pass": true
+    },
+    {
+      "name": "QUAL06 verification remains unexecuted",
+      "pass": true
+    },
+    {
+      "name": "All fourteen canonical requirement rows retained",
+      "pass": true
+    },
+    {
+      "name": "BR01 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR01 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "BR02 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR02 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "BR03 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "BR03 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "SR01 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR01 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "SR02 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR02 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "SR03 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "SR03 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR01 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR01 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR02 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR02 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR03 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR03 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR04 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR04 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR05 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR05 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR06 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR06 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "FR07 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "FR07 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "NFR01 prior trace fields unchanged",
+      "pass": true
+    },
+    {
+      "name": "NFR01 solution links agree",
+      "pass": true
+    },
+    {
+      "name": "Four alternatives remain unassessed and unselected",
+      "pass": true
+    },
+    {
+      "name": "OPT01 common scope and evidence requirement present",
+      "pass": true
+    },
+    {
+      "name": "OPT02 common scope and evidence requirement present",
+      "pass": true
+    },
+    {
+      "name": "OPT03 common scope and evidence requirement present",
+      "pass": true
+    },
+    {
+      "name": "OPT04 common scope and evidence requirement present",
+      "pass": true
+    },
+    {
+      "name": "Eight dependencies remain open",
+      "pass": true
+    },
+    {
+      "name": "DEP01 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP02 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP03 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP04 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP05 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP06 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP07 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "DEP08 source and reviewer links resolve",
+      "pass": true
+    },
+    {
+      "name": "All six source decision topics remain represented",
+      "pass": true
+    },
+    {
+      "name": "Booked and A06 rule dependencies retained",
+      "pass": true
+    },
+    {
+      "name": "Four worked cases preserve source identities",
+      "pass": true
+    },
+    {
+      "name": "CASE01 links and pending execution retained",
+      "pass": true
+    },
+    {
+      "name": "CASE02 links and pending execution retained",
+      "pass": true
+    },
+    {
+      "name": "CASE03 links and pending execution retained",
+      "pass": true
+    },
+    {
+      "name": "CASE04 links and pending execution retained",
+      "pass": true
+    },
+    {
+      "name": "OPP007 source has missing task and expired quote",
+      "pass": true
+    },
+    {
+      "name": "OPP005 source readiness is not handover",
+      "pass": true
+    },
+    {
+      "name": "OPP004 source has separate pending dependencies",
+      "pass": true
+    },
+    {
+      "name": "OPP016 source future task is retained",
+      "pass": true
+    },
+    {
+      "name": "Gap and financial source baseline retained",
+      "pass": true
+    },
+    {
+      "name": "Forty-seven source entries match frozen paths",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E01 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E02 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E03 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E04 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E05 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E06 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E07 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E08 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E09 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E10 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E11 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E12 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E13 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E14 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E15 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E16 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E17 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E18 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E19 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E20 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E21 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E22 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E23 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E24 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E25 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E26 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E27 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E28 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E29 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E30 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E31 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E32 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E33 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E34 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E35 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E36 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E37 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E38 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E39 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E40 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E41 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E42 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E43 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E44 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E45 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E46 unchanged",
+      "pass": true
+    },
+    {
+      "name": "Frozen source E47 unchanged",
+      "pass": true
+    },
+    {
+      "name": "State counts agree",
+      "pass": true
+    },
+    {
+      "name": "Selection approval execution and benefit remain unclaimed",
+      "pass": true
+    },
+    {
+      "name": "Source verification statuses remain unexecuted",
+      "pass": true
+    },
+    {
+      "name": "Blank solution review template",
+      "pass": true
+    },
+    {
+      "name": "Word explains record and mapping codes near the start",
+      "pass": true
+    },
+    {
+      "name": "Word includes all changes options and dependencies",
+      "pass": true
+    },
+    {
+      "name": "Word preserves cohort and financial distinctions",
+      "pass": true
+    },
+    {
+      "name": "Word preserves unselected alternatives and open gates",
+      "pass": true
+    },
+    {
+      "name": "Word has no owner conversation or lesson sequence",
+      "pass": true
+    },
+    {
+      "name": "Word has no paragraph borders",
+      "pass": true
+    }
+  ],
+  "summary": {
+    "proposed_changes": 8,
+    "unselected_options": 4,
+    "open_dependencies": 8,
+    "source_requirements": 14,
+    "system_requirements_covered": 30,
+    "unexecuted_verification_conditions": 30,
+    "unexecuted_worked_cases": 4
+  }
+}

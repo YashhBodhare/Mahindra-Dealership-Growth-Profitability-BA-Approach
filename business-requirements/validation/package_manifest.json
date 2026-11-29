@@ -1,0 +1,105 @@
+{
+  "revision": "Business Requirements Document version 1.0; proposed for business review",
+  "files": [
+    {
+      "path": "Mahindra_Dealership_Business_Requirements_Document.docx",
+      "bytes": 49601,
+      "sha256": "a6d4a08970b3d40ad0a05b16de4e46f54b6d544b0844954fd68161a404a603a1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3208,
+      "sha256": "bf4ec5d27b3948c4f590ae2a187555b9191c1802cb4faa332efa13635fd38417"
+    },
+    {
+      "path": "data/brd_status.json",
+      "bytes": 1035,
+      "sha256": "c576b9ea60f9f0a1044b107f858d18541759192872ac603d45a73a4f986637ea"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 5206,
+      "sha256": "3ee52a6427a9816f8fcf346dea84acd065a467e1ce70d259824b4fc570a38056"
+    },
+    {
+      "path": "docs/business_requirements_document.md",
+      "bytes": 25000,
+      "sha256": "9009973237f273bc6f6fdab4325d0a7e5cd55bf39ac5f5042f1c56bb0724dd62"
+    },
+    {
+      "path": "registers/business_acceptance.csv",
+      "bytes": 2404,
+      "sha256": "b9705309c0ef7e9439a0595cc243dcaba2dbe4c3697e4da7d3e7f39671d84bc5"
+    },
+    {
+      "path": "registers/business_rules.csv",
+      "bytes": 2611,
+      "sha256": "16ebcca5080eff18527b4b43a103b0a97e4c01683de2612d0233678d37942335"
+    },
+    {
+      "path": "registers/candidate_requirements.csv",
+      "bytes": 7794,
+      "sha256": "abf280068b1b0abbcbd97dd73e1282d8ec5e9d94b70437c836b4481f97a75785"
+    },
+    {
+      "path": "registers/design_assumptions.csv",
+      "bytes": 2073,
+      "sha256": "3ba68ae97c844fff094ffa46236b959633a12fd9626f0e3d1ca072df928f41fd"
+    },
+    {
+      "path": "registers/requirements_traceability.csv",
+      "bytes": 3376,
+      "sha256": "b21f21d16211622dc10512d381ddf593158d0ee71a214acf34ad9a2cc533e97e"
+    },
+    {
+      "path": "registers/risks_and_dependencies.csv",
+      "bytes": 1753,
+      "sha256": "1d1450b8fa4d53755158d1e6d90662e73f23800af70b66504e3100862af0bf1b"
+    },
+    {
+      "path": "registers/scope_boundaries.csv",
+      "bytes": 2021,
+      "sha256": "4bbb4c7330886f3b730f6e82380af8ebb808bd5297f031d40127793dc2043630"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 4930,
+      "sha256": "e2df3015a7066b633f8410c655bda8b50923fb627642bd88292fa4bba437ff45"
+    },
+    {
+      "path": "registers/success_measures.csv",
+      "bytes": 2345,
+      "sha256": "36caa759aeba66bce5deaa14e98c913905b8eee655160a1cc5ba0c26215fcc08"
+    },
+    {
+      "path": "scripts/build_brd.py",
+      "bytes": 49962,
+      "sha256": "431aa58ee87826f5f5c89a1d7f6065f418f23bd606262a05cda7260457c095a2"
+    },
+    {
+      "path": "scripts/validate_brd.py",
+      "bytes": 9272,
+      "sha256": "69226235973ba34c0dee91c3f993b704b79843769ad87c9683ee8581d4344684"
+    },
+    {
+      "path": "templates/requirements_review.csv",
+      "bytes": 187,
+      "sha256": "763923254a48139bc40d9624d45f7a6f48cb1d05960877047c5913e385732fc4"
+    },
+    {
+      "path": "validation/brd_checks.json",
+      "bytes": 19665,
+      "sha256": "2767805043173f5481eab7423ea8f8bc0fc93e6f99f9b8f7efeb0b24ba46d788"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 3007,
+      "sha256": "82951631371704514a6ae7ad258dbd7ed8e28ae28408966220a7f9a0ff15d990"
+    },
+    {
+      "path": "validation/source_preservation.json",
+      "bytes": 9700,
+      "sha256": "a85d2a857debe45a313af4c93e2bdffb788b9d74a17366f98e8661eea778ebe0"
+    }
+  ]
+}

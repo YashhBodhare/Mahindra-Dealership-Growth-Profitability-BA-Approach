@@ -1,0 +1,140 @@
+{
+  "revision": "Proposed Future State Process Design version 1.0",
+  "files": [
+    {
+      "path": "Mahindra_Dealership_Future_State_Process_Design.docx",
+      "bytes": 394767,
+      "sha256": "4fff3549f6e918e8b7151c76e53d0c8bf86284d2fd5181c9157df4d87b3fcd53"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3419,
+      "sha256": "dec2072cbd0475460a878c4b2d4a0da53b836812eb7526d038d5ef5e8345ba99"
+    },
+    {
+      "path": "data/case_walkthroughs.json",
+      "bytes": 2339,
+      "sha256": "e6533360d614eb56a6bb5609c459a26f77a6bfb3ae6b9659c48813c0dba1cc92"
+    },
+    {
+      "path": "data/design_status.json",
+      "bytes": 756,
+      "sha256": "f7c22a1d698f77c2c6317ec2e95ca4c3734bff5710800000cd500eeb1300e135"
+    },
+    {
+      "path": "data/process_model.json",
+      "bytes": 19113,
+      "sha256": "19465dfff71d067f53151fad492753acd465a5800242f8cc3b585aa03453aaf2"
+    },
+    {
+      "path": "data/source_snapshot.json",
+      "bytes": 3876,
+      "sha256": "57fc4d1279e83abfaf2be2e5d26e00b67ae0ef0861aa54cf185339883e401f55"
+    },
+    {
+      "path": "diagrams/Mahindra_Dealership_Future_State_Process_Maps.drawio",
+      "bytes": 21836,
+      "sha256": "6c48dde4808d3afacf3ffc95f05523a63407b9f7b022bda8b6d49364980a8ef6"
+    },
+    {
+      "path": "diagrams/future_delivery.png",
+      "bytes": 200647,
+      "sha256": "64ef251c2f3f26c36c7677465104fe13ec518155e4dbe44b486f376f6a4e6fa6"
+    },
+    {
+      "path": "diagrams/future_delivery.svg",
+      "bytes": 10677,
+      "sha256": "4ce3f20d81506e62dacf99694c27b3cf569ae036c7a74451f47a5966b5df9b83"
+    },
+    {
+      "path": "diagrams/future_enquiry.png",
+      "bytes": 183935,
+      "sha256": "6d5f99f67fef49b55c44d48c004b313b0250620d8d3848b96240c08244ea3ed1"
+    },
+    {
+      "path": "diagrams/future_enquiry.svg",
+      "bytes": 10754,
+      "sha256": "63630fd92aa532cf1a1aa41bb896fd7d44536e97099db7a461b7f4275a721042"
+    },
+    {
+      "path": "docs/future_state_process_design.md",
+      "bytes": 17219,
+      "sha256": "0a3ecb68c1e0c948d4213f37d948024e8afe101502a55541f7e1a64afcf9075c"
+    },
+    {
+      "path": "registers/data_and_control_requirements.csv",
+      "bytes": 1941,
+      "sha256": "f7c54677462935e2d73b5056d6b76c983c4000894a13dbbb00d4df65ceed190b"
+    },
+    {
+      "path": "registers/design_assumptions.csv",
+      "bytes": 2073,
+      "sha256": "3ba68ae97c844fff094ffa46236b959633a12fd9626f0e3d1ca072df928f41fd"
+    },
+    {
+      "path": "registers/exception_decisions.csv",
+      "bytes": 2906,
+      "sha256": "94c6c884b4106b4a0e9aeaead50232815744940650018484ff0a1f77e1dc7066"
+    },
+    {
+      "path": "registers/future_process.csv",
+      "bytes": 5606,
+      "sha256": "9b044a878f52a0de7e56227db070a5598e30508de6f6d204ff529b1110f505ce"
+    },
+    {
+      "path": "registers/gap_to_control.csv",
+      "bytes": 1015,
+      "sha256": "0dc9535344eed8913aaeff43588cd503d108d33ff6bb7efb023b1132db053042"
+    },
+    {
+      "path": "registers/measurement_plan.csv",
+      "bytes": 2171,
+      "sha256": "5655bc35804e9a93c4235e97cfa3f0d7f8f3ea65754c7ac00f5464b31006b668"
+    },
+    {
+      "path": "registers/ownership_and_handoffs.csv",
+      "bytes": 1909,
+      "sha256": "ee8831c733de8b64ec35d75d8bb6fe9a42d174b501731bab26aeb7e00368cbe4"
+    },
+    {
+      "path": "registers/requirements_coverage.csv",
+      "bytes": 3176,
+      "sha256": "57471ba55d980d2dd34e9601fefa0a6843114615056d62002684ba868b49297c"
+    },
+    {
+      "path": "registers/source_register.csv",
+      "bytes": 3721,
+      "sha256": "4d60ef7a7b8bb352238f2c5dc385690f66ed0257ef04df9d68d059883c754549"
+    },
+    {
+      "path": "scripts/build_future_state.py",
+      "bytes": 66257,
+      "sha256": "856015859c6d9cfecef685f2e74a1797fdad4d2c9f5749bb0df4f1d9c068c3fe"
+    },
+    {
+      "path": "scripts/validate_future_state.py",
+      "bytes": 9590,
+      "sha256": "41946ffac4e05e9dd32960a475669f94e1af2355c6a974ede457ee15c8910c3e"
+    },
+    {
+      "path": "templates/process_review.csv",
+      "bytes": 166,
+      "sha256": "7aa4687c3b6a6115af64f744c162520e7a9517c04bd3685cc9de3a957cb653da"
+    },
+    {
+      "path": "validation/document_checks.json",
+      "bytes": 661,
+      "sha256": "5ad2e171b4d691a19dedee1e2ff34d78eb803d74ec8524bdff7e3402c3986bba"
+    },
+    {
+      "path": "validation/future_state_checks.json",
+      "bytes": 20202,
+      "sha256": "2bc021d094c11f7ef91346d5b378f4b02d22ca6a04ece144802ab42a567f8a10"
+    },
+    {
+      "path": "validation/source_preservation.json",
+      "bytes": 326,
+      "sha256": "3a4805fd9fc169ce49244c14d00cdaae1d5e44b4248508f22493f01dbb0d99cb"
+    }
+  ]
+}

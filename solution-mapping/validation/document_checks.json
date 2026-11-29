@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "document": "Mahindra_Dealership_Solution_Mapping_and_Evaluation.docx",
+  "document_sha256": "5278f9ac990b7e8c4d1b09b23e00349c023425d26f91323c86094ddcbe6f3c81",
+  "page_count": 10,
+  "all_pages_visually_reviewed": true,
+  "checks": [
+    "Clear purpose and code definitions",
+    "Readable tables with no clipped or broken headers",
+    "No unintended blank pages or overlapping content",
+    "Observed gaps and supporting controls distinguished",
+    "Source financial values and cohort basis preserved",
+    "No option selection, approval or execution implied",
+    "No lesson sequence or project-owner conversation narrative"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "body_bottom_pt": 558.3,
+      "render_sha256": "b174c03d70211155dcc2ecdf70ce664668907c08032a75e4c4e64b972d7754c3",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 2,
+      "body_bottom_pt": 495.5,
+      "render_sha256": "96b9844cc7ea2f04bd6fc483703a4d6709e5817d7d463cf23f12b302725de6f0",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 3,
+      "body_bottom_pt": 500.3,
+      "render_sha256": "1732b43d6db2a416d733af114af67d3124cbbb4c36f0ea7e4e1dbe19a2565cdd",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 4,
+      "body_bottom_pt": 518.6,
+      "render_sha256": "d5efd453a5a4ab67961905afd9fedc2d3486b0388934272b451f16781f535e36",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 5,
+      "body_bottom_pt": 523.0,
+      "render_sha256": "0594c4bcb14042b4a9906400e02b8180c992f4d1d277e4daa2717e9e51bf29ff",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 6,
+      "body_bottom_pt": 507.6,
+      "render_sha256": "add411784b72480cfb293cfe05877f877baafed98841f08ddb5044a4e56a7600",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 7,
+      "body_bottom_pt": 512.6,
+      "render_sha256": "525fb9ce734af25cfd8a974013acded737a249f727c276f4a3c5ba3962a7e796",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 8,
+      "body_bottom_pt": 549.7,
+      "render_sha256": "981bf21fd4b93732ef85126b7063b81fbe8f9fe22aca606f792f5a962af60c0a",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 9,
+      "body_bottom_pt": 462.7,
+      "render_sha256": "124738269306624061ceda0074cf954fe9a1b0c53af822917afa6ead2aa4620b",
+      "visual_review": "PASS"
+    },
+    {
+      "page": 10,
+      "body_bottom_pt": 533.0,
+      "render_sha256": "321e40657e542b216917a8b903bed57c42ffa8cfd975a1441dac0975d8d29a46",
+      "visual_review": "PASS"
+    }
+  ]
+}

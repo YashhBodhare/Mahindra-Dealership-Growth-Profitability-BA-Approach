@@ -1,0 +1,15 @@
+﻿requirement_id,requirement_type,future_process_ids,design_coverage,acceptance_example_ids,source_requirement_status,implementation_priority,review_status
+BR01,Business requirement,F02;F03;F04;F05;F06;F07;F08;F09;F10;F11;F12,Business outcome; no quantified improvement commitment,,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+BR02,Business requirement,F01;F06;F10;F13,Visibility and accountable operating review,AC09,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+BR03,Business requirement,F11;F12;F13,"Separate delivered outcomes, financial completeness and attributable costs",AC07;AC08,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+SR01,Stakeholder requirement,F01;F02;F03;F04;F05;F06,"Current customer intent, contact and applicable terms",AC02;AC03,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+SR02,Stakeholder requirement,F01;F06;F10;F13,One accountable primary action with all exceptions retained,AC09,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+SR03,Stakeholder requirement,F07;F08;F09;F10;F11;F12,"Distinct readiness, handover and financial evidence",AC04;AC05;AC07,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR01,Functional requirement,F01;F03;F05,"Stable identity, original enquiry time and repeat-contact linkage",AC01,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR02,Functional requirement,F02;F13,"Attempt, conversation, task and calendar kept distinct",AC02;AC10,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR03,Functional requirement,F02;F03;F05;F06;F10;F13,Designated next task and missing or overdue work,AC03;AC06,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR04,Functional requirement,F04;F05;F13,Current quote and independent validity,AC03,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR05,Functional requirement,F07;F08;F09;F10;F11;F12,"Readiness, promise history, handover and cancellation separated",AC04;AC05;AC08,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR06,Functional requirement,F06;F10;F13,All flags retained with one primary assignment per opportunity,AC03;AC09,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+FR07,Functional requirement,F11;F12,Missing versus zero financial inputs and retained event history,AC07;AC08,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval
+NFR01,Nonfunctional requirement,F01;F04;F06;F07;F11;F12;F13,Role permissions and reviewable changes; detailed parameters pending,,Candidate awaiting business validation,Not agreed,Proposed design coverage; not requirement approval

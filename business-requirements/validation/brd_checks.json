@@ -1,0 +1,926 @@
+{
+  "status": "PASS",
+  "checks_passed": 225,
+  "summary": {
+    "candidate_requirements": 14,
+    "classification": {
+      "Business requirement": 3,
+      "Stakeholder requirement": 3,
+      "Functional requirement": 7,
+      "Nonfunctional requirement": 1
+    },
+    "business_acceptance_conditions": 7,
+    "working_rules": 8,
+    "measures": 6,
+    "open_questions": 20,
+    "design_assumptions": 7,
+    "risk_items": 5,
+    "requirements_approved": 0,
+    "acceptance_tests_executed": 0,
+    "implementation_priority": "Not agreed",
+    "budget": "Not agreed",
+    "delivery_schedule": "Not agreed"
+  },
+  "checks": [
+    {
+      "name": "candidate_requirements.csv canonical bytes retained",
+      "pass": true
+    },
+    {
+      "name": "business_rules.csv canonical bytes retained",
+      "pass": true
+    },
+    {
+      "name": "design_assumptions.csv canonical bytes retained",
+      "pass": true
+    },
+    {
+      "name": "Fourteen unique candidate requirements",
+      "pass": true
+    },
+    {
+      "name": "Requirement classification retained",
+      "pass": true
+    },
+    {
+      "name": "BR01 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "BR01 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "BR01 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR01 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "BR01 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "BR02 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "BR02 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "BR02 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR02 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "BR02 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "BR03 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "BR03 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "BR03 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "BR03 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "BR03 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "SR01 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "SR01 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "SR01 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR01 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "SR01 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "SR02 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "SR02 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "SR02 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR02 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "SR02 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "SR03 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "SR03 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "SR03 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "SR03 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "SR03 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR01 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR01 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR01 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR01 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR01 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR02 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR02 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR02 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR02 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR02 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR03 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR03 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR03 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR03 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR03 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR04 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR04 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR04 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR04 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR04 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR05 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR05 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR05 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR05 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR05 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR06 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR06 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR06 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR06 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR06 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "FR07 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "FR07 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "FR07 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "FR07 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "FR07 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "NFR01 source status and implementation priority unapproved",
+      "pass": true
+    },
+    {
+      "name": "NFR01 trace preserves canonical parents sources and gaps",
+      "pass": true
+    },
+    {
+      "name": "NFR01 process evidence and review links resolve",
+      "pass": true
+    },
+    {
+      "name": "NFR01 has proposed business acceptance coverage",
+      "pass": true
+    },
+    {
+      "name": "NFR01 trace does not imply agreement",
+      "pass": true
+    },
+    {
+      "name": "Supporting controls are not invented observed defects",
+      "pass": true
+    },
+    {
+      "name": "Seven proposed business acceptance conditions",
+      "pass": true
+    },
+    {
+      "name": "BC01 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC01 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC02 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC02 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC03 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC03 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC04 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC04 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC05 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC05 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC06 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC06 links resolve",
+      "pass": true
+    },
+    {
+      "name": "BC07 is unapproved and unexecuted",
+      "pass": true
+    },
+    {
+      "name": "BC07 links resolve",
+      "pass": true
+    },
+    {
+      "name": "Eight rules preserve pending confirmation",
+      "pass": true
+    },
+    {
+      "name": "Seven design assumptions remain open",
+      "pass": true
+    },
+    {
+      "name": "A01 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A02 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A03 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A04 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A05 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A06 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "A07 questions resolve",
+      "pass": true
+    },
+    {
+      "name": "Twenty existing questions remain open",
+      "pass": true
+    },
+    {
+      "name": "Six measures retain source baseline and definitions",
+      "pass": true
+    },
+    {
+      "name": "M01 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M01 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "M02 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M02 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "M03 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M03 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "M04 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M04 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "M05 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M05 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "M06 target and actual status retained",
+      "pass": true
+    },
+    {
+      "name": "M06 business acceptance and owner links resolve",
+      "pass": true
+    },
+    {
+      "name": "Eight scope boundaries remain proposed",
+      "pass": true
+    },
+    {
+      "name": "SC01 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC02 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC03 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC04 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC05 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC06 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC07 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "SC08 scope references resolve",
+      "pass": true
+    },
+    {
+      "name": "Five risks await assessment",
+      "pass": true
+    },
+    {
+      "name": "RK01 references resolve",
+      "pass": true
+    },
+    {
+      "name": "RK02 references resolve",
+      "pass": true
+    },
+    {
+      "name": "RK03 references resolve",
+      "pass": true
+    },
+    {
+      "name": "RK04 references resolve",
+      "pass": true
+    },
+    {
+      "name": "RK05 references resolve",
+      "pass": true
+    },
+    {
+      "name": "Twenty eight source IDs are unique",
+      "pass": true
+    },
+    {
+      "name": "E01 path exists",
+      "pass": true
+    },
+    {
+      "name": "E02 path exists",
+      "pass": true
+    },
+    {
+      "name": "E03 path exists",
+      "pass": true
+    },
+    {
+      "name": "E04 path exists",
+      "pass": true
+    },
+    {
+      "name": "E05 path exists",
+      "pass": true
+    },
+    {
+      "name": "E06 path exists",
+      "pass": true
+    },
+    {
+      "name": "E07 path exists",
+      "pass": true
+    },
+    {
+      "name": "E08 path exists",
+      "pass": true
+    },
+    {
+      "name": "E09 path exists",
+      "pass": true
+    },
+    {
+      "name": "E10 path exists",
+      "pass": true
+    },
+    {
+      "name": "E11 path exists",
+      "pass": true
+    },
+    {
+      "name": "E12 path exists",
+      "pass": true
+    },
+    {
+      "name": "E13 path exists",
+      "pass": true
+    },
+    {
+      "name": "E14 path exists",
+      "pass": true
+    },
+    {
+      "name": "E15 path exists",
+      "pass": true
+    },
+    {
+      "name": "E16 path exists",
+      "pass": true
+    },
+    {
+      "name": "E17 path exists",
+      "pass": true
+    },
+    {
+      "name": "E18 path exists",
+      "pass": true
+    },
+    {
+      "name": "E19 path exists",
+      "pass": true
+    },
+    {
+      "name": "E20 path exists",
+      "pass": true
+    },
+    {
+      "name": "E21 path exists",
+      "pass": true
+    },
+    {
+      "name": "E22 path exists",
+      "pass": true
+    },
+    {
+      "name": "E23 path exists",
+      "pass": true
+    },
+    {
+      "name": "E24 path exists",
+      "pass": true
+    },
+    {
+      "name": "E25 path exists",
+      "pass": true
+    },
+    {
+      "name": "E26 path exists",
+      "pass": true
+    },
+    {
+      "name": "E27 path exists",
+      "pass": true
+    },
+    {
+      "name": "E28 path exists",
+      "pass": true
+    },
+    {
+      "name": "E01 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E02 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E03 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E04 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E05 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E06 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E07 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E08 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E09 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E10 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E11 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E12 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E13 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E14 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E15 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E16 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E17 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E18 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E19 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E20 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E21 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E22 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E23 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E24 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E25 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E26 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E27 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "E28 source hash unchanged",
+      "pass": true
+    },
+    {
+      "name": "Review template contains no invented decisions",
+      "pass": true
+    },
+    {
+      "name": "Status preserves pending approval and delivery",
+      "pass": true
+    },
+    {
+      "name": "Source flag and contribution baseline unchanged",
+      "pass": true
+    },
+    {
+      "name": "Word includes Problem statement",
+      "pass": true
+    },
+    {
+      "name": "Word includes Business objectives",
+      "pass": true
+    },
+    {
+      "name": "Word includes 900",
+      "pass": true
+    },
+    {
+      "name": "Word includes 1,080",
+      "pass": true
+    },
+    {
+      "name": "Word includes \u20b93.60 crore",
+      "pass": true
+    },
+    {
+      "name": "Word includes 33 issue flags",
+      "pass": true
+    },
+    {
+      "name": "Word includes 26 distinct opportunities",
+      "pass": true
+    },
+    {
+      "name": "Word includes 26.7%",
+      "pass": true
+    },
+    {
+      "name": "Word includes 20 enquiries",
+      "pass": true
+    },
+    {
+      "name": "Word includes A06",
+      "pass": true
+    },
+    {
+      "name": "Word includes reference Delivered entry rule",
+      "pass": true
+    },
+    {
+      "name": "Word includes Not executed",
+      "pass": true
+    },
+    {
+      "name": "Word includes Not agreed",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement BR01",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement BR02",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement BR03",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement SR01",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement SR02",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement SR03",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR01",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR02",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR03",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR04",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR05",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR06",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement FR07",
+      "pass": true
+    },
+    {
+      "name": "Word includes canonical statement NFR01",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC01",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC02",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC03",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC04",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC05",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC06",
+      "pass": true
+    },
+    {
+      "name": "Word includes business acceptance BC07",
+      "pass": true
+    },
+    {
+      "name": "Word excludes personal conversation and lesson numbering",
+      "pass": true
+    },
+    {
+      "name": "Word has no paragraph border residue",
+      "pass": true
+    }
+  ]
+}
